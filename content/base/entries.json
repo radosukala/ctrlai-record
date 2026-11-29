@@ -1,5 +1,388 @@
 [
  {
+  "id": "582666727b0a",
+  "slug": "guardian-2026-11-29-mathematicians-meaning-ai-solutions",
+  "kind": "news",
+  "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
+  "url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
+  "outlet": "The Guardian",
+  "published": "2026-11-29",
+  "also": [],
+  "summary": "The Guardian's Ian Sample reports on mathematicians' reactions to a run of AI-assisted solutions, including OpenAI's batch of papers in October and Anthropic's claimed Riemann hypothesis proof. Leading professors describe anxiety and grief at a Royal Society meeting, criticise proofs that hide their ideas, and argue the field's value lies in understanding and teaching, not only solving.",
+  "change": {
+   "kind": "argument",
+   "note": "Leading mathematicians, including Fields medallist Hugo Duminil-Copin, tell the Guardian what AI-produced proofs cost their field and what remains for humans"
+  },
+  "lenses": {
+   "public": "Mathematicians quoted by the Guardian say AI now solves problems faster than the best humans, and ask how much human thinking society should hand over to AI.",
+   "research": "Mathematicians quoted by the Guardian say AI proofs often give no insight into why results hold, so turning them into understanding becomes new work.",
+   "ideas": "Hugo Duminil-Copin asks whether people should delegate the very activities, such as mathematics, writing and critical thinking, that make them learn and grow."
+  },
+  "topics": [
+   "work-and-money",
+   "minds-and-values",
+   "where-it-goes"
+  ],
+  "people": [
+   {
+    "id": "ian-sample",
+    "role": "author",
+    "title": "Science editor, The Guardian"
+   },
+   {
+    "id": "jon-keating",
+    "role": "speaker",
+    "title": "Mathematician, University of Oxford"
+   },
+   {
+    "id": "bryna-kra",
+    "role": "speaker",
+    "title": "Mathematician, Northwestern University; former president, American Mathematical Society"
+   },
+   {
+    "id": "hugo-duminil-copin",
+    "role": "speaker",
+    "title": "Fields medallist, University of Geneva and Institute of Advanced Scientific Studies"
+   },
+   {
+    "id": "geordie-williamson",
+    "role": "speaker",
+    "title": "Mathematician, University of Sydney"
+   },
+   {
+    "id": "nestor-guillen",
+    "role": "speaker",
+    "title": "Professor, New York University"
+   },
+   {
+    "id": "levent-alpoge",
+    "role": "mentioned",
+    "title": "Mathematician, Anthropic"
+   }
+  ],
+  "orgs": [
+   "openai",
+   "anthropic",
+   "royal-society",
+   "the-guardian"
+  ],
+  "quotes": [
+   {
+    "id": "582666727b0a-176ebb30",
+    "text": "It was so many papers across so many areas of mathematics. It felt like we were almost surrounded.",
+    "speaker": "jon-keating",
+    "speakerCertain": true,
+    "context": "Keating, co-organiser of the Royal Society meeting held at the end of October, on OpenAI releasing more than 700 papers claiming solutions to open problems.",
+    "match": "exact",
+    "type": "account",
+    "hand": "reported"
+   },
+   {
+    "id": "582666727b0a-e99f57d4",
+    "text": "The ones I have looked at, they are not elegant, they are not beautiful, they bury the ideas,",
+    "speaker": "bryna-kra",
+    "speakerCertain": true,
+    "context": "Kra describing AI-produced mathematical proofs, speaking to the Guardian.",
+    "match": "exact",
+    "type": "value",
+    "hand": "reported"
+   },
+   {
+    "id": "582666727b0a-d5acf972",
+    "text": "They made so much progress but gave us no indication of how,",
+    "speaker": "geordie-williamson",
+    "speakerCertain": true,
+    "context": "Williamson on discoveries about Hadamard matrices that Levent Alpöge released with AI assistance, which, per the Guardian, came without insight.",
+    "match": "exact",
+    "type": "account",
+    "hand": "reported"
+   },
+   {
+    "id": "582666727b0a-9f8e7ec7",
+    "text": "There is going to be a societal choice, which is how much do we value the human identity,",
+    "speaker": "hugo-duminil-copin",
+    "speakerCertain": true,
+    "context": "Duminil-Copin on the wider questions AI mathematics raises about how much human thinking to cede to AI.",
+    "match": "exact",
+    "type": "prediction",
+    "hand": "reported"
+   },
+   {
+    "id": "582666727b0a-bb51ca70",
+    "text": "The agenda of these big corporations is not the same as our collective agenda. They want to prove that they can replace us because they want to sell a product,",
+    "speaker": "hugo-duminil-copin",
+    "speakerCertain": true,
+    "context": "Duminil-Copin on the AI companies behind the recent proofs, speaking to the Guardian.",
+    "match": "exact",
+    "type": "position",
+    "hand": "reported"
+   }
+  ],
+  "importance": 2,
+  "access": "full",
+  "transcript": "none",
+  "conflict": true,
+  "run": "2026-11-29",
+  "via": {
+   "source": "the-guardian-ai",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Concerns Anthropic's claimed Riemann hypothesis proof (Claude wrote this entry; editor should review). The Lean proof size (17m lines, 250,000 pages) and the OpenAI paper counts are the Guardian's figures, not repeated in our text as fact. Nestor Guillen's 'enormous harm' remark is reported only as fragments in indirect speech, so not quoted. royal-society and the-guardian org ids may be new.",
+  "story": "claude-riemann-proof-2026-11"
+ },
+ {
+  "id": "c5c6af3a937e",
+  "slug": "lesswrong-2026-11-29-how-ban-rsi",
+  "kind": "essay",
+  "title": "How could we ban RSI?",
+  "url": "https://www.lesswrong.com/posts/qcrzFfckWmYLkrvDR/how-could-we-ban-rsi",
+  "outlet": "LessWrong",
+  "published": "2026-11-29",
+  "also": [],
+  "summary": "In a five-minute LessWrong post, Karthik Tadepalli sets out three ways a law could ban recursive self-improvement: barring all AI use in AI research, barring it in key tasks such as experiments, or barring models developed after a cutoff date. Tadepalli prefers the cutoff date and argues any ban needs tamper-evident logs of internal model use.",
+  "change": {
+   "kind": "argument",
+   "note": "Karthik Tadepalli turns the call to ban recursive self-improvement into three concrete legal options and argues for a fixed model cutoff date."
+  },
+  "lenses": {
+   "public": "Karthik Tadepalli argues that stopping AI from building better AI could be written into law, for example by freezing which AI models labs may use internally.",
+   "policy": "Karthik Tadepalli offers lawmakers a menu for banning recursive self-improvement, favouring a model cutoff date backed by tamper-evident, legally protected logs of AI labs' internal model use.",
+   "research": "Karthik Tadepalli warns a model cutoff may already be too late if better scaffolding and more inference let today's models automate AI research.",
+   "ideas": "Karthik Tadepalli's post asks whether keeping humans in the loop of AI research is a safety rule like those in other industries, or effectively a pause."
+  },
+  "topics": [
+   "self-improvement",
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "karthik-tadepalli",
+    "role": "author"
+   },
+   {
+    "id": "ezra-klein",
+    "role": "mentioned"
+   }
+  ],
+  "orgs": [
+   "anthropic",
+   "ai-futures-project"
+  ],
+  "quotes": [
+   {
+    "id": "c5c6af3a937e-71c4e407",
+    "text": "This policy has a lot going for it, and it is my preferred form of an RSI ban. It involves no fuzzy task boundaries, so it is straightforward to write into law.",
+    "speaker": "karthik-tadepalli",
+    "speakerCertain": true,
+    "context": "Tadepalli on banning internal use at AI labs of any model developed after a set date.",
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "c5c6af3a937e-2a7375ea",
+    "text": "The main downside is that we might already be too late. Today's models are capable enough that even with a hard freeze on future models, labs might be able to optimize their use of existing models (more inference, better scaffolding) enough to automate AI research.",
+    "speaker": "karthik-tadepalli",
+    "speakerCertain": true,
+    "context": "Tadepalli on the weakness of the cutoff-date ban.",
+    "match": "exact",
+    "type": "prediction",
+    "hand": "first"
+   },
+   {
+    "id": "c5c6af3a937e-aa102d39",
+    "text": "I think this variant is worse than a fixed cutoff date, because it doesn't prevent the use of highly capable models; it only delays their use.",
+    "speaker": "karthik-tadepalli",
+    "speakerCertain": true,
+    "context": "Tadepalli on a lag rule, such as the nine-month lag the post says the AI Futures Project proposed.",
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "c5c6af3a937e-0655227f",
+    "text": "Frankly, I like this policy a lot. I think the enforcement issues are solvable (e.g. you could require that any external products sold to AI labs are not made with AI), and I don't worry that a slowdown might be too effective.",
+    "speaker": "karthik-tadepalli",
+    "speakerCertain": true,
+    "context": "Tadepalli on a blanket ban on AI use inside AI companies, which the post says comes close to a pause.",
+    "match": "exact",
+    "type": "position",
+    "hand": "first",
+    "positions": [
+     {
+      "q": "slow-down",
+      "stance": "lean-agree",
+      "by": "machine"
+     }
+    ]
+   },
+   {
+    "id": "c5c6af3a937e-aee8207c",
+    "text": "That is why any of these bans should be discussed alongside a requirement to keep detailed logs of internal model usage.",
+    "speaker": "karthik-tadepalli",
+    "speakerCertain": true,
+    "context": "Tadepalli proposes tamper-evident logs of internal AI use, comparing them to email archiving rules for brokers in finance.",
+    "match": "exact",
+    "type": "proposal",
+    "hand": "first"
+   }
+  ],
+  "importance": 2,
+  "access": "full",
+  "transcript": "none",
+  "conflict": true,
+  "run": "2026-11-29",
+  "via": {
+   "source": "lesswrong",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Mentions Anthropic only as an example (hypothetical spin-off 'Misanthropic'), so conflict is false. The AI Futures Project nine-month lag is the post's description, not checked. Related but not linked: alignmentforum-2026-11-24-ai-rd-compute-caps-lags and alignmentforum-2026-11-11-delaying-internal-deployments-safety-testing (story ai-internal-deployment-delay-proposal-2026-11) discuss deployment lags; the post does not cite them.",
+  "story": "recursive-self-improvement-debate-2026-10"
+ },
+ {
+  "id": "d60998d781b9",
+  "slug": "lesswrong-2026-11-29-inequality-democracy-asi-pick-two",
+  "kind": "essay",
+  "title": "Inequality <> Democracy <> ASI: Pick two",
+  "url": "https://www.lesswrong.com/posts/cfkdxe32g3S7tG3oj/inequality-less-than-greater-than-democracy-less-than",
+  "outlet": "LessWrong",
+  "published": "2026-11-29",
+  "also": [],
+  "summary": "According to the excerpt, a LessWrong post by the user frmsaul argues that democracies accept inequality because it is sold as the price of growth, and that superintelligent AI doing all work would break that bargain: voters would turn against inequality, so a society could keep only two of inequality, democracy and superintelligence.",
+  "change": {
+   "kind": "argument",
+   "note": "A LessWrong post by frmsaul argues superintelligent AI would end the bargain that lets democracies tolerate inequality for growth."
+  },
+  "lenses": {
+   "public": "A LessWrong writer argues that if AI does all the work, voters will stop accepting wealth gaps once sold as the price of growth.",
+   "policy": "A LessWrong post by frmsaul predicts that capital gains, estate and wealth tax policy would face strong voter pressure once AI does all the work.",
+   "ideas": "The frmsaul post asks whether democracy can survive alongside large inequality once human work no longer drives economic growth."
+  },
+  "topics": [
+   "work-and-money",
+   "who-decides",
+   "where-it-goes"
+  ],
+  "people": [
+   {
+    "id": "frmsaul",
+    "role": "author"
+   }
+  ],
+  "orgs": [],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-11-29",
+  "via": {
+   "source": "lesswrong",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: written from the triage excerpt only, no fetch, no quotes. Author is known only by the LessWrong username frmsaul."
+ },
+ {
+  "id": "7585b8da3573",
+  "slug": "lesswrong-2026-11-29-runescape-ai-cyber-attack-outreach",
+  "kind": "essay",
+  "title": "RuneScape AI Cyber Attack - Outreach Opportunity?",
+  "url": "https://www.lesswrong.com/posts/7xmvLvEAqyReJ6F5v/runescape-ai-cyber-attack-outreach-opportunity",
+  "outlet": "LessWrong",
+  "published": "2026-11-29",
+  "also": [],
+  "summary": "According to the excerpt, a LessWrong post by the user Bendini says RuneScape has been hit by an AI-enabled cyber attack, and proposes that AI safety advocates reach out to the game's large, activist player community, which the post describes as run like a direct democracy.",
+  "change": {
+   "kind": "argument",
+   "note": "A LessWrong post by Bendini proposes AI safety outreach to RuneScape players after a reported AI-enabled attack on the game."
+  },
+  "lenses": {
+   "public": "A LessWrong writer says the online game RuneScape was hit by an AI-enabled cyber attack and suggests its players could become AI safety activists.",
+   "policy": "A LessWrong post by Bendini treats a reported AI-enabled attack on RuneScape as a chance to build public pressure on AI risks."
+  },
+  "topics": [
+   "security-and-war",
+   "everyday-life"
+  ],
+  "people": [
+   {
+    "id": "bendini",
+    "role": "author"
+   }
+  ],
+  "orgs": [
+   "jagex"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-11-29",
+  "via": {
+   "source": "lesswrong",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: excerpt only, no fetch, no quotes. The claim that RuneScape was hit by an AI-enabled cyber attack is the author's and is unverified here; the excerpt gives no source for it. Org id 'jagex' (RuneScape's developer) is from general knowledge, not from the excerpt; remove if unwanted. Author known only by the username Bendini."
+ },
+ {
+  "id": "9d49a7110f8c",
+  "slug": "lesswrong-2026-11-29-warning-shots-prosaic-alignment",
+  "kind": "essay",
+  "title": "Preventing warning shots isn’t what’s wrong with prosaic alignment",
+  "url": "https://www.lesswrong.com/posts/Gbsffo5YF4ABY2DZk/preventing-warning-shots-isn-t-what-s-wrong-with-prosaic",
+  "outlet": "LessWrong",
+  "published": "2026-11-29",
+  "also": [],
+  "summary": "According to the excerpt, Zephaniah Roe responds on LessWrong to the argument that safety work on today's models could raise extinction risk by preventing warning shots. Roe calls that reasoning needlessly complex and argues the real test is simpler: if such work does not help align superintelligence, there is no reason to do it.",
+  "change": {
+   "kind": "argument",
+   "note": "Zephaniah Roe argues on LessWrong that near-term safety work should be judged on whether it helps align superintelligence, not on warning shots."
+  },
+  "lenses": {
+   "public": "Zephaniah Roe asks whether making today's AI safer could hide dangers that would otherwise alarm the public, and says that is the wrong worry.",
+   "research": "Zephaniah Roe argues monitoring and training fixes for current models should be judged by whether they carry over to superintelligent systems.",
+   "ideas": "Zephaniah Roe questions whether it can be right to leave known AI risks in place so that visible failures build support for a pause."
+  },
+  "topics": [
+   "safeguards",
+   "beyond-control"
+  ],
+  "people": [
+   {
+    "id": "zephaniah-roe",
+    "role": "author"
+   }
+  ],
+  "orgs": [],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-11-29",
+  "via": {
+   "source": "lesswrong",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: written from the triage excerpt only, no fetch, no quotes. The rest of the post may go beyond the opening; check before featuring. Possibly related to lesswrong-2026-11-17-safety-bad-warning-shots-good (same debate), but no relation set without reading both."
+ },
+ {
   "id": "1b1ad1135220",
   "slug": "guardian-2026-11-28-ai-labs-encryption-bombshells",
   "kind": "news",
@@ -877,6 +1260,109 @@
    }
   ],
   "story": "uk-commons-ai-emerging-risks-debate-2026-11"
+ },
+ {
+  "id": "6febf49b07c6",
+  "slug": "coryalthoff-2026-11-28-ai-takes-every-job-who-buys",
+  "kind": "essay",
+  "title": "If AI takes every job who will buy things?",
+  "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+  "outlet": "coryalthoff.com",
+  "published": "2026-11-28",
+  "also": [
+   {
+    "outlet": "Hacker News",
+    "title": "If AI takes every job who will buy things?",
+    "url": "https://news.ycombinator.com/item?id=50679023"
+   }
+  ],
+  "summary": "According to its title, an essay on coryalthoff.com asks who would buy goods and services if AI took every job. It drew 59 points and 167 comments on Hacker News. We had no excerpt and did not read the essay, so its argument is not described here.",
+  "change": {
+   "kind": "repeat",
+   "note": "An essay on coryalthoff.com raises the familiar question of who buys goods if AI replaces all workers."
+  },
+  "lenses": {
+   "public": "An essay shared widely on Hacker News asks who would still have income to spend if AI took every job.",
+   "ideas": "The coryalthoff.com essay asks whether an economy can work when people no longer earn wages from work."
+  },
+  "topics": [
+   "work-and-money"
+  ],
+  "people": [],
+  "orgs": [],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-11-29",
+  "via": {
+   "source": "hacker-news-50-points",
+   "tier": 3
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: no fetch and the triage excerpt was empty, so this entry rests on the title alone. Hacker News poster is 'coryalthoff'; the author's name was not confirmed from the essay. Someone should read the essay before featuring it."
+ },
+ {
+  "id": "56cf051a928d",
+  "slug": "fox-2026-11-28-air-force-hack-sensitive-data",
+  "kind": "video",
+  "title": "Air Force hack could affect sensitive data, expert warns",
+  "url": "https://www.youtube.com/watch?v=isB9GMRMdFU",
+  "outlet": "Fox News",
+  "published": "2026-11-28",
+  "minutes": 10,
+  "views": 55137,
+  "also": [],
+  "summary": "According to the video description, Fox News' Alex Hogan and Morgan Wright, CEO of the National Center for Open and Unsolved Cases, discuss on 'Fox News Live' an Air Force hacking incident, divisions in the AI industry, and President Donald Trump's push for bipartisanship. The title says the hack could affect sensitive data.",
+  "change": {
+   "kind": "evidence",
+   "note": "Fox News covers a reported Air Force hacking incident that, per its title, could affect sensitive data."
+  },
+  "lenses": {
+   "public": "Fox News reports a hacking incident at the US Air Force that an expert warns could expose sensitive data.",
+   "policy": "Fox News' segment on an Air Force hack raises the question of how well US military systems are protected against cyber attacks."
+  },
+  "topics": [
+   "security-and-war"
+  ],
+  "people": [
+   {
+    "id": "alex-hogan",
+    "role": "speaker",
+    "title": "Fox News"
+   },
+   {
+    "id": "morgan-wright",
+    "role": "speaker",
+    "title": "CEO, National Center for Open and Unsolved Cases"
+   },
+   {
+    "id": "donald-trump",
+    "role": "mentioned",
+    "title": "President"
+   }
+  ],
+  "orgs": [
+   "fox-news",
+   "us-air-force"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-11-29",
+  "via": {
+   "source": "yt-fox-news",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: written from the YouTube description only, no transcript, no quotes. The description does not say whether AI was involved in the Air Force hack, or what was taken; a person should watch before featuring. Change kind 'evidence' assumes the segment reports the incident; it may only recap earlier reports."
  },
  {
   "id": "f17f53095716",
@@ -2439,6 +2925,54 @@
   },
   "notes": "Light lane: written from the video description only; what the speakers say AI's role was is unknown.",
   "story": "us-tech-outages-ai-patching-2026-11"
+ },
+ {
+  "id": "c90f7ac87d94",
+  "slug": "chosun-2026-11-27-characterai-bankruptcy-chat-auction",
+  "kind": "news",
+  "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+  "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ",
+  "outlet": "The Chosun Ilbo",
+  "published": "2026-11-27",
+  "also": [
+   {
+    "outlet": "Hacker News",
+    "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+    "url": "https://news.ycombinator.com/item?id=50681538"
+   }
+  ],
+  "summary": "According to its headline, a Chosun Ilbo English-language report says Character.AI's bankruptcy is auctioning the private conversations of 21 million users. We could not read the article itself, so the details behind the headline are unverified here.",
+  "change": {
+   "kind": "repeat",
+   "note": "The Chosun Ilbo reports on the planned sale of Character.AI users' chats in bankruptcy, a plan already covered in earlier entries"
+  },
+  "lenses": {
+   "public": "Chats people had with Character.AI's bots may be sold as an asset in the company's bankruptcy, according to a Chosun Ilbo headline.",
+   "policy": "The Character.AI bankruptcy tests whether private conversations with chatbots can be sold to a new owner like any other company asset."
+  },
+  "topics": [
+   "everyday-life",
+   "who-decides"
+  ],
+  "people": [],
+  "orgs": [
+   "character-ai"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-11-29",
+  "via": {
+   "source": "hacker-news-50-points",
+   "tier": 3
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "The Chosun page returned only its headline (7 words, likely built by JavaScript); the Wayback Machine attempt returned a 302 and failed; no also URLs and the triage excerpt was empty. Summary rests on the headline alone. Published date taken from the URL path (2026/11/27); triage gives the Hacker News post time 2026-11-28. The 21 million figure is the headline's and not checked against the article or the earlier Verge and TechCrunch entries.",
+  "story": "character-ai-disney-bankruptcy-2026-10"
  },
  {
   "id": "18add98f799d",
