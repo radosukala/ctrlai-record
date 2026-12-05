@@ -117,17 +117,28 @@ export function rankQuotes(ed: Edition, earlier: DayQuote[] = []): DayQuote[] {
 
 export const pickQuote = (ed: Edition, earlier: DayQuote[] = []): DayQuote | undefined => rankQuotes(ed, earlier)[0];
 
+/** Every day's card, worked out once from the first day on, so each day sees the same earlier picks. (Recomputing
+ *  only the last REST_DAYS days from an empty history let the days disagree about who was on the card, and a person
+ *  could come back inside the rest days.) */
+let cardChain: (DayQuote | undefined)[] | undefined;
+function cards(): (DayQuote | undefined)[] {
+  if (cardChain) return cardChain;
+  const chain: DayQuote[] = [];
+  cardChain = DAYS.map(day => {
+    const pick = pickQuote(dayEdition(day)!, chain);
+    if (pick) chain.push(pick);
+    return pick;
+  });
+  return cardChain;
+}
+
 /** The day's quotations for a run (the card first, then the alternatives), with the earlier days' picks worked out the
  *  same way, so the rules hold across days without any stored state. */
 export function quotesOfTheDay(run: string): DayQuote[] {
   const i = DAYS.indexOf(run);
   if (i < 0) return [];
-  const chain: DayQuote[] = [];
-  for (const day of DAYS.slice(Math.max(0, i - REST_DAYS), i)) {
-    const pick = pickQuote(dayEdition(day)!, chain);
-    if (pick) chain.push(pick);
-  }
-  return rankQuotes(dayEdition(run)!, chain);
+  const earlier = cards().slice(0, i).filter((p): p is DayQuote => Boolean(p));
+  return rankQuotes(dayEdition(run)!, earlier);
 }
 export const quoteOfTheDay = (run: string): DayQuote | undefined => quotesOfTheDay(run)[0];
 
