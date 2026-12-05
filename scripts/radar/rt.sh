@@ -33,7 +33,19 @@ inside_runs() {
   done
 }
 
+# The packages the type check, tests and posters need. On Dec 3 2026 node_modules vanished from this checkout (likely a
+# disk cleanup) and the Dec 4 and Dec 5 runs stopped at "tsc not found", unpublished. Reinstall from the lockfile instead.
+ensure_deps() {
+  if [ ! -x node_modules/.bin/tsc ] || [ ! -d node_modules/sharp ] || [ package-lock.json -nt node_modules/.package-lock.json ]; then
+    echo "node_modules is missing or stale: reinstalling from package-lock.json"
+    npm ci --no-audit --no-fund >/dev/null || die "npm ci failed; packages could not be restored"
+  fi
+}
+
 tool="${1:-}"; [ $# -gt 0 ] && shift
+case "$tool" in
+  start|finish|compose-dry) ensure_deps ;;
+esac
 case "$tool" in
   start)       bash scripts/radar/daily-start.sh "$@" ;;
   triage)      d="$(run_dir "${1:-}")"; inside_runs "${2:-}"; npx tsx scripts/radar/triage.ts "$d" "$2" ;;
