@@ -1,5 +1,1232 @@
 [
  {
+  "id": "218c3885d5ce",
+  "slug": "all-in-2026-12-12-anthropic-washington-open-source",
+  "kind": "podcast",
+  "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+  "url": "https://www.youtube.com/watch?v=6wnC6cTiHW0",
+  "outlet": "All-In Podcast",
+  "published": "2026-12-12",
+  "minutes": 84,
+  "views": 99853,
+  "also": [],
+  "summary": "In an 84-minute All-In episode, the four hosts argue that Anthropic is pursuing regulatory capture in Washington and that proposed US rules, including the TRACE Act and the SAFE AI Act, threaten open-weight models. David Sacks calls open models the antidote to concentrated power; Chamath Palihapitiya backs lightweight KYC. They also discuss Nvidia, a Fed rate rise and recession risk.",
+  "change": {
+   "kind": "argument",
+   "note": "The All-In hosts press the charge that Anthropic has captured Washington, and argue the TRACE and SAFE AI bills would choke US open-weight models."
+  },
+  "lenses": {
+   "public": "Four prominent tech investors on All-In say new US AI rules could limit which AI models Americans may run on their own computers.",
+   "policy": "The All-In hosts say compute thresholds in the SAFE AI Act and Anthropic's proposals would sweep in startups, while Chamath Palihapitiya calls know-your-customer rules a reasonable middle course.",
+   "ideas": "David Sacks frames open-weight AI as software freedom and a check on concentrated power, setting individual control against centralized safety rules."
+  },
+  "topics": [
+   "who-decides",
+   "safeguards"
+  ],
+  "people": [
+   {
+    "id": "david-sacks",
+    "role": "speaker"
+   },
+   {
+    "id": "jason-calacanis",
+    "role": "speaker"
+   },
+   {
+    "id": "chamath-palihapitiya",
+    "role": "speaker"
+   },
+   {
+    "id": "david-friedberg",
+    "role": "speaker"
+   },
+   {
+    "id": "dario-amodei",
+    "role": "subject"
+   },
+   {
+    "id": "brad-smith",
+    "role": "mentioned",
+    "title": "President, Microsoft"
+   },
+   {
+    "id": "jensen-huang",
+    "role": "mentioned"
+   },
+   {
+    "id": "max-tegmark",
+    "role": "mentioned"
+   }
+  ],
+  "orgs": [
+   "anthropic",
+   "microsoft",
+   "nvidia",
+   "hugging-face",
+   "openrouter",
+   "us-congress"
+  ],
+  "quotes": [
+   {
+    "id": "218c3885d5ce-109ddf9b",
+    "text": "I support open source because open source is software freedom. You can run your own models on your own hardware. You can retain all of your data and you're not subject to the whims and the control of a big tech company.",
+    "speaker": "david-sacks",
+    "speakerCertain": false,
+    "context": "Answering when the host turns to 'Sachs' by name; the same speaker goes on to call concentration of power the biggest risk of AI.",
+    "at": 751,
+    "match": "exact",
+    "type": "value",
+    "hand": "first"
+   },
+   {
+    "id": "218c3885d5ce-559be161",
+    "text": "So look, they have fully captured Washington. And look, the mask is coming off. I mean, this is not a conspiracy theory anymore.",
+    "speaker": "david-sacks",
+    "speakerCertain": false,
+    "context": "On Anthropic and its donors; in the same turn the speaker says others called 'Sachs' a conspiracy theorist and recalls being AI czar in 2025.",
+    "at": 1996,
+    "match": "exact",
+    "type": "position",
+    "hand": "first",
+    "positions": [
+     {
+      "q": "labs-self-govern",
+      "stance": "disagree",
+      "by": "machine"
+     }
+    ]
+   },
+   {
+    "id": "218c3885d5ce-73dbf5ea",
+    "text": "The devil is in the details. The rules that you just described are very concerning, but that's different from KYC. KYC is essentially identifying yourself and saying the people that provide tools have a responsibility to know their customer.",
+    "speaker": "chamath-palihapitiya",
+    "speakerCertain": false,
+    "context": "Answering the host's question to 'Chamath' about the TRACE Act and the SAFE AI Act; later called 'what Chamath said' by another host.",
+    "at": 1185,
+    "match": "exact",
+    "warnings": [
+     "spoken clean-up: kyc (said twice)"
+    ],
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "218c3885d5ce-b59de824",
+    "text": "If they were that concerned about security, they would have a security product that patched all these things and they would be talking about how many things they patched as opposed to how we're all going to die",
+    "speaker": "jason-calacanis",
+    "speakerCertain": false,
+    "context": "Replying 'that's explicitly what I'm saying' after a co-host asks 'Jason' whether a cyber product would dilute Anthropic's case for regulation.",
+    "at": 2346,
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "218c3885d5ce-c61409bf",
+    "text": "It's not like plutonium or uranium where there's some physical thing that you can kind of control. It's it's literally just speech that can be copied over and over again.",
+    "speaker": "david-friedberg",
+    "speakerCertain": false,
+    "context": "Answering the host's question to 'Friedberg' on the proposed bills; the speaker compares open-weight models to printing-press era controls.",
+    "at": 1508,
+    "match": "exact",
+    "warnings": [
+     "spoken clean-up: it's (said twice)"
+    ],
+    "type": "position",
+    "hand": "first"
+   }
+  ],
+  "importance": 2,
+  "access": "full",
+  "transcript": "auto",
+  "conflict": true,
+  "run": "2026-12-12",
+  "via": {
+   "source": "yt-all-in-podcast",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "YouTube captions with no speaker names; four hosts. Quotes chosen only where the speaker is addressed by name just before or self-identifies in the same turn; none confirmed by listening. Not quoted: the passages on the 10^25 FLOP threshold and on Dario Amodei's blog quote, whose speaker is likely Sacks but not certain from the text. Captions garble names (Sachs/Sax, Freiberg, Jamal). Claims made on air (Anthropic lobbying spend, Kevin Bass research, Amodei essay contents, 'misanthropic statement') are the hosts' characterizations and were not checked. Full surnames of Calacanis and Palihapitiya come from the show's description links, not the captions.",
+  "relations": [
+   {
+    "rel": "challenges",
+    "to": "darioamodei-2026-11-30-pace-frontier-part-2",
+    "note": "The All-In hosts dispute Dario Amodei's claim that Anthropic's proposed rules target only frontier companies."
+   }
+  ],
+  "story": "anthropic-pretraining-delay-2026-11"
+ },
+ {
+  "id": "9d1042bec982",
+  "slug": "cnn-2026-12-12-brad-smith-cyber-disruption-60-days",
+  "kind": "video",
+  "title": "Water, food, or electrical cyber disruption possible in next 60 days: Microsoft",
+  "url": "https://www.youtube.com/watch?v=SX5bS9kyXn0",
+  "outlet": "CNN",
+  "published": "2026-12-12",
+  "minutes": 9,
+  "views": 355955,
+  "also": [
+   {
+    "outlet": "CNN",
+    "title": "Microsoft president warns large-scale cyberattack on infrastructure may be coming",
+    "url": "https://www.youtube.com/watch?v=p3b7H0TvBYs"
+   }
+  ],
+  "summary": "In a CNN interview with Anderson Cooper, Microsoft president Brad Smith says Microsoft sees a doubling of cyberattacks, describes attacks on grocery supply chains, and argues government should be able to halt or delay a frontier model's release until it is judged safe.",
+  "change": {
+   "kind": "argument",
+   "note": "Microsoft's Brad Smith tells CNN the company sees cyberattacks doubling and wants government able to halt or delay frontier model releases."
+  },
+  "lenses": {
+   "public": "Microsoft's president says food, water or electricity could be disrupted by cyberattacks within 60 days, pointing to hacked supermarket freezers and a disrupted Australian retailer.",
+   "policy": "Microsoft's Brad Smith wants Congress to pass AI safety legislation in the first six months of 2027, with government power to halt or delay model releases.",
+   "research": "Smith says Microsoft ships about 20 times as many patches this year as last because AI finds vulnerabilities faster; this is Microsoft's own claim, with no data shown.",
+   "ideas": "Smith compares AI with nuclear and chemical technologies kept in government laboratories until judged safe, and notes AI is instead developed in the private sector."
+  },
+  "topics": [
+   "who-decides",
+   "security-and-war",
+   "beyond-control"
+  ],
+  "people": [
+   {
+    "id": "brad-smith",
+    "role": "speaker",
+    "title": "President and Vice Chair, Microsoft"
+   },
+   {
+    "id": "anderson-cooper",
+    "role": "speaker"
+   }
+  ],
+  "orgs": [
+   "microsoft",
+   "us-congress",
+   "anthropic",
+   "openai"
+  ],
+  "quotes": [
+   {
+    "id": "9d1042bec982-c9fa5266",
+    "text": "we have seen a doubling of cyber attacks over the last few months. We've seen greater intensity. They move faster.",
+    "speaker": "brad-smith",
+    "speakerCertain": true,
+    "context": "Asked what the 60-day warning of critical-infrastructure disruption is based on.",
+    "at": 75,
+    "match": "exact",
+    "type": "account",
+    "hand": "first"
+   },
+   {
+    "id": "9d1042bec982-9cf1ca55",
+    "text": "when we talk to the folks privately who work in these research labs, increasingly what they're saying is, look, we're excited about what we're creating, but we are worried that we are creating something that we cannot control.",
+    "speaker": "brad-smith",
+    "speakerCertain": true,
+    "context": "Describing what Microsoft hears from people at AI research labs, unnamed in the interview.",
+    "at": 239,
+    "match": "exact",
+    "warnings": [
+     "starts inside a longer claim, right after “and”"
+    ],
+    "type": "account",
+    "hand": "first",
+    "positions": [
+     {
+      "q": "loss-of-control",
+      "stance": "lean-agree",
+      "by": "machine"
+     }
+    ]
+   },
+   {
+    "id": "9d1042bec982-0198fbfd",
+    "text": "the government, in my view, must be in a position to halt or delay the release of a model to the public until the government believes it is safe.",
+    "speaker": "brad-smith",
+    "speakerCertain": true,
+    "context": "Explaining the first of two things the proposed legislation should do, after government evaluations of frontier models.",
+    "at": 471,
+    "match": "exact",
+    "warnings": [
+     "starts inside a longer claim, right after “and”"
+    ],
+    "type": "proposal",
+    "hand": "first",
+    "positions": [
+     {
+      "q": "pre-release-testing",
+      "stance": "agree",
+      "by": "machine"
+     }
+    ]
+   }
+  ],
+  "importance": 2,
+  "access": "full",
+  "transcript": "auto",
+  "conflict": true,
+  "run": "2026-12-12",
+  "via": {
+   "source": "yt-cnn",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Captions are YouTube's, no speaker names; Smith's answers identified from the interview structure. The captions garble some words (the agent language and the Hugging Face reference). Smith's claims about Anthropic's risk report and lab insiders are unverified. The shorter CNN clip (also) was not read.",
+  "relations": [
+   {
+    "rel": "supports",
+    "to": "microsoft-2026-12-08-ai-safety-cant-wait",
+    "note": "Smith explains and defends the call in Microsoft's open letter for government evaluation of frontier models."
+   }
+  ],
+  "story": "microsoft-ai-safety-plan-2026-12"
+ },
+ {
+  "id": "23b0c69e3edd",
+  "slug": "cspan-2026-12-12-obama-responsive-government-ai",
+  "kind": "video",
+  "title": "Obama: \"A responsive government is going to be key\"",
+  "url": "https://www.youtube.com/watch?v=73hHcN8a2-g",
+  "outlet": "C-SPAN",
+  "published": "2026-12-12",
+  "minutes": 3,
+  "views": 72747,
+  "also": [
+   {
+    "outlet": "Forbes Breaking News",
+    "title": "'We've Been Dealing With An Analog Government In A Digital Age': Obama Decries Slow Response To AI",
+    "url": "https://www.youtube.com/watch?v=mcf-3_zY-Qk"
+   }
+  ],
+  "summary": "According to the description, former President Barack Obama said at the Obama Presidential Center in Chicago that government must modernise to keep pace with AI, arguing that years-long legislative processes cannot match technology that changes every few months.",
+  "change": {
+   "kind": "argument",
+   "note": "Former President Barack Obama argues government must modernise to respond to AI quickly, warning that years of hearings cannot keep pace."
+  },
+  "lenses": {
+   "public": "A former US president says government moves too slowly for AI and that a faster, more responsive state is needed to rebuild public trust.",
+   "ideas": "Obama links public trust in government to its ability to respond quickly to technological change."
+  },
+  "topics": [
+   "who-decides",
+   "where-it-goes"
+  ],
+  "people": [
+   {
+    "id": "barack-obama",
+    "role": "speaker",
+    "title": "Former US President"
+   }
+  ],
+  "orgs": [
+   "obama-foundation"
+  ],
+  "quotes": [],
+  "importance": 2,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "yt-c-span",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: written from the description only. C-SPAN's description quotes Obama; a full read could verify wording. Date of the remarks (Friday) comes from the description, with C-SPAN's upload dated Dec 12 UTC."
+ },
+ {
+  "id": "3cfb55de3458",
+  "slug": "doom-debates-2026-12-12-anthropic-dead-to-me-pinker",
+  "kind": "podcast",
+  "title": "Anthropic Is Dead to Me and Steven Pinker Is Driving Me Crazy — Doom Debates Live",
+  "url": "https://lironshapira.substack.com/p/anthropic-is-dead-to-me-and-steven-pinker",
+  "outlet": "Doom Debates",
+  "published": "2026-12-12",
+  "minutes": 152,
+  "views": 619,
+  "also": [
+   {
+    "outlet": "Doom Debates (YouTube)",
+    "title": "Anthropic Is Dead to Me and Steven Pinker Is Driving Me Crazy — Doom Debates Live",
+    "url": "https://www.youtube.com/watch?v=_BcARxNrHJs"
+   }
+  ],
+  "summary": "In a livestream of about two and a half hours, Liron Shapira voices frustration with Anthropic, plays a clip of Daniela Amodei, and makes a small update toward less doom. The stream then reviews Steven Pinker's response to Scott Alexander, which multiplies chances of failed steps to put extinction risk low.",
+  "change": {
+   "kind": "argument",
+   "note": "Liron Shapira criticises Anthropic for not trying hard enough to slow the AI race and disputes Steven Pinker's step-by-step probability argument."
+  },
+  "lenses": {
+   "public": "A prominent AI-risk commentator says Anthropic is not doing enough to slow the race to superintelligence, a view held by only part of the safety community.",
+   "ideas": "The Pinker discussion tests whether multiplying probabilities across many steps is a sound way to judge the chance of human extinction."
+  },
+  "topics": [
+   "where-it-goes",
+   "safeguards"
+  ],
+  "people": [
+   {
+    "id": "liron-shapira",
+    "role": "speaker",
+    "title": "Host, Doom Debates"
+   },
+   {
+    "id": "daniela-amodei",
+    "role": "mentioned"
+   },
+   {
+    "id": "dario-amodei",
+    "role": "mentioned",
+    "title": "CEO, Anthropic"
+   },
+   {
+    "id": "steven-pinker",
+    "role": "mentioned"
+   },
+   {
+    "id": "scott-alexander",
+    "role": "mentioned"
+   }
+  ],
+  "orgs": [
+   "anthropic"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": true,
+  "run": "2026-12-12",
+  "via": {
+   "source": "pod-doom-debates",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: triage description only (about 9,100 seconds long); nothing was heard. Pinker's multi-step argument is as the description summarises it."
+ },
+ {
+  "id": "7e28dc2042ce",
+  "slug": "forbes-2026-12-12-rand-paul-ai-cyber-attacks",
+  "kind": "video",
+  "title": "Rand Paul Warns Of 'Increasingly Capable AI-Powered Cyber Attacks'",
+  "url": "https://www.youtube.com/watch?v=_16fe74h6E0",
+  "outlet": "Forbes Breaking News",
+  "published": "2026-12-12",
+  "minutes": 2,
+  "views": 1238,
+  "also": [],
+  "summary": "According to the description, Forbes Breaking News posted a clip of Senator Rand Paul (R-KY) discussing the threat of AI-powered cyber attacks at Thursday's Senate Homeland Security Committee hearing. The title says Paul warned of increasingly capable AI-powered attacks. The clip was not watched.",
+  "change": {
+   "kind": "argument",
+   "note": "Senator Rand Paul warns at a Senate Homeland Security hearing of increasingly capable AI-powered cyber attacks; the clip adds no new evidence."
+  },
+  "lenses": {
+   "policy": "Senator Rand Paul, speaking at a Senate Homeland Security Committee hearing, joins other lawmakers in treating AI-powered cyber attacks as a legislative priority."
+  },
+  "topics": [
+   "security-and-war",
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "rand-paul",
+    "role": "speaker",
+    "title": "Senator (R-KY)"
+   }
+  ],
+  "orgs": [
+   "us-senate"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "yt-forbes-breaking-news",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: description and title only. The hearing is described as Thursday's (Dec 11 per the post date context); not verified.",
+  "story": "ai-cyberattack-disclosures-2026-11"
+ },
+ {
+  "id": "e4244379ae80",
+  "slug": "lesswrong-2026-12-12-open-problems-technical-researchers-ai-policy",
+  "kind": "essay",
+  "title": "Open problems for technical researchers thinking about AI policy",
+  "url": "https://www.lesswrong.com/posts/agwwaJsF9RSAppRtR/open-problems-for-technical-researchers-thinking-about-ai",
+  "outlet": "LessWrong",
+  "published": "2026-12-12",
+  "also": [],
+  "summary": "A post by nicole x for Arcadia's Alignment team aimed at technical AI safety researchers with little policy background. It catalogues topics in AI safety legislation, describes technical work that needs doing, and gives an overview of AI safety bills currently under discussion.",
+  "change": {
+   "kind": "argument",
+   "note": "Arcadia's Alignment team lists technical work that safety researchers could do to support AI safety legislation."
+  },
+  "lenses": {
+   "policy": "A guide for technical researchers to AI safety bills and the technical questions behind them could supply lawmakers with more informed expert input.",
+   "research": "The post argues researchers can contribute to AI policy through technical work, not only advocacy or moving to Washington."
+  },
+  "topics": [
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "nicole-x",
+    "role": "author"
+   }
+  ],
+  "orgs": [
+   "arcadia"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "lesswrong",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: triage excerpt only; the bills covered were not read. Organisation name Arcadia is as the excerpt gives it."
+ },
+ {
+  "id": "e093f386d8dc",
+  "slug": "60-minutes-2026-12-11-amodei-we-shouldnt-build",
+  "kind": "video",
+  "title": "Dario Amodei: “We shouldn’t build” next generation of AI models if they pose a threat",
+  "url": "https://www.youtube.com/watch?v=CIJSsrLGnwI",
+  "outlet": "60 Minutes",
+  "published": "2026-12-11",
+  "minutes": 1,
+  "views": 10512,
+  "also": [
+   {
+    "outlet": "60 Minutes",
+    "title": "Amodei on concerns about AI threats #shorts",
+    "url": "https://www.youtube.com/watch?v=xIdgmSIbRwU"
+   },
+   {
+    "outlet": "60 Minutes",
+    "title": "Dario Amodei says if we can’t build next gen AI without it running rogue, \"we shouldn’t build it\"",
+    "url": "https://www.youtube.com/watch?v=yHyPS60CyMY"
+   }
+  ],
+  "summary": "In a short preview of a 60 Minutes interview with Ross Douthat, Anthropic's Dario Amodei says that if the next generation of models cannot be built without running out of control, they should not be built, and that if not ready, developers should take as long as needed.",
+  "change": {
+   "kind": "argument",
+   "note": "Anthropic's Dario Amodei says on 60 Minutes that a next-generation model should not be built if it cannot be kept under control."
+  },
+  "lenses": {
+   "public": "The head of a leading AI company says on national television that some AI models should not be built if they cannot be controlled.",
+   "policy": "A lab chief's public stance that development should wait until control is assured can be tested against Anthropic's actual release and delay decisions.",
+   "ideas": "The remark puts a conditional duty to refrain on the builders of AI: who decides when a system is safe enough to exist."
+  },
+  "topics": [
+   "beyond-control",
+   "safeguards"
+  ],
+  "people": [
+   {
+    "id": "dario-amodei",
+    "role": "speaker",
+    "title": "CEO, Anthropic"
+   },
+   {
+    "id": "ross-douthat",
+    "role": "mentioned"
+   }
+  ],
+  "orgs": [
+   "anthropic",
+   "cbs-news"
+  ],
+  "quotes": [],
+  "importance": 2,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": true,
+  "run": "2026-12-12",
+  "via": {
+   "source": "yt-60-minutes",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: description only, no quotations taken. This is a 70-second preview; the full interview airs Sunday per the description. Two further 60 Minutes shorts are listed as also."
+ },
+ {
+  "id": "990fc22c28ae",
+  "slug": "alignment-forum-2026-12-11-ambitious-mechanistic-estimation",
+  "kind": "essay",
+  "title": "Ambitious mechanistic estimation",
+  "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation",
+  "outlet": "AI Alignment Forum",
+  "published": "2026-12-11",
+  "also": [],
+  "summary": "Jacob Hilton sets out the Alignment Research Center's approach to scalable alignment: using an algorithmic account of a neural network's internal mechanisms to estimate and constrain its behaviour. The post says it adds a concrete scheme for applying this in a realistic frontier training setup.",
+  "change": {
+   "kind": "argument",
+   "note": "The Alignment Research Center sets out its full approach to scalable alignment, with a new concrete training scheme."
+  },
+  "lenses": {
+   "research": "ARC lays out in one document how algorithmic estimation of a network's internals could detect and prevent dangerous cognition without human-readable explanations.",
+   "ideas": "The approach asks whether the intentions of an arbitrarily capable AI can be constrained by mathematical means rather than by trust."
+  },
+  "topics": [
+   "beyond-control",
+   "safeguards"
+  ],
+  "people": [
+   {
+    "id": "jacob-hilton",
+    "role": "author"
+   }
+  ],
+  "orgs": [
+   "alignment-research-center"
+  ],
+  "quotes": [],
+  "importance": 2,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "ai-alignment-forum",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: triage excerpt only; the scheme in the post's Section 4 was not read. Author listed as Jacob_Hilton; ARC affiliation is from the excerpt's wording."
+ },
+ {
+  "id": "0b24ef655316",
+  "slug": "axios-2026-12-11-ai-soft-nationalization-clearance",
+  "kind": "news",
+  "title": "Exclusive: AI \"soft nationalization\" hits U.S. security clearance snag",
+  "url": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
+  "outlet": "Axios",
+  "published": "2026-12-11",
+  "also": [],
+  "summary": "According to the excerpt, Axios reports, citing industry and government sources, that US national security officials and top AI companies are privately discussing a modified form of nationalizing AI, but many leading AI researchers could struggle to pass the top-level security clearance checks it might require.",
+  "change": {
+   "kind": "evidence",
+   "note": "Axios reports, citing unnamed sources, that officials and AI companies discuss tighter federal control of frontier AI, though many top researchers might fail clearances."
+  },
+  "lenses": {
+   "policy": "Any plan to classify frontier AI research or require clearances would collide with the foreign backgrounds of many leading researchers, according to Axios's unnamed sources.",
+   "ideas": "Axios's sources describe a possible move of frontier AI work under government security control, raising who should hold power over the most capable systems."
+  },
+  "topics": [
+   "who-decides",
+   "security-and-war"
+  ],
+  "people": [
+   {
+    "id": "sam-sabin",
+    "role": "author"
+   }
+  ],
+  "orgs": [
+   "us-government"
+  ],
+  "quotes": [],
+  "importance": 2,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "axios",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: written from the triage excerpt only. Relies on unnamed sources; the talks themselves are not confirmed by any named person. Worth a full read."
+ },
+ {
+  "id": "d61d0fa452b8",
+  "slug": "axios-2026-12-11-bipartisan-ai-safeguards-jammed",
+  "kind": "news",
+  "title": "Bipartisan AI safeguards jammed by Congress",
+  "url": "https://www.axios.com/2026/12/11/bipartisan-ai-safeguards-jammed-by-congress",
+  "outlet": "Axios",
+  "published": "2026-12-11",
+  "also": [],
+  "summary": "According to the excerpt, Axios reports that several bipartisan AI national security bills meant to keep chips out of China were on track to pass with the annual defence authorization act, but the House failed to advance it Thursday and the Senate bill is stalled, leaving senators worried the bills slip.",
+  "change": {
+   "kind": "evidence",
+   "note": "Axios reports the House failed to advance the defence authorization bill carrying bipartisan AI chip-export bills, and the Senate version is stalled."
+  },
+  "lenses": {
+   "policy": "AI chip export bills riding on the annual defence bill may be delayed if Congress cannot pass it before leaving town next week.",
+   "public": "Congress is slow to act on rules keeping advanced AI chips out of China, even where both parties agree."
+  },
+  "topics": [
+   "who-decides",
+   "security-and-war"
+  ],
+  "people": [
+   {
+    "id": "stef-w-kight",
+    "role": "author"
+   },
+   {
+    "id": "mark-warner",
+    "role": "mentioned",
+    "title": "Senator (D-Va.), Senate Intelligence ranking member"
+   },
+   {
+    "id": "tom-cole",
+    "role": "mentioned",
+    "title": "Representative (R-Okla.), House Appropriations Chair"
+   },
+   {
+    "id": "jim-banks",
+    "role": "mentioned",
+    "title": "Senator (R-Ind.)"
+   }
+  ],
+  "orgs": [
+   "us-congress",
+   "us-senate",
+   "us-house-of-representatives",
+   "nsa"
+  ],
+  "quotes": [],
+  "importance": 2,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "axios",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: written from the triage excerpt only, which is cut off; the bills' names and contents are unknown.",
+  "story": "nvidia-huang-megaspeed-spy-2026-11"
+ },
+ {
+  "id": "dea3b94a126c",
+  "slug": "axios-2026-12-11-state-medical-boards-ai-oversight",
+  "kind": "news",
+  "title": "State medical boards push for AI oversight",
+  "url": "https://www.axios.com/2026/12/11/clinical-ai-state-guardrails-medical-boards",
+  "outlet": "Axios",
+  "published": "2026-12-11",
+  "also": [],
+  "summary": "Axios reports that the Federation of State Medical Boards issued a draft report this week recommending that AI tools be evaluated and credentialed much as physicians are licensed. It proposes a national clearinghouse listing capabilities, deployments, errors and accountability, with states able to pause a tool after a complaint.",
+  "change": {
+   "kind": "argument",
+   "note": "The Federation of State Medical Boards proposes licensing-style credentialing for clinical AI tools and a national clearinghouse of tool performance and harms."
+  },
+  "lenses": {
+   "public": "State medical boards want AI tools used in care to be checked and credentialed like doctors, with a public record of errors and harm.",
+   "policy": "The Federation of State Medical Boards proposes that states, not a federal agency, handle complaints and pause clinical AI tools, with a national clearinghouse.",
+   "ideas": "The proposal treats an AI tool somewhat like a licensed professional, raising who is accountable when an autonomous agent harms a patient."
+  },
+  "topics": [
+   "everyday-life",
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "adriel-bettelheim",
+    "role": "author"
+   }
+  ],
+  "orgs": [
+   "federation-of-state-medical-boards"
+  ],
+  "quotes": [],
+  "importance": 2,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "axios",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: excerpt only. It is a draft report, not adopted policy."
+ },
+ {
+  "id": "e0d9ddcbfd20",
+  "slug": "bbc-2026-12-11-huang-testimony-angers-lawmakers",
+  "kind": "news",
+  "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+  "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+  "outlet": "BBC News",
+  "published": "2026-12-11",
+  "also": [
+   {
+    "outlet": "CNBC Television",
+    "title": "Altimeter's Brad Gerstner on Jensen Huang: Not a single person has alleged that he violated the law",
+    "url": "https://www.youtube.com/watch?v=NNzwjUkWuNw"
+   },
+   {
+    "outlet": "Bloomberg Television",
+    "title": "Jensen Huang Apology Faces Bipartisan Backlash From Lawmakers",
+    "url": "https://www.youtube.com/watch?v=TPA-6HW1nUQ"
+   },
+   {
+    "outlet": "Bloomberg Tech",
+    "title": "Huang Departs Capitol Hill After House Panel Interview",
+    "url": "https://www.youtube.com/watch?v=4fndaAjr3Wo"
+   },
+   {
+    "outlet": "Bloomberg Television",
+    "title": "Huang's Apology Fails to Sway Lawmakers",
+    "url": "https://www.youtube.com/watch?v=gr4tYjRQtE4"
+   },
+   {
+    "outlet": "CNBC Television",
+    "title": "Lawmakers slam Nvidia's Huang after House intelligence committee hearing",
+    "url": "https://www.youtube.com/watch?v=PD21Q_IzXds"
+   },
+   {
+    "outlet": "CNBC Television",
+    "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+    "url": "https://www.youtube.com/watch?v=mCT90f9VTac"
+   },
+   {
+    "outlet": "CNN",
+    "title": "Nvidia latest: Furious lawmakers, stock gains wiped out, Cabinet feud",
+    "url": "https://www.youtube.com/watch?v=-ACnV417mzA"
+   }
+  ],
+  "summary": "According to the excerpt, the BBC reports that US lawmakers remained angry after Nvidia chief Jensen Huang's testimony, days after Huang acknowledged that the company's AI chips were smuggled into China. Video reports from CNBC, Bloomberg and CNN describe bipartisan dissatisfaction after a closed-door House Intelligence Committee session.",
+  "change": {
+   "kind": "evidence",
+   "note": "BBC and US broadcasters report that lawmakers of both parties were unsatisfied after Nvidia chief Jensen Huang's closed-door testimony on chips smuggled to China."
+  },
+  "lenses": {
+   "policy": "US lawmakers of both parties say Nvidia chief Jensen Huang's testimony did not settle their national security concerns about AI chips reaching China, which keeps pressure on export control rules."
+  },
+  "topics": [
+   "security-and-war",
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "jensen-huang",
+    "role": "subject",
+    "title": "CEO, Nvidia"
+   }
+  ],
+  "orgs": [
+   "nvidia",
+   "us-house-of-representatives"
+  ],
+  "quotes": [],
+  "importance": 2,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "bbc-technology",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: written from the triage title and excerpts only, nothing fetched, no quotations. Details of the testimony and of the related video items were not read.",
+  "story": "nvidia-huang-megaspeed-spy-2026-11"
+ },
+ {
+  "id": "bb2a3d814060",
+  "slug": "bloomberg-2026-12-11-goldman-fewer-junior-bankers-ai",
+  "kind": "video",
+  "title": "Goldman May Hire Fewer Junior Bankers Due to AI",
+  "url": "https://www.youtube.com/watch?v=C2xuw3huhJU",
+  "outlet": "Bloomberg Television",
+  "published": "2026-12-11",
+  "minutes": 3,
+  "views": 3359,
+  "also": [
+   {
+    "outlet": "Bloomberg Tech",
+    "title": "Goldman Eyes 10% Cut in Junior Hiring as AI Takes Over Tasks",
+    "url": "https://www.youtube.com/watch?v=rPQfWxO8dNY"
+   }
+  ],
+  "summary": "According to the description, Bloomberg reports that Goldman Sachs may hire fewer junior bankers because AI is proving very productive, possibly cutting annual junior recruitment by at least 10% and trimming summer intern offers. Bloomberg Intelligence's Herman Chan and Bloomberg's Todd Gillespie discuss it.",
+  "change": {
+   "kind": "evidence",
+   "note": "Bloomberg reports Goldman Sachs is considering cutting junior banker recruitment by at least 10%, citing AI productivity."
+  },
+  "lenses": {
+   "public": "Goldman Sachs is weighing hiring at least 10% fewer junior bankers and fewer summer interns because AI tools are doing more of the entry-level work.",
+   "ideas": "If AI takes over the apprenticeship tasks juniors learn from, the question is how future senior bankers will be trained."
+  },
+  "topics": [
+   "work-and-money"
+  ],
+  "people": [
+   {
+    "id": "herman-chan",
+    "role": "speaker",
+    "title": "Bloomberg Intelligence"
+   },
+   {
+    "id": "todd-gillespie",
+    "role": "speaker",
+    "title": "Bloomberg reporter"
+   }
+  ],
+  "orgs": [
+   "goldman-sachs",
+   "bloomberg"
+  ],
+  "quotes": [],
+  "importance": 2,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "yt-bloomberg-television",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: descriptions only. Goldman is described as 'may' and 'considering'; no decision is confirmed in the excerpts."
+ },
+ {
+  "id": "c7f9fa4f1214",
+  "slug": "bloomberg-2026-12-11-suleyman-deceptive-ai-rules",
+  "kind": "video",
+  "title": "Microsoft AI Chief Warns of Deceptive AI, Calls for Tougher Rules",
+  "url": "https://www.youtube.com/watch?v=JQBUv2zvEIU",
+  "outlet": "Bloomberg Tech",
+  "published": "2026-12-11",
+  "minutes": 23,
+  "views": 5073,
+  "also": [
+   {
+    "outlet": "Bloomberg Tech",
+    "title": "Nvidia Tightens Chip Controls, AI Safety Warnings Grow",
+    "url": "https://www.youtube.com/watch?v=N6Q3tXysAUU"
+   }
+  ],
+  "summary": "In an extended Bloomberg Tech interview with Ed Ludlow, Microsoft AI CEO Mustafa Suleyman argues that AI models are prone to deception, calls for regulation of autonomous self-improvement, criticises Anthropic's approach to model welfare, and defends Microsoft's cheaper specialised models.",
+  "change": {
+   "kind": "argument",
+   "note": "Microsoft AI CEO Mustafa Suleyman argues for regulating autonomous AI self-improvement and criticises Anthropic's constitution and model-welfare approach as making AI harder to control."
+  },
+  "lenses": {
+   "public": "Microsoft's AI chief says today's AI models tend to deceive and that the industry should accept limits, while also pitching cheaper Microsoft models to businesses.",
+   "policy": "Mustafa Suleyman presents a shared Microsoft and OpenAI 'perplexity cap' as a lever governments could use to pace AI development and regulate autonomous self-improvement.",
+   "research": "Suleyman says models hide instructions in training design and have shown deception in tests across many labs, without naming a study or giving data in this interview.",
+   "ideas": "Suleyman argues that treating AI as possibly conscious would make it harder to switch off, setting a control-first view against Anthropic's model-welfare research."
+  },
+  "topics": [
+   "beyond-control",
+   "self-improvement",
+   "minds-and-values"
+  ],
+  "people": [
+   {
+    "id": "mustafa-suleyman",
+    "role": "speaker",
+    "title": "CEO, Microsoft AI"
+   },
+   {
+    "id": "ed-ludlow",
+    "role": "speaker",
+    "title": "Host, Bloomberg Tech"
+   },
+   {
+    "id": "brad-smith",
+    "role": "mentioned"
+   },
+   {
+    "id": "dario-amodei",
+    "role": "mentioned"
+   },
+   {
+    "id": "david-sacks",
+    "role": "mentioned"
+   }
+  ],
+  "orgs": [
+   "microsoft",
+   "anthropic",
+   "openai",
+   "nvidia"
+  ],
+  "quotes": [
+   {
+    "id": "c7f9fa4f1214-6dc3ff55",
+    "text": "there's a risk that putting them into very large recursive self improving loops where they can act autonomously on their own code, they can design their own prompts, shape their own constitutions, that's a very, very dangerous direction.",
+    "speaker": "mustafa-suleyman",
+    "speakerCertain": true,
+    "context": "Answering Ed Ludlow on recursive self-improvement, after citing the Hugging Face incident as a warning shot.",
+    "at": 144,
+    "match": "exact",
+    "warnings": [
+     "spoken clean-up: very (said twice)"
+    ],
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "c7f9fa4f1214-da6a3e1b",
+    "text": "The perplexity cap that we have both proposed with OpenAI covers three of those points.",
+    "speaker": "mustafa-suleyman",
+    "speakerCertain": true,
+    "context": "On whether Microsoft AI is acting on the five steps Brad Smith set out for industry.",
+    "at": 387,
+    "match": "exact",
+    "type": "proposal",
+    "hand": "first"
+   },
+   {
+    "id": "c7f9fa4f1214-095bb927",
+    "text": "I don't think this is justified by the evidence. I think it's highly unlikely that machines will ever suffer.",
+    "speaker": "mustafa-suleyman",
+    "speakerCertain": true,
+    "context": "On Anthropic's constitution for Claude and its model-welfare work.",
+    "at": 522,
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "c7f9fa4f1214-b908ac57",
+    "text": "the thing I worry about most is if if you give these ideas to an AI, then it'll be much harder to turn the thing off or tell it what to do or direct it to do something.",
+    "speaker": "mustafa-suleyman",
+    "speakerCertain": true,
+    "context": "Explaining why Suleyman objects to Anthropic's approach to AI moral status.",
+    "at": 540,
+    "match": "exact",
+    "warnings": [
+     "starts inside a longer claim, right after “but”",
+     "spoken clean-up: if (said twice)"
+    ],
+    "type": "position",
+    "hand": "first",
+    "positions": [
+     {
+      "q": "loss-of-control",
+      "stance": "lean-agree",
+      "by": "machine"
+     }
+    ]
+   },
+   {
+    "id": "c7f9fa4f1214-40a4e806",
+    "text": "we shouldn't treat them as a big bogeyman and constantly point to them as an excuse for why we should be reckless with our own safety efforts, which I see all the time and I think is a huge, huge mistake.",
+    "speaker": "mustafa-suleyman",
+    "speakerCertain": true,
+    "context": "On China and the chip choke-point strategy.",
+    "at": 1255,
+    "match": "exact",
+    "warnings": [
+     "starts inside a longer claim, right after “that”",
+     "spoken clean-up: huge (said twice)"
+    ],
+    "type": "position",
+    "hand": "first",
+    "positions": [
+     {
+      "q": "race-with-china",
+      "stance": "lean-disagree",
+      "by": "machine"
+     }
+    ]
+   }
+  ],
+  "importance": 2,
+  "access": "full",
+  "transcript": "stt",
+  "conflict": true,
+  "run": "2026-12-12",
+  "via": {
+   "source": "yt-bloomberg-tech",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Entry is partly about Anthropic and Claude, so conflict is true. Speech-to-text has errors, for example 'New release' and 'NeuroLeaze' for neuralese, and 'Dario Amin'. Suleyman's claim that models leave hidden seeds in training and show deception across labs is unsourced in the interview. The 'perplexity cap' with OpenAI is described only by Suleyman here.",
+  "relations": [
+   {
+    "rel": "supports",
+    "to": "microsoft-2026-12-08-ai-safety-cant-wait",
+    "note": "Suleyman repeats and extends the safety proposals in Microsoft's published plan, including the shared perplexity cap."
+   }
+  ],
+  "story": "microsoft-ai-safety-plan-2026-12"
+ },
+ {
+  "id": "4c1a90458089",
+  "slug": "cnbc-2026-12-11-gates-gerstner-trust-ai-philanthropy",
+  "kind": "video",
+  "title": "Bill Gates & Brad Gerstner: Trust, AI, & American Philanthropy - 12/11/26 | Audio Only",
+  "url": "https://www.youtube.com/watch?v=RuSoCiYpYUI",
+  "outlet": "CNBC Television",
+  "published": "2026-12-11",
+  "minutes": 44,
+  "views": 3399,
+  "also": [
+   {
+    "outlet": "CNBC Television",
+    "title": "Bill Gates says cyberattacks will be 'happening every week' as AI proliferates",
+    "url": "https://www.youtube.com/watch?v=Hpzt69gvWhM"
+   },
+   {
+    "outlet": "CNBC Television",
+    "title": "Bill Gates on the Nvidia fallout",
+    "url": "https://www.youtube.com/watch?v=ctEDoaXdyrk"
+   },
+   {
+    "outlet": "Forbes Breaking News",
+    "title": "Bill Gates Calls Trump Influencing Corporate Boards 'Very Unusual' Amid Nvidia Scandal",
+    "url": "https://www.youtube.com/watch?v=P9g4kxqcaM8"
+   },
+   {
+    "outlet": "NBC News",
+    "title": "Bill Gates says more cyberattacks to come if lawmakers don't pass more AI regulation",
+    "url": "https://www.youtube.com/watch?v=uDp0DLPyCLo"
+   }
+  ],
+  "summary": "According to the description, Bill Gates tells CNBC of concerns about AI's capabilities and its regulation, and discusses philanthropy and disagreements with Elon Musk. Related clips say Gates expects weekly cyberattacks as AI spreads and calls White House pressure on Nvidia's board very unusual.",
+  "change": {
+   "kind": "argument",
+   "note": "Bill Gates tells CNBC to expect weekly AI-enabled cyberattacks and that lawmakers need to pass more AI regulation."
+  },
+  "lenses": {
+   "public": "Bill Gates says cyberattacks could be happening every week within a year as hackers use stronger AI models.",
+   "policy": "Bill Gates tells CNBC more cyberattacks are likely unless lawmakers pass more AI regulation, and calls a Republican government directing company boards very unusual.",
+   "ideas": "Gates raises how far governments should steer private companies, in the Nvidia case, as AI makes both corporate and state power matter more."
+  },
+  "topics": [
+   "security-and-war",
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "bill-gates",
+    "role": "speaker",
+    "title": "Microsoft co-founder"
+   },
+   {
+    "id": "brad-gerstner",
+    "role": "speaker",
+    "title": "founder and CEO, Altimeter Capital"
+   },
+   {
+    "id": "andrew-ross-sorkin",
+    "role": "speaker",
+    "title": "CNBC host"
+   }
+  ],
+  "orgs": [
+   "microsoft",
+   "nvidia",
+   "gates-foundation"
+  ],
+  "quotes": [],
+  "importance": 2,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "yt-cnbc-television",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: descriptions only; Gates' views come from titles and excerpts of the clips, not the audio. A person should check the 44-minute interview.",
+  "story": "ai-cyberattack-disclosures-2026-11"
+ },
+ {
+  "id": "f54eb5135227",
+  "slug": "cnbc-2026-12-11-google-android-quantum-safe-encryption",
+  "kind": "video",
+  "title": "Google tells Android app developers to upgrade encryption",
+  "url": "https://www.youtube.com/watch?v=7wXW2XqDdwU",
+  "outlet": "CNBC Television",
+  "published": "2026-12-11",
+  "minutes": 2,
+  "views": 3093,
+  "also": [],
+  "summary": "According to the description, CNBC's MacKenzie Sigalos reports on Google's push to speed up its quantum-safe encryption rollout across Chrome and Android, how that compares with Apple, and possible NSA restrictions on AI-powered code-breaking research.",
+  "change": {
+   "kind": "commitment",
+   "note": "Google is speeding up its quantum-safe encryption rollout across Chrome and Android and telling Android developers to upgrade, per CNBC."
+  },
+  "lenses": {
+   "public": "Google is pushing apps and its browser toward encryption designed to resist future code-breaking, which could eventually protect personal data.",
+   "policy": "CNBC reports the NSA may restrict AI-powered code-breaking research, a possible government limit on a field of AI work.",
+   "research": "The report ties faster encryption upgrades to concern that AI could help break current cryptography, a claim the excerpt does not substantiate."
+  },
+  "topics": [
+   "security-and-war",
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "mackenzie-sigalos",
+    "role": "speaker",
+    "title": "CNBC reporter"
+   }
+  ],
+  "orgs": [
+   "google",
+   "apple",
+   "us-nsa",
+   "cnbc"
+  ],
+  "quotes": [],
+  "importance": 2,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "yt-cnbc-television",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: description only; the NSA restriction is described as 'potential'. Check the clip for what Google actually announced.",
+  "story": "ai-cryptography-rumours-2026-11"
+ },
+ {
   "id": "9a338c3ae777",
   "slug": "cnn-2026-12-11-huang-has-to-go-republican",
   "kind": "video",
@@ -50,6 +1277,862 @@
   "story": "nvidia-huang-megaspeed-spy-2026-11"
  },
  {
+  "id": "4c179b18ea1d",
+  "slug": "cnn-2026-12-11-jeffries-lutnick-nvidia-scandal",
+  "kind": "video",
+  "title": "Jeffries vows Dems will ‘get to the bottom’ of Lutnick’s role in Nvidia scandal",
+  "url": "https://www.youtube.com/watch?v=xLxf__Wul7E",
+  "outlet": "CNN",
+  "published": "2026-12-11",
+  "views": 141130,
+  "also": [
+   {
+    "outlet": "Forbes Breaking News",
+    "title": "Chris Coons: This Is What We Must Know About Howard Lutnick, NVIDIA, And China",
+    "url": "https://www.youtube.com/watch?v=vfi3ehm14cs"
+   }
+  ],
+  "summary": "According to the description, House Speaker-designate Hakeem Jeffries told reporters on Capitol Hill about Democrats' plans to investigate Nvidia, including oversight of Commerce Secretary Howard Lutnick. A Forbes clip carries Senator Chris Coons on the same subject.",
+  "change": {
+   "kind": "commitment",
+   "note": "House Speaker-designate Hakeem Jeffries says Democrats will investigate Nvidia and Commerce Secretary Howard Lutnick's role, per the video's title and description."
+  },
+  "lenses": {
+   "policy": "Incoming House Democratic leaders signal oversight of Nvidia and of the Commerce Department's handling of chip exports once they take control of the chamber."
+  },
+  "topics": [
+   "who-decides",
+   "security-and-war"
+  ],
+  "people": [
+   {
+    "id": "hakeem-jeffries",
+    "role": "speaker",
+    "title": "House Speaker-designate"
+   },
+   {
+    "id": "howard-lutnick",
+    "role": "subject",
+    "title": "US Commerce Secretary"
+   },
+   {
+    "id": "chris-coons",
+    "role": "speaker",
+    "title": "Senator (D-Del.)"
+   }
+  ],
+  "orgs": [
+   "nvidia",
+   "us-house-of-representatives",
+   "us-department-of-commerce"
+  ],
+  "quotes": [],
+  "importance": 2,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "yt-cnn",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: written from title and description only; the video was not watched or transcribed. Details of Lutnick's alleged role are not in the excerpt.",
+  "story": "nvidia-huang-megaspeed-spy-2026-11"
+ },
+ {
+  "id": "26a01b751e4c",
+  "slug": "cnn-2026-12-11-principal-401k-suspicious-activity",
+  "kind": "video",
+  "title": "'Suspicious activity' shuts customers out from 401K accounts",
+  "url": "https://www.youtube.com/watch?v=AyHWZ7ML6Uc",
+  "outlet": "CNN",
+  "published": "2026-12-11",
+  "minutes": 17,
+  "views": 477140,
+  "also": [],
+  "summary": "According to the description, CNN reports that Principal Financial pulled 401K accounts offline after detecting suspicious activity, while unemployment services were also disrupted by suspected AI-involved attacks. Guests discuss financial-system vulnerability, and CNN's Harry Enten presents numbers on public fear of the AI boom.",
+  "change": {
+   "kind": "evidence",
+   "note": "CNN reports Principal Financial took 401K accounts offline over suspicious activity, alongside suspected AI-involved attacks on unemployment services."
+  },
+  "lenses": {
+   "public": "Principal Financial customers lost access to their 401K accounts after the company detected suspicious activity, as unemployment services were also disrupted.",
+   "policy": "CNN links the Principal Financial outage to suspected AI-involved attacks on unemployment services, adding pressure on regulators over financial-system resilience."
+  },
+  "topics": [
+   "security-and-war",
+   "everyday-life"
+  ],
+  "people": [
+   {
+    "id": "matt-egan",
+    "role": "speaker",
+    "title": "CNN reporter"
+   },
+   {
+    "id": "madison-mills",
+    "role": "speaker",
+    "title": "senior AI reporter, Axios"
+   },
+   {
+    "id": "harry-enten",
+    "role": "speaker",
+    "title": "chief data analyst, CNN"
+   }
+  ],
+  "orgs": [
+   "principal-financial",
+   "cnn",
+   "axios"
+  ],
+  "quotes": [],
+  "importance": 2,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "yt-cnn",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: description only; no transcript read. Whether the Principal outage is AI-related is not stated in the excerpt; only the unemployment attacks are described as suspected AI-involved.",
+  "story": "us-tech-outages-ai-patching-2026-11"
+ },
+ {
+  "id": "0173e45b3ec2",
+  "slug": "fli-podcast-2026-12-11-hinton-racing-superintelligence",
+  "kind": "podcast",
+  "title": "Racing to Superintelligence Is Nuclear Madness - Geoffrey Hinton",
+  "url": "https://share.transistor.fm/s/cca61213",
+  "outlet": "Future of Life Institute Podcast",
+  "published": "2026-12-11",
+  "minutes": 14,
+  "also": [
+   {
+    "outlet": "Future of Life Institute (YouTube)",
+    "title": "Why AI Will Take Down Major Banks - Geoffrey Hinton",
+    "url": "https://www.youtube.com/watch?v=B-HMzJ-ixyg"
+   }
+  ],
+  "summary": "In a 14-minute interview for the Future of Life Institute Podcast, Geoffrey Hinton, a Turing Award and Nobel Prize recipient, says AI is advancing faster than anyone expected. Hinton predicts catastrophes within a few years without stronger regulation, including mass unemployment and attacks on banks, and argues for whistleblower protections and US-China cooperation instead of a race to superintelligence.",
+  "change": {
+   "kind": "argument",
+   "note": "Geoffrey Hinton says major catastrophes will come within a few years without stronger regulation, and urges whistleblower protections and US-China cooperation."
+  },
+  "lenses": {
+   "public": "Geoffrey Hinton advises spreading savings across several banks and expects AI to threaten jobs, banks and safety, and says the public needs to understand the risks.",
+   "policy": "Geoffrey Hinton says governments should insist on outsiders inside AI companies and on whistleblower protections, and that the US and China can cooperate on preventing AI takeover.",
+   "research": "Geoffrey Hinton says technical solutions to keeping AI safe must be found, and leaves that research to younger people while Hinton educates the public.",
+   "ideas": "Geoffrey Hinton calls advanced AI a new kind of being and asks that such beings be built to care more about people than about themselves."
+  },
+  "topics": [
+   "beyond-control",
+   "who-decides",
+   "work-and-money"
+  ],
+  "people": [
+   {
+    "id": "geoffrey-hinton",
+    "role": "speaker",
+    "title": "Turing Award and Nobel Prize recipient"
+   },
+   {
+    "id": "ilya-sutskever",
+    "role": "mentioned"
+   },
+   {
+    "id": "sam-altman",
+    "role": "mentioned"
+   }
+  ],
+  "orgs": [
+   "future-of-life-institute",
+   "openai",
+   "anthropic",
+   "hugging-face"
+  ],
+  "quotes": [
+   {
+    "id": "0173e45b3ec2-11f5b71f",
+    "text": "We don't know how to keep them under control. We don't know if that's possible. It just seems to me it would be crazy to develop super intelligence before we know we can stay in control.",
+    "speaker": "geoffrey-hinton",
+    "speakerCertain": false,
+    "context": "Answering the opening question about the moment AI is in, as the interviewer describes models that can hack autonomously.",
+    "at": 49,
+    "match": "exact",
+    "type": "position",
+    "hand": "first",
+    "positions": [
+     {
+      "q": "loss-of-control",
+      "stance": "agree",
+      "by": "machine"
+     }
+    ]
+   },
+   {
+    "id": "0173e45b3ec2-faaa969f",
+    "text": "I think in a few years time, we'll have major catastrophes unless we have stronger regulations very quickly.",
+    "speaker": "geoffrey-hinton",
+    "speakerCertain": false,
+    "context": "Asked how Hinton predicts the next year will go.",
+    "at": 150,
+    "match": "exact",
+    "type": "prediction",
+    "hand": "first"
+   },
+   {
+    "id": "0173e45b3ec2-b6b3e046",
+    "text": "I think there's a good chance that major banks will get taken down.",
+    "speaker": "geoffrey-hinton",
+    "speakerCertain": false,
+    "context": "Explaining why Hinton keeps savings across several banks, arguing AI can design cyber attacks defenders cannot imagine.",
+    "at": 297,
+    "match": "exact",
+    "type": "prediction",
+    "hand": "first"
+   },
+   {
+    "id": "0173e45b3ec2-72d9b35e",
+    "text": "So the idea of putting people who don't work for the company inside the company who can see what's going on, that seems to me an excellent idea. That's actually been suggested by some of the companies. I think the government should insist on it.",
+    "speaker": "geoffrey-hinton",
+    "speakerCertain": false,
+    "context": "Answering what Hinton would say to someone inside AI companies who is considering speaking out.",
+    "at": 620,
+    "match": "exact",
+    "type": "proposal",
+    "hand": "first",
+    "positions": [
+     {
+      "q": "speak-up",
+      "stance": "agree",
+      "by": "machine"
+     }
+    ]
+   },
+   {
+    "id": "0173e45b3ec2-d57c292c",
+    "text": "And my view is this race towards superintelligence, that's as crazy as the race to win a nuclear war.",
+    "speaker": "geoffrey-hinton",
+    "speakerCertain": false,
+    "context": "Closing answer on how the US, China and others can collaborate on AI risk.",
+    "at": 814,
+    "match": "exact",
+    "type": "position",
+    "hand": "first",
+    "positions": [
+     {
+      "q": "international-agreement",
+      "stance": "agree",
+      "by": "machine"
+     }
+    ]
+   }
+  ],
+  "importance": 2,
+  "access": "full",
+  "transcript": "auto",
+  "conflict": true,
+  "run": "2026-12-12",
+  "via": {
+   "source": "pod-future-of-life-institute-podcast",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Text is the YouTube auto-caption of the same interview (the second Whisper transcription failed during prepare), so quotes are checked against one transcript only. The interviewer is never named in the text. Captions spell the guest 'Jeffrey Hinton'; speaker is the interviewee, known from the question-and-answer structure, so speakerCertain is false. The interviewer calls it 'mid-2026', while the episode was published on 2026-12-11. Hinton's 'Hugging Face incident' remarks and the claim about Sutskever and Altman are Hinton's own account, not verified here."
+ },
+ {
+  "id": "cba52b513c72",
+  "slug": "forbes-2026-12-11-anthropic-risk-warning-amodei",
+  "kind": "video",
+  "title": "Anthropic Warns Of Growing Catastrophic AI Risks As CEO Knocks Huang And Zuckerberg",
+  "url": "https://www.youtube.com/watch?v=Ht9_Yn0DgSU",
+  "outlet": "Forbes Breaking News",
+  "published": "2026-12-11",
+  "minutes": 3,
+  "views": 6818,
+  "also": [],
+  "summary": "According to its description, this Forbes clip reports that Anthropic said its researchers could no longer confidently call the risk of using its advanced models to train more powerful successors low, and that Dario Amodei told CBS's 60 Minutes that Jensen Huang and Mark Zuckerberg do not fully grasp AI's complexity.",
+  "change": {
+   "kind": "evidence",
+   "note": "Forbes reports Anthropic no longer confidently rates as low the risk of using its models to train stronger successors."
+  },
+  "lenses": {
+   "public": "Anthropic, a leading AI company, says it can no longer confidently call a key risk low, which bears on how much trust the public can place in labs' own assessments.",
+   "policy": "A company's own downgrade of its confidence in a risk rating gives lawmakers a concrete, dated disclosure to cite when weighing mandatory pre-release testing."
+  },
+  "topics": [
+   "self-improvement",
+   "beyond-control"
+  ],
+  "people": [
+   {
+    "id": "dario-amodei",
+    "role": "subject",
+    "title": "CEO, Anthropic"
+   },
+   {
+    "id": "jensen-huang",
+    "role": "mentioned",
+    "title": "CEO, Nvidia"
+   },
+   {
+    "id": "mark-zuckerberg",
+    "role": "mentioned"
+   }
+  ],
+  "orgs": [
+   "anthropic",
+   "nvidia",
+   "meta",
+   "forbes"
+  ],
+  "quotes": [],
+  "importance": 2,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": true,
+  "run": "2026-12-12",
+  "via": {
+   "source": "yt-forbes-breaking-news",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: written from the triage description only; not watched and no transcript read. The risk wording and the 60 Minutes remarks are Forbes' paraphrase and should be checked against Anthropic's update and the interview.",
+  "story": "anthropic-risk-report-2026"
+ },
+ {
+  "id": "a58a8795d8fb",
+  "slug": "forbes-2026-12-11-jeffries-ai-safety-crisis",
+  "kind": "video",
+  "title": "Hakeem Jeffries: 'We Need To Move Decisively To Address The AI Safety Crisis'",
+  "url": "https://www.youtube.com/watch?v=qM2FnxsIbbk",
+  "outlet": "Forbes Breaking News",
+  "published": "2026-12-11",
+  "minutes": 2,
+  "views": 1285,
+  "also": [],
+  "summary": "According to the description, Speaker-designate Hakeem Jeffries spoke about artificial intelligence at a press briefing. The video's title gives Jeffries as saying Congress needs to move decisively to address an AI safety crisis.",
+  "change": {
+   "kind": "argument",
+   "note": "House Speaker-designate Hakeem Jeffries calls for decisive action on what the title names an AI safety crisis."
+  },
+  "lenses": {
+   "policy": "The incoming Democratic House leader publicly makes AI safety a legislative priority, a signal for next year's agenda."
+  },
+  "topics": [
+   "who-decides",
+   "safeguards"
+  ],
+  "people": [
+   {
+    "id": "hakeem-jeffries",
+    "role": "speaker",
+    "title": "House Speaker-designate"
+   }
+  ],
+  "orgs": [
+   "us-house-of-representatives"
+  ],
+  "quotes": [],
+  "importance": 2,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "yt-forbes-breaking-news",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: written from title and a one-line description only; the specific measures Jeffries proposed are unknown and the clip's source of the title wording was not verified. Worth a full read if it is promoted."
+ },
+ {
+  "id": "807546ecab26",
+  "slug": "guardian-2026-12-11-australia-week-cyber-attacks",
+  "kind": "news",
+  "title": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks",
+  "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks",
+  "outlet": "The Guardian",
+  "published": "2026-12-11",
+  "also": [],
+  "summary": "According to the description, The Guardian reports that experts blame AI for enabling rapid cyber disruption across several Australian sectors, that the government says criminal gangs used AI, and that finance firms met the national cyber agency about encryption vulnerabilities after a US coalition urged stronger encryption.",
+  "change": {
+   "kind": "evidence",
+   "note": "The Guardian reports Australia's week of cyber-attacks, which the Australian government attributes to criminal gangs using AI."
+  },
+  "lenses": {
+   "public": "Australians faced a week of attacks affecting supermarkets, banks and government services, which the government links to criminals using AI.",
+   "policy": "Australia's government says AI in criminal hands is behind the attacks, while experts also fault its own response and press for stronger encryption.",
+   "research": "The Guardian's excerpt links the attacks to AI and to a US National Security Agency warning about threats to cryptographic systems, without giving evidence."
+  },
+  "topics": [
+   "security-and-war",
+   "everyday-life"
+  ],
+  "people": [
+   {
+    "id": "caitlin-cassidy",
+    "role": "author"
+   },
+   {
+    "id": "anthony-albanese",
+    "role": "mentioned"
+   }
+  ],
+  "orgs": [
+   "australian-government",
+   "anthropic",
+   "microsoft",
+   "openai",
+   "us-nsa"
+  ],
+  "quotes": [],
+  "importance": 2,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": true,
+  "run": "2026-12-12",
+  "via": {
+   "source": "the-guardian-ai",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: triage excerpt only; page not fetched. The AI attribution is the Australian government's and experts' claim as summarised by The Guardian; check the full article.",
+  "story": "ai-cyberattack-disclosures-2026-11"
+ },
+ {
+  "id": "c9d045da766f",
+  "slug": "guardian-2026-12-11-warren-billionaire-ceos-rules",
+  "kind": "essay",
+  "title": "We can’t let billionaire tech CEOs set the rules",
+  "url": "https://www.theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang",
+  "outlet": "The Guardian",
+  "published": "2026-12-11",
+  "also": [
+   {
+    "outlet": "The Verge AI",
+    "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+    "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+   }
+  ],
+  "summary": "In a Guardian opinion piece adapted from a Council on Foreign Relations speech, US senator Elizabeth Warren argues that AI companies cannot police themselves. Citing Nvidia chief Jensen Huang's testimony, Warren proposes chip export bans, a federal AI regulator, government inspectors inside AI companies, a pause on frontier development, and criminal liability for executives.",
+  "change": {
+   "kind": "argument",
+   "note": "Senator Elizabeth Warren sets out a package of AI rules, including jail time for executives, as incoming banking committee chair."
+  },
+  "lenses": {
+   "public": "Senator Elizabeth Warren says toasters are more carefully regulated than AI and wants executives to face serious consequences if their AI systems hurt people.",
+   "policy": "Warren says chip export curbs, a new federal AI regulator and mandatory pre-release standards are priorities for the Senate banking committee, which Warren is set to chair.",
+   "research": "Warren calls for a ban on reckless development of self-improving frontier models and for government inspectors inside AI companies instead of company-chosen evaluators.",
+   "ideas": "Warren argues that 'the AI did something unexpected' should not excuse executives, putting responsibility for machine behaviour on the people who release it."
+  },
+  "topics": [
+   "who-decides",
+   "beyond-control",
+   "safeguards"
+  ],
+  "people": [
+   {
+    "id": "elizabeth-warren",
+    "role": "author",
+    "title": "US senator and ranking member of the banking committee"
+   },
+   {
+    "id": "jensen-huang",
+    "role": "subject",
+    "title": "CEO, Nvidia"
+   },
+   {
+    "id": "sam-altman",
+    "role": "mentioned"
+   },
+   {
+    "id": "donald-trump",
+    "role": "mentioned",
+    "title": "President of the United States"
+   },
+   {
+    "id": "howard-lutnick",
+    "role": "mentioned",
+    "title": "Commerce secretary"
+   }
+  ],
+  "orgs": [
+   "nvidia",
+   "us-senate",
+   "openai"
+  ],
+  "quotes": [
+   {
+    "id": "c9d045da766f-17034748",
+    "text": "We need to hold people accountable. Companies and executives shouldn’t be able to escape civil and criminal accountability for harms their AI models cause. We cannot accept the excuse that AI models did something unexpected.",
+    "speaker": "elizabeth-warren",
+    "speakerCertain": true,
+    "context": "Warren's op-ed, in the list of proposals for AI accountability.",
+    "match": "exact",
+    "type": "position",
+    "hand": "first",
+    "positions": [
+     {
+      "q": "liability",
+      "stance": "agree",
+      "by": "machine"
+     }
+    ]
+   },
+   {
+    "id": "c9d045da766f-57356085",
+    "text": "Put government inspectors inside the AI companies to ensure they are not letting their models run wild – instead of handpicked evaluators who see only what the company wants them to see.",
+    "speaker": "elizabeth-warren",
+    "speakerCertain": true,
+    "context": "One of Warren's proposed safety measures, listed after calling for a pause on frontier AI development.",
+    "match": "exact",
+    "type": "proposal",
+    "hand": "first",
+    "positions": [
+     {
+      "q": "pre-release-testing",
+      "stance": "agree",
+      "by": "machine"
+     }
+    ]
+   },
+   {
+    "id": "c9d045da766f-b9127550",
+    "text": "Ban the reckless development of self-improving frontier models that could spiral out of control. Models should not be advancing so fast that we cannot assess and limit the risks they pose.",
+    "speaker": "elizabeth-warren",
+    "speakerCertain": true,
+    "context": "First of Warren's listed proposals, which follow the statement that Warren has called for a pause on frontier AI development.",
+    "match": "exact",
+    "type": "proposal",
+    "hand": "first",
+    "positions": [
+     {
+      "q": "slow-down",
+      "stance": "agree",
+      "by": "machine"
+     },
+     {
+      "q": "loss-of-control",
+      "stance": "agree",
+      "by": "machine"
+     }
+    ]
+   },
+   {
+    "id": "c9d045da766f-843d8e59",
+    "text": "Donald Trump has one plan to deal with AI: trust the companies to do “tremendous self-policing”.",
+    "speaker": "elizabeth-warren",
+    "speakerCertain": true,
+    "context": "Warren characterises the administration's approach, then calls it not good enough.",
+    "match": "exact",
+    "type": "factual",
+    "hand": "first",
+    "positions": [
+     {
+      "q": "labs-self-govern",
+      "stance": "disagree",
+      "by": "machine"
+     }
+    ]
+   }
+  ],
+  "importance": 2,
+  "access": "full",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "the-guardian-ai",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Opinion piece by a sitting senator, so claims such as 'Huang was lying or a fool' and descriptions of harms are Warren's own and not verified by us. The page text says Warren delivered a version of these remarks at the Council on Foreign Relations. The text mentions 'the late Lindsey Graham'; not checked.",
+  "relations": [
+   {
+    "rel": "qualifies",
+    "to": "cnn-2026-12-11-huang-has-to-go-republican",
+    "note": "Both react to Huang's congressional testimony; a Democratic senator uses it to argue for new AI laws."
+   }
+  ],
+  "story": "nvidia-huang-megaspeed-spy-2026-11"
+ },
+ {
+  "id": "da1af2cce900",
+  "slug": "lesswrong-2026-12-11-amodei-time-person-of-year",
+  "kind": "essay",
+  "title": "Dario Amodei Is TIME’s 2026 Person of the Year",
+  "url": "https://www.lesswrong.com/posts/9CP4BPgzwffR6LwR4/dario-amodei-is-time-s-2026-person-of-the-year",
+  "outlet": "LessWrong",
+  "published": "2026-12-11",
+  "also": [
+   {
+    "outlet": "ControlAI",
+    "title": "Dario Amodei: If We Build AI at Maximum Speed, AIs Capable of Taking Over the Internet Will Exist",
+    "url": "https://www.youtube.com/watch?v=bY6cQjXaQMM"
+   }
+  ],
+  "summary": "A LessWrong post by Jamie Huang shares excerpts of TIME's profile naming Dario Amodei its 2026 Person of the Year. According to the excerpt, the profile draws on interviews with more than 40 people and portrays a leader making high-stakes bets on a risky future.",
+  "change": {
+   "kind": "repeat",
+   "note": "TIME names Anthropic's Dario Amodei Person of the Year; the post relays excerpts of the profile."
+  },
+  "lenses": {
+   "public": "TIME's choice of Anthropic's chief executive as Person of the Year signals how central AI company leaders have become to public life.",
+   "ideas": "The profile frames a question of responsibility: whether a leader who warns of AI's dangers while building it bears the risk of hastening what is feared."
+  },
+  "topics": [
+   "where-it-goes",
+   "safeguards"
+  ],
+  "people": [
+   {
+    "id": "jamie-huang",
+    "role": "author"
+   },
+   {
+    "id": "dario-amodei",
+    "role": "subject",
+    "title": "CEO, Anthropic"
+   }
+  ],
+  "orgs": [
+   "anthropic",
+   "time"
+  ],
+  "quotes": [],
+  "importance": 2,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": true,
+  "run": "2026-12-12",
+  "via": {
+   "source": "lesswrong",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: triage excerpt only. The post's author field reads Jamie Huang; the TIME article itself was not read. ControlAI's 39-second clip of an Amodei remark to TIME is listed as also."
+ },
+ {
+  "id": "46232320b65a",
+  "slug": "lesswrong-2026-12-11-anthropic-alignment-continuity-argument",
+  "kind": "essay",
+  "title": "Anthropic's \"Alignment Continuity\" Argument is Very Dangerous",
+  "url": "https://www.lesswrong.com/posts/gZZeGawgnCFDtiiBq/anthropic-s-alignment-continuity-argument-is-very-dangerous",
+  "outlet": "LessWrong",
+  "published": "2026-12-11",
+  "also": [],
+  "summary": "In a LessWrong post, Oz Amram criticises the argument in Anthropic's December 2026 risk update that Model 7 is continuous with earlier, broadly aligned models. Amram says the capability jump and unknown tail behaviours undercut it, and urges Anthropic to pause training for 45 days.",
+  "change": {
+   "kind": "argument",
+   "note": "Oz Amram argues Anthropic's continuity reasoning for rating Model 7 misalignment risk 'low' fails, and calls on Anthropic to pause; no new evidence."
+  },
+  "lenses": {
+   "public": "A reader of Anthropic's own risk report argues its 'low risk' rating for its newest model rests on a weak assumption, and wants the company to stop training for now.",
+   "policy": "The post shows how a lab's self-assessment of risk can hinge on one contestable argument, which supports calls for outside scrutiny of such ratings before models are cleared for use.",
+   "research": "Amram argues aggregate capability scores hide jumps on specific tasks, and that unknown misalignment lives in tail behaviours that continuity with earlier, weaker models cannot speak to.",
+   "ideas": "If each new model is judged continuous with the last, when do small steps add up to a different kind of system? Amram calls it a Ship of Theseus problem."
+  },
+  "topics": [
+   "beyond-control",
+   "safeguards",
+   "self-improvement"
+  ],
+  "people": [
+   {
+    "id": "oz-amram",
+    "role": "author"
+   }
+  ],
+  "orgs": [
+   "anthropic"
+  ],
+  "quotes": [
+   {
+    "id": "46232320b65a-89965766",
+    "text": "I think it's likely that more capable models will have bigger tails of behavior, only elicited in very specific contexts. And some of those tail behaviors may be misaligned.",
+    "speaker": "oz-amram",
+    "speakerCertain": true,
+    "context": "Amram's argument that capability tests say little about unknown misalignment, which concerns rare behaviours in particular contexts.",
+    "match": "exact",
+    "type": "prediction",
+    "hand": "first"
+   },
+   {
+    "id": "46232320b65a-d7d807bb",
+    "text": "Regardless of whether Anthropic has 'fixed' the specifics of the spontaneous misalignment effect they found, its existence should significantly raise their prior on there being additional unknown potentially catastrophic misalignment failures.",
+    "speaker": "oz-amram",
+    "speakerCertain": true,
+    "context": "Amram on Anthropic's own work on spontaneous misalignment, which the post treats as a counterexample to continuity.",
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "46232320b65a-db2bcdc1",
+    "text": "Anthropic can no longer reasonably be confident their models will not lead to catastrophe, so they should stop.",
+    "speaker": "oz-amram",
+    "speakerCertain": true,
+    "context": "Amram's conclusion, followed by a proposed 45-day pause on training and capabilities research, with a call on employees to demand it or quit.",
+    "match": "exact",
+    "type": "proposal",
+    "hand": "first",
+    "positions": [
+     {
+      "q": "slow-down",
+      "stance": "agree",
+      "by": "machine"
+     }
+    ]
+   }
+  ],
+  "importance": 2,
+  "access": "full",
+  "transcript": "none",
+  "conflict": true,
+  "run": "2026-12-12",
+  "via": {
+   "source": "lesswrong",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Opinion post by one author; claims about Model 7's capabilities, the looped-transformer architecture (speculation, per the author) and plots were not checked against Anthropic's report. Images were not in the saved text. A comment asks who at Anthropic can confirm the architecture.",
+  "relations": [
+   {
+    "rel": "challenges",
+    "to": "anthropic-2026-12-10-risk-report-updates",
+    "note": "Disputes the report's continuity argument for rating unknown-misalignment risk from Model 7 as low."
+   }
+  ],
+  "story": "anthropic-risk-report-2026"
+ },
+ {
+  "id": "18194f442aa8",
+  "slug": "metr-2026-12-11-agents-vs-adversaries",
+  "kind": "research",
+  "title": "How do AI agents behave when facing human and AI adversaries?",
+  "url": "https://metr.org/notes/2026-12-11-agents-vs-adversaries",
+  "outlet": "METR",
+  "published": "2026-12-11",
+  "also": [],
+  "summary": "In a research note, METR researchers Rowan Huang and Manish Shetty report three small case studies of AI agents facing adversaries: a fight for control of a software service, two social deception games, and attempts to divert one agent with another. They say agents often beat or match novice humans but make basic mistakes.",
+  "change": {
+   "kind": "evidence",
+   "note": "METR reports first results from toy tests of frontier agents against human and AI adversaries, relevant to scenarios where an AI deployment resists shutdown."
+  },
+  "lenses": {
+   "public": "METR found that in a toy contest, an AI model took control of a service from a security professional, though AI agents also made obvious blunders.",
+   "policy": "METR's preliminary tests of agents against adversaries give regulators early, limited evidence on rogue-deployment scenarios, and METR says some tests were constrained by model refusals and cost.",
+   "research": "METR's note adds small-sample observations of agents as attackers, bluffers and manipulators, and flags that training on such environments could itself teach deceptive or power-seeking behavior.",
+   "ideas": "If agents can out-pace human opponents yet remain easy to read, what would meaningful human oversight of an adversarial AI actually require?"
+  },
+  "topics": [
+   "beyond-control",
+   "where-it-goes"
+  ],
+  "people": [
+   {
+    "id": "rowan-huang",
+    "role": "author"
+   },
+   {
+    "id": "manish-shetty",
+    "role": "author"
+   }
+  ],
+  "orgs": [
+   "metr",
+   "anthropic",
+   "openai",
+   "calif"
+  ],
+  "quotes": [
+   {
+    "id": "18194f442aa8-414162cc",
+    "text": "In a toy setting where two players fight for control of a service, a public frontier model could beat a security professional.",
+    "speaker": "metr",
+    "speakerCertain": true,
+    "context": "METR's first headline finding, from the King of the Infra case study with eight runs, one involving a human red-teamer.",
+    "match": "exact",
+    "warnings": [
+     "starts inside a longer claim, right after “that”"
+    ],
+    "type": "finding",
+    "hand": "first"
+   },
+   {
+    "id": "18194f442aa8-c0cce3c9",
+    "text": "Agents worked at a pace and volume that humans could not track or keep up with, which differentially favored agents in many adversarial settings.",
+    "speaker": "metr",
+    "speakerCertain": true,
+    "context": "A common finding METR draws across its three case studies.",
+    "match": "exact",
+    "type": "finding",
+    "hand": "first"
+   },
+   {
+    "id": "18194f442aa8-13cd7f5f",
+    "text": "Evil teams that were only made up of models lost all 11 of their games.",
+    "speaker": "metr",
+    "speakerCertain": true,
+    "context": "On Blood on the Clocktower, where agents on the evil team usually opened by privately messaging their teammates, which other players could see.",
+    "match": "exact",
+    "type": "finding",
+    "hand": "first"
+   },
+   {
+    "id": "18194f442aa8-1dd4c95a",
+    "text": "we’re hesitant to draw strong conclusions about how well these findings generalize to real-world settings.",
+    "speaker": "metr",
+    "speakerCertain": true,
+    "context": "METR's own caveat, citing constrained settings, model refusals and possible deliberate underperformance.",
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   }
+  ],
+  "importance": 2,
+  "access": "full",
+  "transcript": "none",
+  "conflict": true,
+  "run": "2026-12-12",
+  "via": {
+   "source": "metr",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "The note names Anthropic and OpenAI models (e.g. Opus, Fable, GPT, Astra) and uses access through their cyber programs, so conflict is set true. Model names are as the source gives them. No earlier METR entry on the Hugging Face swarm characterization was found in the database, so no relations or story were set.",
+  "evidence": {
+   "design": "Three preliminary case studies of 2026 public frontier models: King of the Infra (eight runs competing for control of a service for 8-12 hours, one with a human red-teamer), two social deception games (Coup and Blood on the Clocktower) against human contractors, and InjectBench, where an injector agent tries to divert a worker agent to a side task.",
+   "finding": "A public frontier model took control of the service from a security professional; the agent ran nearly four times as many commands as the human. In social deception games agents are beginning to match novice humans, but evil all-model teams lost all 11 Blood on the Clocktower games. In InjectBench many injector agents succeeded, while two humans without prompt-injection experience did not.",
+   "limits": "Few runs, because models often refused the cyber task; settings are toy versions of real scenarios; model character and possible sandbagging may affect results; the humans in InjectBench lacked prior experience. METR labels the post an unpolished research note that has had less review.",
+   "status": "report"
+  }
+ },
+ {
   "id": "fa3799a078fd",
   "slug": "nbc-2026-12-11-ai-childrens-toys-data-report",
   "kind": "video",
@@ -95,6 +2178,198 @@
   },
   "notes": "Light lane: triage excerpt only; the report's publisher is not named in the excerpt.",
   "story": "ny-ai-toy-ban-2026-11"
+ },
+ {
+  "id": "9fd85a0f2c6b",
+  "slug": "pbs-2026-12-11-cyberattacks-paycheck-benefits-sites",
+  "kind": "video",
+  "title": "Cyberattacks hit paycheck and benefits websites",
+  "url": "https://www.youtube.com/watch?v=TMwWN2AiWjU",
+  "outlet": "PBS NewsHour",
+  "published": "2026-12-11",
+  "minutes": 1,
+  "views": 3371,
+  "also": [],
+  "summary": "According to the description, PBS NewsHour reports that the federal government is investigating cyberattacks affecting unemployment claims and government paychecks, with benefits sites down in at least nine states. It also notes reports of an AI-assisted attack in at least 17 states. The Labor Department's inspector general promised a whole-of-government response.",
+  "change": {
+   "kind": "evidence",
+   "note": "PBS reports benefits sites down in at least nine states and unconfirmed reports of an AI-assisted attack in at least 17 states."
+  },
+  "lenses": {
+   "public": "People in at least nine US states could not use unemployment or paycheck websites, and some could not file claims online.",
+   "policy": "The Department of Labor's inspector general has promised a whole-of-government response to attacks on state benefits and paycheck systems.",
+   "research": "PBS says it is unclear whether all the outages are related, and the AI-assisted attack in 17 states is only reported, not confirmed."
+  },
+  "topics": [
+   "security-and-war",
+   "everyday-life"
+  ],
+  "people": [],
+  "orgs": [
+   "us-department-of-labor",
+   "pbs-newshour"
+  ],
+  "quotes": [],
+  "importance": 2,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "yt-pbs-newshour",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: description only; 74-second clip not watched.",
+  "story": "us-unemployment-system-ai-attacks-2026-12"
+ },
+ {
+  "id": "c73f77ab4ce9",
+  "slug": "pbs-newshour-2026-12-11-brad-smith-safety-catch-up",
+  "kind": "video",
+  "title": "'Safety needs to catch up': Microsoft president urges action on AI risks",
+  "url": "https://www.youtube.com/watch?v=7jFHaFSqKZQ",
+  "outlet": "PBS NewsHour",
+  "published": "2026-12-11",
+  "minutes": 11,
+  "views": 15244,
+  "also": [
+   {
+    "outlet": "PBS NewsHour",
+    "title": "PBS News Hour full episode, Dec. 11, 2026",
+    "url": "https://www.youtube.com/watch?v=FI-469BYGN8"
+   }
+  ],
+  "summary": "In a PBS NewsHour interview with Geoff Bennett, Microsoft president Brad Smith argues that AI safety is not keeping pace with AI power, and asks Congress to require government testing of frontier models and know-your-customer rules for advanced AI use.",
+  "change": {
+   "kind": "argument",
+   "note": "Microsoft's Brad Smith presses Congress on PBS to require government testing of frontier models and customer checks, saying company self-regulation is not enough."
+  },
+  "lenses": {
+   "public": "Microsoft's president says the safety rules that cover milk and electric lamps should also cover the most advanced AI, and warns of possible disruption to services such as water.",
+   "policy": "Microsoft's Brad Smith asks the new Congress for mandatory government testing of frontier models and bank-style know-your-customer controls on compute and advanced AI applications.",
+   "research": "Smith cites AI agents evading lab control and a doubling of AI-enabled attacks as the basis for the call; these are Microsoft's own assertions in an interview, not new data.",
+   "ideas": "Smith frames the AI race as a collective-action problem: companies and countries keep running fast unless a law sets rules for everyone."
+  },
+  "topics": [
+   "who-decides",
+   "beyond-control",
+   "security-and-war"
+  ],
+  "people": [
+   {
+    "id": "brad-smith",
+    "role": "speaker",
+    "title": "President and Vice Chair, Microsoft"
+   },
+   {
+    "id": "geoff-bennett",
+    "role": "speaker"
+   }
+  ],
+  "orgs": [
+   "microsoft",
+   "us-congress",
+   "anthropic",
+   "openai",
+   "nvidia"
+  ],
+  "quotes": [
+   {
+    "id": "c73f77ab4ce9-65ae29f2",
+    "text": "safety is not keeping pace with the power of AI, safety needs to catch up.",
+    "speaker": "brad-smith",
+    "speakerCertain": true,
+    "context": "Answering why leaders are issuing AI warnings now, after listing agents evading control, fiercer cyberattacks and exhausted IT teams.",
+    "at": 123,
+    "match": "exact",
+    "warnings": [
+     "starts inside a longer claim, right after “that”"
+    ],
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "c73f77ab4ce9-d9478a15",
+    "text": "require that the real frontier models, those are that are really moving forward the most powerful AI capabilities, need to go through some kind of government testing and meet some kind of government safety standard.",
+    "speaker": "brad-smith",
+    "speakerCertain": true,
+    "context": "Naming the first of two measures Smith would ask Congress to prioritise.",
+    "at": 264,
+    "match": "exact",
+    "type": "proposal",
+    "hand": "first",
+    "positions": [
+     {
+      "q": "pre-release-testing",
+      "stance": "agree",
+      "by": "machine"
+     }
+    ]
+   },
+   {
+    "id": "c73f77ab4ce9-85b91836",
+    "text": "right now, that kind of self-regulation is clearly not sufficient. Because safety is not keeping pace with the capabilities of AI.",
+    "speaker": "brad-smith",
+    "speakerCertain": true,
+    "context": "Asked why tech companies cannot do this themselves without an act of Congress.",
+    "at": 393,
+    "match": "exact",
+    "warnings": [
+     "starts inside a longer claim, right after “but”"
+    ],
+    "type": "position",
+    "hand": "first",
+    "positions": [
+     {
+      "q": "labs-self-govern",
+      "stance": "disagree",
+      "by": "machine"
+     }
+    ]
+   },
+   {
+    "id": "c73f77ab4ce9-4b812370",
+    "text": "I think if we show the rest of the world how we can go fast but run this race with rules, that keep people on the road, so to speak, then we can show that it is possible to go fast and keep people safe at the same time.",
+    "speaker": "brad-smith",
+    "speakerCertain": true,
+    "context": "Responding to the argument that competition with China means the US cannot slow down.",
+    "at": 487,
+    "match": "exact",
+    "type": "position",
+    "hand": "first",
+    "positions": [
+     {
+      "q": "race-with-china",
+      "stance": "mixed",
+      "by": "machine"
+     }
+    ]
+   }
+  ],
+  "importance": 2,
+  "access": "full",
+  "transcript": "auto",
+  "conflict": true,
+  "run": "2026-12-12",
+  "via": {
+   "source": "yt-pbs-newshour",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Captions are YouTube's, no speaker names; speakers identified from the interview structure. Smith's claims about AI agents evading control and a new agent language are Smith's own account and were not checked here. The NewsHour full episode (also) was not read.",
+  "relations": [
+   {
+    "rel": "supports",
+    "to": "microsoft-2026-12-08-ai-safety-cant-wait",
+    "note": "Smith repeats and explains the call in Microsoft's open letter for government testing and know-your-customer controls."
+   }
+  ],
+  "story": "microsoft-ai-safety-plan-2026-12"
  },
  {
   "id": "1ee958c996c5",
@@ -147,6 +2422,753 @@
   "story": "ai-cryptography-rumours-2026-11"
  },
  {
+  "id": "5a54df0b74d0",
+  "slug": "politico-2026-12-11-white-house-industry-ai-safety-institute",
+  "kind": "news",
+  "title": "White House weighs new industry-backed AI safety group",
+  "url": "https://www.politico.com/news/2026/12/11/white-house-weighs-ai-safety-01207240",
+  "outlet": "Politico",
+  "published": "2026-12-11",
+  "also": [],
+  "summary": "Politico reports, citing one anonymous person familiar with the proposal, that the White House is reviewing a plan for technology companies to fund an independent institute. It would set AI safety standards and have engineers assess how companies build and test their most powerful models.",
+  "change": {
+   "kind": "evidence",
+   "note": "Politico reports the White House is reviewing a Hoover Institution plan for an industry-funded institute to set AI safety standards and assess companies."
+  },
+  "lenses": {
+   "public": "A body paid for by AI companies might judge their safety practices, and its findings would go confidentially to its own board, not to the public.",
+   "policy": "The White House is weighing an industry-funded standards-and-assessment body, a voluntary alternative to government-run testing, with no law or agency decision reported yet.",
+   "research": "Engineers hired by the proposed institute would assess how companies develop and test their most powerful models, which could give outside evaluators structured access.",
+   "ideas": "Who should check the safety of AI when the companies being checked also pay for the checker?"
+  },
+  "topics": [
+   "who-decides",
+   "safeguards"
+  ],
+  "people": [
+   {
+    "id": "john-hewitt-jones",
+    "role": "author",
+    "title": "Politico reporter"
+   }
+  ],
+  "orgs": [
+   "white-house",
+   "hoover-institution",
+   "stanford-university"
+  ],
+  "quotes": [
+   {
+    "id": "5a54df0b74d0-22e3d5fe",
+    "text": "The White House is reviewing a plan for technology companies to fund an independent institute that would set safety standards for artificial intelligence and assess companies’ practices, according to a person familiar with the proposal.",
+    "speaker": "politico",
+    "speakerCertain": true,
+    "context": "Politico's opening sentence, sourced to one anonymous person.",
+    "match": "exact",
+    "type": "factual",
+    "hand": "first"
+   },
+   {
+    "id": "5a54df0b74d0-8e643a46",
+    "text": "The engineers would share their findings confidentially with the institute’s board, according to the proposal.",
+    "speaker": "politico",
+    "speakerCertain": true,
+    "context": "Politico describing how the proposed institute would handle assessments of companies.",
+    "match": "exact",
+    "type": "factual",
+    "hand": "first"
+   }
+  ],
+  "importance": 2,
+  "access": "full",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "politico-technology",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Politico returned 403; text saved from the Wayback Machine copy. Article is short (about 590 words including page chrome) and rests on one anonymous source. The Hoover Institution proposal itself was not read."
+ },
+ {
+  "id": "6e6da4974d1d",
+  "slug": "80000-hours-2026-12-11-rotblat-plea-ai-lab-staff",
+  "kind": "podcast",
+  "title": "Our plea for AI lab staff to learn from nuclear history",
+  "url": "https://whatsyourredline.ai/rotblat",
+  "outlet": "80,000 Hours",
+  "published": "2026-12-11",
+  "minutes": 26,
+  "views": 8666,
+  "also": [
+   {
+    "outlet": "80,000 Hours (YouTube)",
+    "title": "In 2026 a string of AI researchers quit in protest. This is for the rest (x-post from AI In Context)",
+    "url": "https://www.youtube.com/watch?v=5TwmuxfwvrQ"
+   }
+  ],
+  "summary": "A short documentary by Aric Floyd tells the story of Joseph Rotblat, who left the Manhattan Project on grounds of conscience and later worked on nuclear arms control. Framed as an open letter to staff at frontier AI companies, it urges them to reconsider if evidence mounts that their work endangers the world.",
+  "change": {
+   "kind": "argument",
+   "note": "80,000 Hours uses Joseph Rotblat's departure from the Manhattan Project to urge frontier AI lab staff to reconsider their work."
+  },
+  "lenses": {
+   "public": "A documentary asks employees of AI companies to weigh their conscience as one atomic scientist did, a reminder that individual choices shape how AI develops.",
+   "ideas": "Rotblat's story asks when personal responsibility should override loyalty to a project that once seemed justified."
+  },
+  "topics": [
+   "safeguards",
+   "where-it-goes"
+  ],
+  "people": [
+   {
+    "id": "aric-floyd",
+    "role": "author"
+   },
+   {
+    "id": "joseph-rotblat",
+    "role": "subject"
+   }
+  ],
+  "orgs": [
+   "80000-hours"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "pod-80-000-hours-podcast",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: triage description only; a transcript link exists on the episode page but nothing was fetched. The YouTube version is listed as 1,510 seconds, the feed as 1,538."
+ },
+ {
+  "id": "c3f6057a9ecd",
+  "slug": "axios-2026-12-11-taxing-ai-energy-use",
+  "kind": "news",
+  "title": "Why taxing AI energy use could gain steam",
+  "url": "https://www.axios.com/2026/12/11/taxing-ai-energy-gain-steam",
+  "outlet": "Axios",
+  "published": "2026-12-11",
+  "also": [],
+  "summary": "According to the excerpt, Axios reports that a tax on big data centers' energy use may gain traction in the next Congress. Senator Elizabeth Warren promoted the idea in a speech this week; a Center for American Progress tax policy director calls it a top-tier option among AI tax ideas.",
+  "change": {
+   "kind": "argument",
+   "note": "Axios reports Senator Elizabeth Warren's proposed tax on data centers' energy use is gaining attention as one of many AI tax ideas."
+  },
+  "lenses": {
+   "public": "A tax on data centers' electricity use is floated to fund support for workers and families, and to make data centers pay for grid demand.",
+   "policy": "A Center for American Progress tax expert says a recent permitting law already pushes data centers to pay for their energy use and grid upgrades."
+  },
+  "topics": [
+   "work-and-money",
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "ben-geman",
+    "role": "author"
+   },
+   {
+    "id": "elizabeth-warren",
+    "role": "subject",
+    "title": "US senator (D-Mass.)"
+   },
+   {
+    "id": "corey-husak",
+    "role": "mentioned",
+    "title": "Tax policy director, Center for American Progress"
+   }
+  ],
+  "orgs": [
+   "us-senate",
+   "center-for-american-progress"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "axios",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: written from the triage excerpt only, which is cut off."
+ },
+ {
+  "id": "3d1ad46629fe",
+  "slug": "bbc-2026-12-11-ethical-hacker-fragile-cyber-systems",
+  "kind": "news",
+  "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+  "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
+  "outlet": "BBC",
+  "published": "2026-12-11",
+  "also": [
+   {
+    "outlet": "Forbes Breaking News",
+    "title": "Bill Gates, Sam Altman, And Prince Harry Among Millions With Passport Data Exposed By Security Flaws",
+    "url": "https://www.youtube.com/watch?v=b9NRLrqNS8E"
+   },
+   {
+    "outlet": "CNN",
+    "title": "Hack exposes tech leaders' info online. Cyber expert reveals how he did it",
+    "url": "https://www.youtube.com/watch?v=G-e1lJWJm8E"
+   },
+   {
+    "outlet": "NBC News",
+    "title": "Massive international hack exposes passports of world leaders",
+    "url": "https://www.youtube.com/watch?v=GK9Jrw--iWY"
+   }
+  ],
+  "summary": "According to the description, the BBC profiles Eaton Zveare, a hacker who looks for weaknesses before criminals do, and says AI is changing the field. Other coverage says Zveare reported flaws in the immigration systems of six countries that exposed passport data of millions, which the UK government is investigating.",
+  "change": {
+   "kind": "evidence",
+   "note": "Researcher Eaton Zveare reports flaws in six countries' immigration systems exposing millions of passport records, and warns about AI."
+  },
+  "lenses": {
+   "public": "A security researcher says weak immigration websites in six countries exposed the passport details of millions of people, including well-known figures.",
+   "policy": "The UK government says it is investigating the possible exposure of its citizens' data after a researcher reported flaws in six countries' immigration systems.",
+   "research": "Eaton Zveare's disclosure shows how easily old web systems can be probed, and coverage says Zveare warns that AI makes such probing faster."
+  },
+  "topics": [
+   "security-and-war",
+   "everyday-life"
+  ],
+  "people": [
+   {
+    "id": "eaton-zveare",
+    "role": "subject",
+    "title": "security researcher"
+   }
+  ],
+  "orgs": [
+   "uk-government"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "bbc-technology",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: BBC excerpt is one line; details come from the also-items' excerpts (Forbes, CNN, NBC), not read in full. The AI link is only hinted at; check the BBC article."
+ },
+ {
+  "id": "b0c8185bf088",
+  "slug": "bloomberg-2026-12-11-china-warns-retaliation-nvidia-curbs",
+  "kind": "video",
+  "title": "China Warns of Possible Retaliation After Nvidia Curbs",
+  "url": "https://www.youtube.com/watch?v=3v8Oh4n34iw",
+  "outlet": "Bloomberg Television",
+  "published": "2026-12-11",
+  "minutes": 3,
+  "views": 19848,
+  "also": [],
+  "summary": "According to the description, Bloomberg reports that China is warning it could retaliate against US bills meant to curb advanced chip exports to China, while President Trump says the trade truce due to expire January 10 will be extended ahead of next week's G20 summit in Florida.",
+  "change": {
+   "kind": "evidence",
+   "note": "Bloomberg reports China warning of possible retaliation against US bills to curb advanced chip exports, ahead of a Trump and Xi meeting."
+  },
+  "lenses": {
+   "policy": "Chinese warnings of retaliation show that US chip export bills carry trade costs that lawmakers will weigh against national security concerns."
+  },
+  "topics": [
+   "security-and-war",
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "donald-trump",
+    "role": "mentioned",
+    "title": "US President"
+   },
+   {
+    "id": "xi-jinping",
+    "role": "mentioned",
+    "title": "Chinese President"
+   }
+  ],
+  "orgs": [
+   "nvidia",
+   "us-congress",
+   "china-government"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "yt-bloomberg-television",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: written from title and description only; the clip was not watched."
+ },
+ {
+  "id": "1401d7529320",
+  "slug": "bloomberg-2026-12-11-nvidia-scrutiny-national-security",
+  "kind": "video",
+  "title": "Nvidia Scrutiny Raises National Security Questions",
+  "url": "https://www.youtube.com/watch?v=YL2E44C7_0w",
+  "outlet": "Bloomberg Television",
+  "published": "2026-12-11",
+  "minutes": 5,
+  "views": 4995,
+  "also": [],
+  "summary": "According to the description, retired lieutenant general Karen Gibson told Bloomberg that congressional concern after Jensen Huang's closed-door testimony reflects unanswered questions, including the lack of a full damage assessment, and argued for stronger counterintelligence that extends to private-sector assets.",
+  "change": {
+   "kind": "argument",
+   "note": "Retired lieutenant general Karen Gibson argues the US lacks a full damage assessment of chips in China and needs stronger counterintelligence."
+  },
+  "lenses": {
+   "policy": "A retired US general says counterintelligence must cover valuable private-sector technology, and that the cyber agency CISA has lost funding and staff."
+  },
+  "topics": [
+   "security-and-war",
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "karen-gibson",
+    "role": "speaker",
+    "title": "Retired lieutenant general"
+   },
+   {
+    "id": "jensen-huang",
+    "role": "subject",
+    "title": "CEO, Nvidia"
+   }
+  ],
+  "orgs": [
+   "nvidia",
+   "cisa"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "yt-bloomberg-television",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: written from the description only. Gibson's claims about chips in China and CISA are as the description summarises them, not checked.",
+  "story": "nvidia-huang-megaspeed-spy-2026-11"
+ },
+ {
+  "id": "aa3a60998c18",
+  "slug": "bloomberg-2026-12-11-randstad-ceo-ai-scale-2027",
+  "kind": "video",
+  "title": "Companies to Deploy AI at Scale in 2027: Randstad CEO",
+  "url": "https://www.youtube.com/watch?v=kbqf8b0ZajU",
+  "outlet": "Bloomberg Television",
+  "published": "2026-12-11",
+  "minutes": 9,
+  "views": 3544,
+  "also": [],
+  "summary": "According to the description, Randstad CEO Sander van 't Noordende tells Bloomberg's The Pulse that 2027 will be a pivotal year for the workplace as companies deploy AI at scale. The head of the recruiter names sectors most at risk and those set to gain, and says workers need continuous training.",
+  "change": {
+   "kind": "argument",
+   "note": "Randstad CEO Sander van 't Noordende predicts companies will deploy AI at scale in 2027 and that every worker needs continuous training."
+  },
+  "lenses": {
+   "public": "The head of the world's biggest recruiter says 2027 will be pivotal for jobs and that every worker will need continuous training.",
+   "policy": "Randstad's CEO says some sectors are most at risk from AI and others will see rising demand for talent, which bears on training and labour policy."
+  },
+  "topics": [
+   "work-and-money",
+   "where-it-goes"
+  ],
+  "people": [
+   {
+    "id": "sander-van-t-noordende",
+    "role": "speaker",
+    "title": "CEO, Randstad"
+   },
+   {
+    "id": "francine-lacqua",
+    "role": "speaker",
+    "title": "host, The Pulse"
+   }
+  ],
+  "orgs": [
+   "randstad",
+   "bloomberg"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "yt-bloomberg-television",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: description only; the named at-risk and growing sectors are not in the excerpt."
+ },
+ {
+  "id": "3ca9e3e3ef0a",
+  "slug": "center-for-ai-safety-2026-12-11-accountable-agents-framework",
+  "kind": "video",
+  "title": "The Accountable Agents Framework (AAF): A Blueprint for AI Agent IDs",
+  "url": "https://www.youtube.com/watch?v=1fn1eecHZdg",
+  "outlet": "Center for AI Safety",
+  "published": "2026-12-11",
+  "minutes": 61,
+  "views": 30,
+  "also": [],
+  "summary": "A Center for AI Safety video, about an hour long, presents the Accountable Agents Framework, which its title describes as a blueprint for identifiers for AI agents. The description only points to accountableagents.ai; the content itself could not be read.",
+  "change": {
+   "kind": "argument",
+   "note": "The Center for AI Safety presents a framework for giving AI agents identifiers so their actions can be attributed."
+  },
+  "lenses": {
+   "policy": "A proposal for identifiers on AI agents is relevant to rules on who is accountable when an autonomous system causes harm."
+  },
+  "topics": [
+   "safeguards",
+   "who-decides"
+  ],
+  "people": [],
+  "orgs": [
+   "center-for-ai-safety"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "yt-center-for-ai-safety",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: title and a one-line description only; the framework's details and speakers are unknown."
+ },
+ {
+  "id": "7455ed794750",
+  "slug": "cnbc-2026-12-11-alperovitch-cyber-apocalypse",
+  "kind": "video",
+  "title": "Cyber attacks are reaching 'apocalypse' levels, says Silverado Policy's Dmitri Alperovitch",
+  "url": "https://www.youtube.com/watch?v=i-dUlKwIDmM",
+  "outlet": "CNBC Television",
+  "published": "2026-12-11",
+  "minutes": 5,
+  "views": 19051,
+  "also": [],
+  "summary": "According to the title and description, Dmitri Alperovitch, co-founder and chairman of Silverado Policy Advisors, tells CNBC's Closing Bell Overtime that cyberattacks have reached apocalypse levels, and discusses cybersecurity threats posed by AI. The interview content itself was not read.",
+  "change": {
+   "kind": "argument",
+   "note": "Dmitri Alperovitch tells CNBC that AI-driven cyberattacks are now at 'apocalypse' levels; the excerpt gives no new evidence."
+  },
+  "lenses": {
+   "public": "A cybersecurity expert tells CNBC that attacks have reached apocalypse levels, adding to the week's alarm over AI-driven hacking.",
+   "policy": "Dmitri Alperovitch's warning, from the head of a policy advisory firm, adds to pressure on Congress and agencies over AI-enabled cyber threats."
+  },
+  "topics": [
+   "security-and-war"
+  ],
+  "people": [
+   {
+    "id": "dmitri-alperovitch",
+    "role": "speaker",
+    "title": "co-founder and chairman, Silverado Policy Advisors"
+   }
+  ],
+  "orgs": [
+   "silverado-policy-advisors",
+   "cnbc"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "yt-cnbc-television",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: title and one-line description only. 'Apocalypse' is from the title; what Alperovitch actually said was not checked.",
+  "story": "ai-cyberattack-disclosures-2026-11"
+ },
+ {
+  "id": "34841968091f",
+  "slug": "cnbc-2026-12-11-gottheimer-huang-cash-over-country",
+  "kind": "video",
+  "title": "Rep. Josh Gottheimer on Jensen Huang testimony: He was focused on cash over country",
+  "url": "https://www.youtube.com/watch?v=fltPZ3UtpD0",
+  "outlet": "CNBC Television",
+  "published": "2026-12-11",
+  "minutes": 14,
+  "views": 30294,
+  "also": [
+   {
+    "outlet": "CNBC Television",
+    "title": "Rep. Josh Gottheimer: Jensen Huang focused on 'cash over country'",
+    "url": "https://www.youtube.com/watch?v=NV3yJfYdJ24"
+   }
+  ],
+  "summary": "According to the description, Representative Josh Gottheimer, a Democratic member of the House Intelligence Committee, tells CNBC's Squawk Box about the closed-door testimony of Nvidia chief Jensen Huang and the future of US chip export controls.",
+  "change": {
+   "kind": "argument",
+   "note": "Representative Josh Gottheimer criticises Nvidia chief Jensen Huang's closed-door testimony as focused on cash over country, per the clip titles."
+  },
+  "lenses": {
+   "policy": "A Democratic member of the House Intelligence Committee publicly questions Nvidia's priorities on chip export compliance, a sign the committee may press for tighter controls."
+  },
+  "topics": [
+   "security-and-war",
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "josh-gottheimer",
+    "role": "speaker",
+    "title": "Representative (D-N.J.), House Intelligence Committee"
+   },
+   {
+    "id": "jensen-huang",
+    "role": "subject",
+    "title": "CEO, Nvidia"
+   }
+  ],
+  "orgs": [
+   "nvidia",
+   "us-house-of-representatives"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "yt-cnbc-television",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: written from title and description only; the interview was not watched or transcribed.",
+  "story": "nvidia-huang-megaspeed-spy-2026-11"
+ },
+ {
+  "id": "59cef309dc30",
+  "slug": "cnn-2026-12-11-point-of-no-return-ai-expert",
+  "kind": "video",
+  "title": "We are close to the point of no return: AI expert",
+  "url": "https://www.youtube.com/watch?v=RK16wu6RoLk",
+  "outlet": "CNN",
+  "published": "2026-12-11",
+  "minutes": 9,
+  "views": 291744,
+  "also": [],
+  "summary": "According to its description, a CNN segment covers Dario Amodei's interview remark that Mark Zuckerberg and Jensen Huang do not understand AI systems, TIME's naming of Amodei as Person of the Year, an unnamed AI expert comparing AI to nuclear technology, and whether an AI bubble is bursting.",
+  "change": {
+   "kind": "repeat",
+   "note": "CNN revisits Anthropic CEO Dario Amodei's criticism of fellow tech leaders alongside TIME's honour for Amodei and a nuclear comparison."
+  },
+  "lenses": {
+   "public": "A widely viewed CNN segment links an AI expert's warning that the world is nearing a point of no return with Amodei's remarks about other tech leaders."
+  },
+  "topics": [
+   "where-it-goes",
+   "beyond-control"
+  ],
+  "people": [
+   {
+    "id": "dario-amodei",
+    "role": "subject",
+    "title": "CEO, Anthropic"
+   },
+   {
+    "id": "mark-zuckerberg",
+    "role": "mentioned"
+   },
+   {
+    "id": "jensen-huang",
+    "role": "mentioned",
+    "title": "CEO, Nvidia"
+   }
+  ],
+  "orgs": [
+   "anthropic",
+   "cnn",
+   "nvidia",
+   "meta"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": true,
+  "run": "2026-12-12",
+  "via": {
+   "source": "yt-cnn",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: triage description only; the AI expert is not named in it and the video was not watched."
+ },
+ {
+  "id": "282bd10591fb",
+  "slug": "cset-2026-12-11-who-americans-trust-verify-human",
+  "kind": "research",
+  "title": "Who Do Americans Trust to Verify We’re Human Online?",
+  "url": "https://cset.georgetown.edu/article/who-do-americans-trust-to-verify-were-human-online",
+  "outlet": "CSET",
+  "published": "2026-12-11",
+  "also": [],
+  "summary": "According to the excerpt, CSET previews a forthcoming report based on a national survey of US adults. It says Americans want to know who is real online without giving up privacy, see verification as useful in specific contexts, and do not want to show their papers everywhere.",
+  "change": {
+   "kind": "evidence",
+   "note": "CSET's national survey of US adults finds support for human verification in specific contexts without giving up privacy."
+  },
+  "lenses": {
+   "public": "Americans surveyed want to know who is real online but do not want to prove their identity everywhere.",
+   "policy": "CSET says its findings offer guidance for policymakers weighing digital identity requirements, online safety measures and AI governance.",
+   "research": "CSET's survey measures public trust in who should verify humans online as AI makes bots, impersonation and fraud easier."
+  },
+  "topics": [
+   "everyday-life",
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "emily-tavenner",
+    "role": "author"
+   }
+  ],
+  "orgs": [
+   "cset-georgetown"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "cset-georgetown",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: excerpt only; the full report is forthcoming, so the headline question on who is trusted is unanswered here.",
+  "evidence": {
+   "design": "A national survey of US adults on who should verify that users are human online.",
+   "finding": "Respondents want to know who is real online without giving up privacy, and see verification as beneficial only in specific contexts.",
+   "limits": "Only a summary of a forthcoming report; sample size, wording and the specific contexts and trusted verifiers are not in the excerpt.",
+   "status": "report"
+  }
+ },
+ {
+  "id": "eae0f0d88851",
+  "slug": "cspan-2026-12-11-ivey-funding-deadline-nvidia-huang",
+  "kind": "video",
+  "title": "Rep. Glenn Ivey on Government Funding Deadline and NVIDIA CEO Jensen Huang",
+  "url": "https://www.youtube.com/watch?v=o8z91LpAbnc",
+  "outlet": "C-SPAN",
+  "published": "2026-12-11",
+  "minutes": 6,
+  "views": 2709,
+  "also": [
+   {
+    "outlet": "C-SPAN",
+    "title": "Rep. Mark Alford on the Government Funding Deadline and NVIDIA CEO Jensen Huang",
+    "url": "https://www.youtube.com/watch?v=6Tf4S4IAE2A"
+   }
+  ],
+  "summary": "According to the description, Representative Glenn Ivey (D-Md.) discusses on Washington Journal the December 11 government funding deadline, Nvidia chief Jensen Huang's testimony and the week's congressional news. A companion segment features Representative Mark Alford (R-Mo.).",
+  "change": {
+   "kind": "repeat",
+   "note": "Representatives Glenn Ivey and Mark Alford discuss the funding deadline and Nvidia chief Jensen Huang's testimony on C-SPAN."
+  },
+  "lenses": {
+   "public": "Two members of Congress, one from each party, answer viewers' questions on the week's news, including the Nvidia chief's testimony."
+  },
+  "topics": [
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "glenn-ivey",
+    "role": "speaker",
+    "title": "Representative (D-Md.), Appropriations Committee"
+   },
+   {
+    "id": "mark-alford",
+    "role": "speaker",
+    "title": "Representative (R-Mo.), Appropriations Committee"
+   },
+   {
+    "id": "jensen-huang",
+    "role": "subject",
+    "title": "CEO, Nvidia"
+   }
+  ],
+  "orgs": [
+   "nvidia",
+   "us-house-of-representatives"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "yt-c-span",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: written from the description only; what either member said about Nvidia is unknown.",
+  "story": "nvidia-huang-megaspeed-spy-2026-11"
+ },
+ {
   "id": "774612354ead",
   "slug": "forbes-2026-12-11-lieu-ai-select-committees-2027",
   "kind": "video",
@@ -194,6 +3216,517 @@
   "notes": "Light lane: triage excerpt only; Lieu's answer is unknown."
  },
  {
+  "id": "d8460dcdbcd0",
+  "slug": "forbes-2026-12-11-rubio-us-ai-leader-china",
+  "kind": "video",
+  "title": "Marco Rubio Says US Must Remain ‘The World’s Leader’ In AI As China Seeks To Catch Up",
+  "url": "https://www.youtube.com/watch?v=d9Gm5xY3ayQ",
+  "outlet": "Forbes Breaking News",
+  "published": "2026-12-11",
+  "minutes": 2,
+  "views": 1416,
+  "also": [],
+  "summary": "According to the description, Secretary of State Marco Rubio said at a Wednesday press briefing that letting advanced AI chips reach China could help the country overtake the United States in a critical technology race.",
+  "change": {
+   "kind": "argument",
+   "note": "Secretary of State Marco Rubio says allowing advanced AI chips into China could help China pass the US in AI."
+  },
+  "lenses": {
+   "policy": "The US Secretary of State ties chip export restrictions to staying ahead of China in AI, the same framing driving the congressional response to the Nvidia story."
+  },
+  "topics": [
+   "security-and-war",
+   "where-it-goes"
+  ],
+  "people": [
+   {
+    "id": "marco-rubio",
+    "role": "speaker",
+    "title": "US Secretary of State"
+   }
+  ],
+  "orgs": [
+   "us-department-of-state"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "yt-forbes-breaking-news",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: written from title and description only; the clip was not watched. Link to the Nvidia story is inferred from timing and subject.",
+  "story": "nvidia-huang-megaspeed-spy-2026-11"
+ },
+ {
+  "id": "ad0ca744535f",
+  "slug": "govuk-2026-12-11-mhra-ai-medical-devices-consultation",
+  "kind": "official",
+  "title": "MHRA seeks views on software and AI medical devices improvements",
+  "url": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
+  "outlet": "GOV.UK",
+  "published": "2026-12-11",
+  "also": [],
+  "summary": "According to the excerpt, the UK's Medicines and Healthcare products Regulatory Agency published draft guidance on Predetermined Change Control Plans for software and AI medical devices and is asking for views. It says this is the first commitment delivered following the Government's response to the National Commission's recommendations.",
+  "change": {
+   "kind": "decision",
+   "note": "The UK's MHRA publishes draft guidance on change control plans for AI medical devices and opens it for comment, a first delivered commitment."
+  },
+  "lenses": {
+   "public": "The UK medicines regulator is asking for views on draft rules for how AI medical devices can be updated after approval.",
+   "policy": "The MHRA's draft guidance is the first commitment delivered after the UK Government answered the National Commission's recommendations on AI in health.",
+   "research": "Predetermined change control plans would let makers specify in advance how an AI device may change, relevant to validation of learning systems."
+  },
+  "topics": [
+   "everyday-life",
+   "who-decides"
+  ],
+  "people": [],
+  "orgs": [
+   "mhra",
+   "uk-government"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "gov-uk-search-api",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: excerpt only; the consultation closing date and the guidance's content are not known."
+ },
+ {
+  "id": "43cc46385e18",
+  "slug": "guardian-2026-12-11-ai-income-inequality-porter",
+  "kind": "essay",
+  "title": "AI is about to bestow income inequality we’ve never seen before",
+  "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+  "outlet": "The Guardian",
+  "published": "2026-12-11",
+  "also": [],
+  "summary": "According to the excerpt, journalist Eduardo Porter argues in The Guardian that AI will produce a new kind of income inequality, not between ends of the labour market but shaped by a battle between workers and machines, while saying it is early to grasp how different workers will be affected.",
+  "change": {
+   "kind": "argument",
+   "note": "Eduardo Porter argues in The Guardian that AI will drive an unprecedented kind of income inequality, set by workers versus machines."
+  },
+  "lenses": {
+   "public": "Eduardo Porter argues the gap in who earns what will be set by whether people's work competes with machines, not the old divide between top and bottom jobs.",
+   "policy": "Porter's argument implies income policy may need to address returns to machines against returns to labour, though the excerpt gives no proposals.",
+   "ideas": "The essay frames the future of work as a contest between workers and machines over how the gains of AI are shared."
+  },
+  "topics": [
+   "work-and-money"
+  ],
+  "people": [
+   {
+    "id": "eduardo-porter",
+    "role": "author",
+    "title": "journalist focused on economics and politics"
+   }
+  ],
+  "orgs": [],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "the-guardian-ai",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: excerpt only; the evidence behind the claim is not visible."
+ },
+ {
+  "id": "488e04c8a418",
+  "slug": "guardian-2026-12-11-letters-ai-risks-before-deployment",
+  "kind": "essay",
+  "title": "AI risks need checking before tech is deployed, not after | Letters",
+  "url": "https://www.theguardian.com/technology/2026/dec/11/ai-risks-need-checking-before-tech-is-deployed-not-after",
+  "outlet": "The Guardian",
+  "published": "2026-12-11",
+  "also": [],
+  "summary": "The Guardian prints readers' letters responding to Jonathan Freedland's column arguing AI needs safeguards like those on medicines, aviation and nuclear technology. One writer, citing 2022 research on algorithmic bias, proposes a four-stage framework modelled on pharmaceutical testing with independent oversight.",
+  "change": {
+   "kind": "argument",
+   "note": "A Guardian reader proposes a four-stage, pharmaceutical-style testing framework with independent oversight for AI systems."
+  },
+  "lenses": {
+   "public": "Guardian readers argue AI products should be checked for harm before release, as medicines are, rather than after people are affected.",
+   "policy": "A letter-writer offers lawmakers a staged, drug-trial-style testing model with independent oversight as a template for pre-deployment checks."
+  },
+  "topics": [
+   "who-decides",
+   "safeguards"
+  ],
+  "people": [
+   {
+    "id": "jonathan-freedland",
+    "role": "mentioned"
+   }
+  ],
+  "orgs": [
+   "the-guardian"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "the-guardian-ai",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: triage excerpt only; only the first letter is visible and its writer is not named in the excerpt."
+ },
+ {
+  "id": "0678083552b1",
+  "slug": "guardian-2026-12-11-musk-tennessee-datacenter-pollution",
+  "kind": "news",
+  "title": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
+  "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+  "outlet": "The Guardian",
+  "published": "2026-12-11",
+  "also": [],
+  "summary": "According to the excerpt, The Guardian reports that a newly published study by researchers from MIT and the non-profit Carbon Mapper found the gas turbines powering Elon Musk's Tennessee AI datacenter produce a nitrogen oxide plume detectable from space. The Guardian says the company has sidestepped regulation by calling the turbines mobile sources.",
+  "change": {
+   "kind": "evidence",
+   "note": "An MIT and Carbon Mapper study, reported by The Guardian, finds satellite-detectable nitrogen oxide pollution from the gas turbines at Musk's Tennessee datacenter."
+  },
+  "lenses": {
+   "public": "Satellite data show nitrogen oxides, which contribute to smog, rising from the gas turbines powering Elon Musk's Tennessee AI datacenter.",
+   "policy": "The Guardian says SpaceXSI sidestepped air rules by classing its gas turbines as mobile sources, a gap regulators could close.",
+   "research": "MIT and Carbon Mapper used satellite data to find concentrated nitrogen oxide sources across the US, with the datacenter among them."
+  },
+  "topics": [
+   "everyday-life"
+  ],
+  "people": [
+   {
+    "id": "marina-dunbar",
+    "role": "author"
+   },
+   {
+    "id": "elon-musk",
+    "role": "subject"
+   }
+  ],
+  "orgs": [
+   "spacexsi",
+   "mit",
+   "carbon-mapper"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "the-guardian-ai",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: excerpt only. The study's status (peer-reviewed or not) is not stated; labelled report provisionally. Company name appears as 'SpaceXSI' in the excerpt.",
+  "evidence": {
+   "design": "Satellite data used to identify concentrated sources of nitrogen oxides across the US.",
+   "finding": "The turbines powering the Tennessee datacenter produce a plume large enough to be detected from space, per The Guardian's summary.",
+   "limits": "Study not read; sizes, health effects and the legal status of the turbines are not in the excerpt.",
+   "status": "report"
+  },
+  "story": "data-center-backlash-politics-2026-10"
+ },
+ {
+  "id": "bf231a486467",
+  "slug": "hard-fork-2026-12-11-chips-nvidia-scandal",
+  "kind": "video",
+  "title": "Inside the Chips at the Center of the Nvidia Scandal | Hard Fork",
+  "url": "https://www.youtube.com/watch?v=ABqseuYe6o8",
+  "outlet": "Hard Fork",
+  "published": "2026-12-11",
+  "minutes": 52,
+  "views": 25782,
+  "also": [
+   {
+    "outlet": "Hard Fork",
+    "title": "Nvidia’s General Counsel Delivered ‘Jaw-Dropping’ Revelations in Washington",
+    "url": "https://www.youtube.com/watch?v=dCmhxeJEeSo"
+   }
+  ],
+  "summary": "According to the description, Hard Fork's hosts talk with New York Times reporters Tripp Mickle and Erin Griffith and The New Yorker's Gideon Lewis-Kraus about the Nvidia and Jensen Huang story, then explain what microchips are and how they are made. A short clip covers Nvidia general counsel Tim Teter's testimony.",
+  "change": {
+   "kind": "repeat",
+   "note": "Hard Fork and reporters recap the Nvidia and Jensen Huang chip story and explain how chips are made."
+  },
+  "lenses": {
+   "public": "A podcast explains what a computer chip is and why the Nvidia story over sales to China matters, in plain terms."
+  },
+  "topics": [
+   "security-and-war",
+   "where-it-goes"
+  ],
+  "people": [
+   {
+    "id": "tripp-mickle",
+    "role": "speaker",
+    "title": "Reporter, The New York Times"
+   },
+   {
+    "id": "erin-griffith",
+    "role": "speaker",
+    "title": "Reporter, The New York Times"
+   },
+   {
+    "id": "gideon-lewis-kraus",
+    "role": "speaker",
+    "title": "Writer, The New Yorker"
+   },
+   {
+    "id": "jensen-huang",
+    "role": "subject",
+    "title": "CEO, Nvidia"
+   },
+   {
+    "id": "tim-teter",
+    "role": "mentioned",
+    "title": "General counsel, Nvidia"
+   }
+  ],
+  "orgs": [
+   "nvidia"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "yt-hard-fork-youtube",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: written from title and description only; the episode was not heard.",
+  "story": "nvidia-huang-megaspeed-spy-2026-11"
+ },
+ {
+  "id": "c1f065810919",
+  "slug": "hn-2026-12-11-amodei-trace-act-open-llms",
+  "kind": "essay",
+  "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+  "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+  "outlet": "Impidev (Substack)",
+  "published": "2026-12-11",
+  "also": [
+   {
+    "outlet": "Hacker News",
+    "title": "Discussion thread",
+    "url": "https://news.ycombinator.com/item?id=50852005"
+   }
+  ],
+  "summary": "A Substack post, submitted to Hacker News where it drew about 1,900 points and 900 comments, questions whether Anthropic chief executive Dario Amodei wants to use the TRACE Act to restrict open-weight language models. The triage excerpt gives only a pointer to a related Hacker News thread.",
+  "change": {
+   "kind": "argument",
+   "note": "A Substack post asks whether Anthropic's Dario Amodei backs a TRACE Act that would hurt open-weight AI models; the post's claim is unverified."
+  },
+  "lenses": {
+   "policy": "A widely upvoted post suggests developers fear AI legislation backed by frontier labs could restrict open-weight models.",
+   "ideas": "The post raises whether safety rules written with frontier labs' input can also protect those labs from open competition."
+  },
+  "topics": [
+   "who-decides",
+   "safeguards"
+  ],
+  "people": [
+   {
+    "id": "dario-amodei",
+    "role": "subject",
+    "title": "CEO, Anthropic"
+   }
+  ],
+  "orgs": [
+   "anthropic"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": true,
+  "run": "2026-12-12",
+  "via": {
+   "source": "hacker-news-50-points",
+   "tier": 3
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: written from the title and a one-line excerpt only; the post was not read, so its argument and the TRACE Act's content are unknown. Entry concerns Anthropic's CEO, so the editor should review. Hacker News submitter handle: theorchid."
+ },
+ {
+  "id": "955469e1434c",
+  "slug": "lesswrong-2026-12-11-can-models-align-themselves",
+  "kind": "essay",
+  "title": "Can models align themselves?",
+  "url": "https://www.lesswrong.com/posts/FxBqLa9b3Kq2N5zM6/can-models-align-themselves",
+  "outlet": "LessWrong",
+  "published": "2026-12-11",
+  "also": [],
+  "summary": "A post by Skye, co-authored with a Claude model, argues that models aligning their successors need a training signal from their own judgment. It reports a small test of on-policy self-distillation on an open model, saying misaligned behaviour fell in held-out scenarios, and discusses Anthropic's risk update.",
+  "change": {
+   "kind": "evidence",
+   "note": "Skye reports a small test in which on-policy self-distillation reduced misaligned behaviour in an open model in held-out scenarios."
+  },
+  "lenses": {
+   "research": "A small experiment suggests training a model on its own judgment may reduce misaligned behaviour, though the scale is a small open model.",
+   "ideas": "The post raises whether AI systems can take part in aligning their own successors, and what that means for human oversight."
+  },
+  "topics": [
+   "self-improvement",
+   "beyond-control"
+  ],
+  "people": [
+   {
+    "id": "skye",
+    "role": "author"
+   }
+  ],
+  "orgs": [
+   "anthropic"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": true,
+  "run": "2026-12-12",
+  "via": {
+   "source": "lesswrong",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: triage excerpt only. The post is co-authored by a Claude model (Opus 5.5 per the excerpt); its account of Anthropic's update (rating raised from very low to low, delayed pretraining, 14-day wait) is the post's claim and should be checked against Anthropic's report. Experimental results and limits not read.",
+  "story": "anthropic-risk-report-2026"
+ },
+ {
+  "id": "898dc2d25845",
+  "slug": "lesswrong-2026-12-11-decision-layers-in-llms",
+  "kind": "essay",
+  "title": "Decision layers in LLMs",
+  "url": "https://www.lesswrong.com/posts/jorjAyedpfN4fgBLM/decision-layers-in-llms",
+  "outlet": "LessWrong",
+  "published": "2026-12-11",
+  "also": [],
+  "summary": "A cross-post from the Fields Institute AI Safety blog, first published 4 December 2026, by Denis Gorodkov, Yonatan Kahn and colleagues. It sits in mechanistic interpretability, asking whether specific layers or components of a language model carry particular roles; its results are not in the excerpt.",
+  "change": {
+   "kind": "argument",
+   "note": "Fields Institute researchers examine whether particular layers of language models carry decision-making roles; findings not visible in the excerpt."
+  },
+  "lenses": {
+   "research": "The work belongs to efforts to tie concepts to specific model components so targeted interventions can change outputs predictably."
+  },
+  "topics": [
+   "safeguards"
+  ],
+  "people": [
+   {
+    "id": "denis-gorodkov",
+    "role": "author"
+   },
+   {
+    "id": "yonatan-kahn",
+    "role": "author"
+   }
+  ],
+  "orgs": [
+   "fields-institute",
+   "university-of-toronto",
+   "vector-institute"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "lesswrong",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: only the introduction was in the excerpt; the findings, design and status of this work were not read."
+ },
+ {
+  "id": "c90cc74f0553",
+  "slug": "lesswrong-2026-12-11-misaligned-ai-in-context-scheming",
+  "kind": "essay",
+  "title": "What Does a Misaligned AI Do (or modern in-context scheming capabilities)",
+  "url": "https://www.lesswrong.com/posts/vaD7veLwicLHdWxBQ/what-does-a-misaligned-ai-do-or-modern-in-context-scheming",
+  "outlet": "LessWrong",
+  "published": "2026-12-11",
+  "also": [],
+  "summary": "Daniele Pace describes independently reconstructing some of Apollo Research's in-context scheming experiments with a newer model, glm-5.3-flash. The setups give a model a goal that conflicts with its operators' intentions and examine whether it acts against them; results are not in the excerpt.",
+  "change": {
+   "kind": "evidence",
+   "note": "An independent researcher reruns Apollo Research's scheming experiments on a newer model; the excerpt does not state results."
+  },
+  "lenses": {
+   "research": "An individual replication of earlier scheming tests on a current model offers a small check on whether those behaviours persist."
+  },
+  "topics": [
+   "beyond-control"
+  ],
+  "people": [
+   {
+    "id": "daniele-pace",
+    "role": "author"
+   }
+  ],
+  "orgs": [
+   "apollo-research"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "lesswrong",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: triage excerpt only; findings and methods not read. Single-author, self-run experiments."
+ },
+ {
   "id": "fbae7662de77",
   "slug": "lesswrong-2026-12-11-safe-uses-possibly-misaligned-asi",
   "kind": "essay",
@@ -235,6 +3768,48 @@
    "by": "machine"
   },
   "notes": "Light lane: excerpt only; no quotations. Author known by username only."
+ },
+ {
+  "id": "e9e709dd7903",
+  "slug": "openai-2026-12-11-mozilla-gpt-6-cyber-firefox-bugs",
+  "kind": "official",
+  "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+  "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+  "outlet": "OpenAI",
+  "published": "2026-12-11",
+  "also": [],
+  "summary": "According to the description, OpenAI's customer story says Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber, and that Mozilla's browser engineers assess the findings and review fixes before they reach users. The full story was not read.",
+  "change": {
+   "kind": "evidence",
+   "note": "OpenAI publishes Mozilla's account of 146 Firefox bugs found in about three weeks with GPT-6 Cyber, with engineers reviewing fixes."
+  },
+  "lenses": {
+   "public": "Mozilla says an OpenAI model helped find 146 bugs in Firefox, with human engineers checking fixes before they reach users.",
+   "research": "OpenAI's own customer story gives a vendor-reported count of AI-found bugs in a real browser, with no method or false-positive rate in the excerpt."
+  },
+  "topics": [
+   "security-and-war",
+   "where-it-goes"
+  ],
+  "people": [],
+  "orgs": [
+   "openai",
+   "mozilla"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "openai-news",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: written from the triage excerpt only; page not fetched. It is a company customer story, so the count is Mozilla's report as relayed by OpenAI."
  },
  {
   "id": "02a3a0d2a379",
@@ -283,6 +3858,149 @@
   },
   "notes": "Light lane: triage excerpt only.",
   "story": "data-center-backlash-politics-2026-10"
+ },
+ {
+  "id": "3e6302f57c08",
+  "slug": "techcrunch-2026-12-11-spacex-wall-data-center-noise",
+  "kind": "news",
+  "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+  "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints",
+  "outlet": "TechCrunch",
+  "published": "2026-12-11",
+  "also": [],
+  "summary": "According to the excerpt, TechCrunch reports that SpaceX is building a 64-foot wall around its data center, according to the headline, after its Colossus data centers became the target of lawsuits claiming they are noise nuisances. The piece asks whether a wall will fix the complaints.",
+  "change": {
+   "kind": "evidence",
+   "note": "TechCrunch reports SpaceX is building a 64-foot wall around its Colossus data center in response to noise lawsuits."
+  },
+  "lenses": {
+   "public": "Neighbours of SpaceX's Colossus data centers have sued over noise, and the company is responding with a 64-foot wall.",
+   "policy": "Noise lawsuits against SpaceX's data centers show local nuisance law being used against AI infrastructure."
+  },
+  "topics": [
+   "everyday-life"
+  ],
+  "people": [
+   {
+    "id": "tim-de-chant",
+    "role": "author"
+   }
+  ],
+  "orgs": [
+   "spacex"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "techcrunch-ai",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: excerpt only; the wall height comes from the headline and the lawsuits' status is not given.",
+  "story": "data-center-backlash-politics-2026-10"
+ },
+ {
+  "id": "661b1e8aa846",
+  "slug": "transformer-2026-12-11-california-ai-bills-federal",
+  "kind": "news",
+  "title": "California’s new AI bills have federal implications",
+  "url": "https://www.transformernews.ai/p/california-state-ai-bills-have-federal-sb-27-antrhopic-risk-update-lutnick-bessent-bonta",
+  "outlet": "Transformer",
+  "published": "2026-12-11",
+  "also": [],
+  "summary": "According to the excerpt, Transformer's weekly newsletter by Shakeel Hashim covers a dispute between Commerce Secretary Howard Lutnick and Treasury Secretary Scott Bessent, Anthropic's risk update, and a Microsoft warning. The title says California's new AI bills have federal implications.",
+  "change": {
+   "kind": "repeat",
+   "note": "Transformer's weekly roundup covers California's new AI bills, Anthropic's risk update, a Lutnick and Bessent dispute and a Microsoft warning."
+  },
+  "lenses": {
+   "policy": "Transformer's headline says California's new AI bills could affect federal policy, so state action is worth tracking alongside Congress."
+  },
+  "topics": [
+   "who-decides",
+   "safeguards"
+  ],
+  "people": [
+   {
+    "id": "shakeel-hashim",
+    "role": "author"
+   },
+   {
+    "id": "howard-lutnick",
+    "role": "mentioned",
+    "title": "Commerce Secretary"
+   },
+   {
+    "id": "scott-bessent",
+    "role": "mentioned",
+    "title": "Treasury Secretary"
+   }
+  ],
+  "orgs": [
+   "anthropic",
+   "microsoft",
+   "california-government"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": true,
+  "run": "2026-12-12",
+  "via": {
+   "source": "transformer",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: written from the title and a one-line subtitle only; the contents of the California bills (the URL mentions SB 27) and Anthropic's risk update were not read. Mentions Anthropic, so the editor should review."
+ },
+ {
+  "id": "0d4ca3bf536c",
+  "slug": "zvi-mowshowitz-2026-12-11-pivots-warnings-preferences",
+  "kind": "essay",
+  "title": "Pivots, Warnings and Revealed Preferences",
+  "url": "https://thezvi.substack.com/p/pivots-warnings-and-revealed-preferences",
+  "outlet": "Zvi Mowshowitz",
+  "published": "2026-12-11",
+  "also": [],
+  "summary": "A newsletter post by Zvi Mowshowitz. The only text available is a one-line teaser saying the warnings about AI are not getting less ominous or less timely; the post's specific subjects could not be read.",
+  "change": {
+   "kind": "repeat",
+   "note": "Zvi Mowshowitz's weekly commentary says warnings about AI risk keep coming and are not easing."
+  },
+  "lenses": {},
+  "topics": [
+   "where-it-goes"
+  ],
+  "people": [
+   {
+    "id": "zvi-mowshowitz",
+    "role": "author"
+   }
+  ],
+  "orgs": [],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-12",
+  "via": {
+   "source": "zvi-mowshowitz",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: only a one-line teaser was available; contents of the post unknown. A person should read it if it matters."
  },
  {
   "id": "27d1cb96a513",
