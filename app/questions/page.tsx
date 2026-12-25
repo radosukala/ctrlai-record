@@ -5,6 +5,7 @@ import { ENTRIES, LATEST_DAY, WEEK } from '@/content/base';
 import { TOPICS } from '@/content/base/taxonomy';
 import { BRIEFS, visible as briefVisible } from '@/content/decisions';
 import { QUESTIONS, visible } from '@/content/questions';
+import { VISIBLE as PROBLEMS_SHOWN } from '@/content/fixed';
 import { NotYetWeighed, SinceThen } from '@/components/questions/Stale';
 import { longDate } from '@/lib/site';
 
@@ -50,6 +51,14 @@ export default function QuestionsIndex() {
           })}
         </ol>
       </section>
+      {PROBLEMS_SHOWN.length ? (
+        <section className="ed-sec" id="fixed" aria-labelledby="qi-fixed">
+          <header className="ed-sec-head"><h2 id="qi-fixed">Was it fixed?</h2><p>Problems AI companies said they would fix: what they say they did, who checked, and what happened since. <Link href="/fixed">See all of them <span aria-hidden="true">→</span></Link></p></header>
+          <ol className="ed-qi">
+            {PROBLEMS_SHOWN.map(p => <li key={p.id}><h2 className="ed-qi-q"><Link href={`/fixed/${p.id}`}>{p.question}</Link></h2></li>)}
+          </ol>
+        </section>
+      ) : null}
       {briefs.length ? (
         <section className="ed-sec" id="decisions" aria-labelledby="qi-decisions">
           <header className="ed-sec-head"><h2 id="qi-decisions">Decisions, laid out</h2><p>A public decision still open: who decides, the options with the case for and against each, the evidence, the next date and how to take part. A brief recommends nothing.</p></header>

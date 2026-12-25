@@ -1,0 +1,51 @@
+/* Was it fixed? Shapes and words carry the answers; no traffic-light colors, because "yes" is good news in one column
+   and bad news in the next. */
+.fx-table { width: 100%; border-collapse: collapse; font-size: 15px; table-layout: fixed; }
+.fx-table thead th { padding: 0 14px 9px 0; text-align: left; vertical-align: bottom; font-size: 13px; font-weight: 600; line-height: 1.25; color: var(--muted); border-bottom: 1px solid var(--ink); }
+.fx-table tbody th { padding: 13px 14px 13px 0; text-align: left; font-size: 17px; font-weight: 650; }
+.fx-table td { padding: 13px 14px 13px 0; }
+.fx-table tbody tr { border-bottom: 1px solid var(--line); }
+.fx-a { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; color: var(--ink); white-space: nowrap; }
+.fx-a i { flex: none; width: 13px; height: 13px; border: 2px solid currentColor; border-radius: 50%; }
+.fx-a-yes i { background: currentColor; }
+.fx-a-partly i { background: linear-gradient(90deg, currentColor 50%, transparent 50%); }
+.fx-a-none { color: var(--muted); font-weight: 500; }
+.fx-a-none i { border-style: dashed; border-width: 1.5px; }
+
+.fx-list { display: grid; gap: 52px; }
+.fx-item { display: grid; gap: 14px; }
+.fx-item h2 { font-size: clamp(25px, 2.8vw, 34px); line-height: 1.08; max-width: 24em; }
+.fx-item h2 a { text-decoration: none; }
+.fx-item h2 a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+.fx-item > p { max-width: 42em; color: var(--ink-2); line-height: 1.55; }
+.fx-lines { display: grid; gap: 8px; max-width: 46em; font-size: 16px; line-height: 1.5; color: var(--ink-2); }
+.fx-lines b { color: var(--ink); }
+
+.fx-line { font-size: clamp(19px, 1.9vw, 23px); line-height: 1.38; font-weight: 550; max-width: 32em; color: var(--ink); }
+.fx-checks { display: grid; margin-top: 24px; }
+.fx-check { display: grid; grid-template-columns: 11.5em minmax(0, 1fr); gap: 8px 24px; padding-block: 18px 20px; border-top: 1px solid var(--line); }
+.fx-check h3 { font-family: var(--sans); font-size: 15px; line-height: 1.3; font-weight: 650; }
+.fx-check-head { display: grid; gap: 7px; align-content: start; font-size: 15px; }
+.fx-check-body { display: grid; gap: 14px; max-width: 42em; line-height: 1.55; }
+.fx-quote { display: grid; gap: 6px; }
+.fx-quote blockquote { font-family: var(--serif); font-size: 18px; line-height: 1.48; color: var(--ink); }
+.fx-quote figcaption { font-size: 13.5px; color: var(--muted); }
+.fx-quote figcaption b { color: var(--ink); font-weight: 600; }
+.fx-settle { margin-top: 4px; padding: 16px 18px 18px; background: var(--paper-2); max-width: 46em; line-height: 1.5; }
+.fx-settle b { display: block; margin-bottom: 4px; }
+.fx-draft { padding: 2px 8px; background: var(--mark); color: var(--ink) !important; font-weight: 600; }
+.fx-body { display: grid; gap: 56px; margin-top: 44px; }
+
+@media (max-width: 720px) {
+  .fx-table, .fx-table tbody { display: block; }
+  .fx-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .fx-table tbody tr { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 16px; padding-block: 14px 16px; }
+  .fx-table tbody tr:first-child { border-top: 1px solid var(--ink); }
+  .fx-table tbody th { grid-column: 1 / -1; padding: 0; }
+  .fx-table td { display: grid; gap: 4px; padding: 0; }
+  .fx-table td::before { content: attr(data-label); font-size: 13px; color: var(--muted); }
+  .fx-check { grid-template-columns: minmax(0, 1fr); }
+  .fx-check-head { grid-template-columns: 1fr auto; align-items: baseline; }
+}
+
+.b-entry-head .fx-index { font-family: var(--sans); font-weight: 800; font-stretch: var(--display-stretch); line-height: 1; }

@@ -8,6 +8,7 @@ import { ENTRIES, onRecord } from '@/content/base';
 import { DAYS, MONTHS } from '@/content/base/editions';
 import { COMPANIES, filingPath, latestFiling } from '@/content/money';
 import { DAY_BEFORE_PATH, DAY_BEFORE_PUBLIC } from '@/content/scenarios/day-before/publish';
+import { PROBLEMS } from '@/content/fixed';
 import { absoluteUrl } from '@/lib/site';
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -18,6 +19,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...MONTHS.map(m => ({ url: absoluteUrl(`/month/${m}`), changeFrequency: 'daily' as const, priority: 0.8 })),
     { url: absoluteUrl('/base'), changeFrequency: 'daily', priority: 0.8 },
     { url: absoluteUrl('/questions'), changeFrequency: 'weekly', priority: 0.8 },
+    // Was it fixed?: only the problems a person has approved.
+    ...(PROBLEMS.some(p => p.published) ? [{ url: absoluteUrl('/fixed'), changeFrequency: 'weekly' as const, priority: 0.8 }] : []),
+    ...PROBLEMS.filter(p => p.published).map(p => ({ url: absoluteUrl(`/fixed/${p.id}`), lastModified: p.asOf, changeFrequency: 'weekly' as const, priority: 0.8 })),
     // The money: each company's numbers from its filings, and each filing in its own words.
     { url: absoluteUrl('/money'), lastModified: COMPANIES.map(c => latestFiling(c).filed).sort().at(-1), changeFrequency: 'weekly', priority: 0.8 },
     ...COMPANIES.map(c => ({ url: absoluteUrl(`/money/${c.slug}`), lastModified: latestFiling(c).filed, changeFrequency: 'monthly' as const, priority: 0.8 })),
