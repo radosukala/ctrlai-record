@@ -91,7 +91,8 @@ export default function AboutPage() {
               <strong>Keep the record.</strong> Leaders and companies say things about control, promise things, and then do or don’t. A statement is
               not a promise, a promise is not an action, and an action is not proof that it worked, so we want to keep them apart: every entry dated,
               sourced and archived, every quotation checked word for word against its source, and any change of position shown in the person’s own
-              words, never with a guess from us about why. Software finds candidates; a person reads each one before it is published.
+              words, never with a guess from us about why. Today software finds, reads and writes the daily
+              entries, and no person reads them before they go up. We want a person to read the ones that matter most first.
             </p>
             <p>
               <strong>Take part.</strong> Understanding is the start. We want to bring more people into the conversation: questions you send that we
@@ -124,9 +125,14 @@ export default function AboutPage() {
             </p>
             <p>
               Money never decides what goes in. If this work is ever supported by readers or funders, we’ll say who, and they won’t have a say over
-              what we include or how we describe it. Ctrl AI is drafted with Claude, made by Anthropic, and a person reviews what is published;
-              Anthropic is held to the same standard as every other AI company that appears here. When we get something wrong, we fix it where it
+              what we include or how we describe it. Ctrl AI is drafted with Claude, made by Anthropic. The daily entries in the Base are
+              written and published by software: code checks that every quotation is in its source, but nobody reads our own sentences before they go
+              up, so a summary can be wrong even when the quotation under it is right. Anthropic is held to the same standard as every other AI company that appears here. When we get something wrong, we fix it where it
               was made, say so with the date and keep the earlier text visible. Write to <a href="mailto:hello@ctrlai.com">hello@ctrlai.com</a>.
+            </p>
+            <p id="correction-2026-12-25">
+              <strong>Correction, December 25, 2026.</strong> Until today this page said “a person reviews what is published”. That was not true of the
+              daily entries in the Base: every one of them is marked in our own data as reviewed by a machine only.
             </p>
           </div>
         </Section>

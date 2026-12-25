@@ -40,3 +40,9 @@
 .mast .q-answer-label { color: var(--on-ink-2); }
 .mast .ed-qi-lede { color: #dcdcd6; }
 .mast .b-top { color: var(--mark); }
+
+/* What an answer or a brief has not caught up with yet. */
+.q-stale { max-width: 44em; padding: 8px 0 8px 14px; border-left: 3px solid var(--signal); font-size: 15px; line-height: 1.5; color: var(--ink-2); }
+.q-stale b { color: var(--ink); font-weight: 600; }
+.mast .q-stale { color: #dcdcd6; }
+.mast .q-stale b, .mast .q-stale a { color: var(--on-ink); }

@@ -12,6 +12,8 @@ export type Strings = {
   metaDescription: string;
   dateline: string;
   daysAfter: (n: number) => string;
+  /** Shown while the tracker is not being updated. */
+  paused: { title: (checked: string) => string; text: string };
   checked: string;
   headline: [string, string];
   lede: (published: string) => string;
@@ -55,11 +57,15 @@ export const STRINGS: Record<Lang, Strings> = {
     metaTitle: 'Accord tracker',
     metaDescription: 'Six companies put their names to a White House accord on advanced AI, made public on September 29, 2026. What each has shown publicly since, commitment by commitment, with every source.',
     dateline: 'Accord tracker',
-    daysAfter: n => `${n} days after the accord`,
+    daysAfter: n => `as things stood ${n} days after the accord`,
+    paused: {
+      title: checked => `Not updated since ${checked}.`,
+      text: 'Everything below is what was public that day; “nothing new” means nothing new by then. Much has happened since, including outside evaluators at Anthropic and pilots at OpenAI. On December 17 the BBC reported that Microsoft and Amazon had joined an AI pact backed by President Trump; we have read only its description and have not confirmed that it is this accord.',
+    },
     checked: 'Checked',
     headline: ['Six companies signed a White House accord on advanced AI.', 'Here is what they have shown since.'],
     lede: published => `The accord was made public on ${published}. Google, Anthropic, Meta, OpenAI, xAI and Nvidia put their names to a short statement, alongside President Trump, committing to four safety controls for their most advanced AI. It sets no deadline, no penalty and no public reporting, so nothing in it lets the public check whether the commitments are kept. This page looks: each commitment, each company, every claim tied to a source we opened, with a link; where we could read only part, we say so.`,
-    fig: { days: 'days since the accord was made public', news: 'company commitments with any public item dated since the accord', tied: others => `of those, where the company’s own words refer to the accord${others > 0 ? ` (and ${others} more where only an outside source does)` : ''}`, before: 'where we list something the company published on the same subject before the accord' },
+    fig: { days: 'days from the accord to our last check', news: 'company commitments with any public item dated since the accord', tied: others => `of those, where the company’s own words refer to the accord${others > 0 ? ` (and ${others} more where only an outside source does)` : ''}`, before: 'where we list something the company published on the same subject before the accord' },
     glance: { title: 'At a glance', blurb: 'Four commitments, six companies in alphabetical order. Every cell opens its evidence.', caption: 'What each company has shown publicly since the accord, for each of its commitments. Companies are in alphabetical order.', one: 'One record for all six companies together' },
     status: { nothing: 'Nothing new', said: 'Said', detailed: 'Detailed', confirmed: 'Confirmed', contradicted: 'Contradicted' },
     meaning: {
@@ -137,7 +143,11 @@ export const STRINGS: Record<Lang, Strings> = {
     metaTitle: 'Sledování dohody',
     metaDescription: 'Šest firem se podepsalo pod dohodu Bílého domu o pokročilé umělé inteligenci, zveřejněnou 29. září 2026. Co od té doby veřejně ukázaly, závazek po závazku, s každým zdrojem.',
     dateline: 'Sledování dohody',
-    daysAfter: n => `${n === 1 ? '1 den' : n >= 2 && n <= 4 ? `${n} dny` : `${n} dnů`} po dohodě`,
+    daysAfter: n => `stav ${n === 1 ? '1 den' : n >= 2 && n <= 4 ? `${n} dny` : `${n} dnů`} po dohodě`,
+    paused: {
+      title: checked => `Neaktualizováno od ${checked}.`,
+      text: 'Vše níže je stav, který byl veřejně známý toho dne; „nic nového“ znamená nic nového do té doby. Od té doby se stalo mnoho, mimo jiné externí hodnotitelé v Anthropicu a pilotní projekty v OpenAI. BBC 17. prosince uvedla, že se Microsoft a Amazon připojily k dohodě o AI, kterou podporuje prezident Trump; četli jsme jen popis zprávy a nemáme potvrzeno, že jde o tuto dohodu.',
+    },
     checked: 'Zkontrolováno',
     headline: ['Šest firem podepsalo dohodu Bílého domu o pokročilé umělé inteligenci.', 'Tady je, co od té doby veřejně ukázaly.'],
     lede: published => `Dohoda byla zveřejněna dne ${published}. Google, Anthropic, Meta, OpenAI, xAI a Nvidia spolu s prezidentem Trumpem podepsaly krátké prohlášení, v němž se zavázaly ke čtyřem bezpečnostním opatřením pro svou nejpokročilejší umělou inteligenci. Prohlášení nestanoví žádný termín, žádnou sankci ani povinnost veřejně podávat zprávy, takže nic v něm neumožňuje veřejnosti zkontrolovat, zda se závazky plní. Tato stránka to zkoumá: každý závazek, každá firma, každé tvrzení s odkazem na zdroj, který jsme otevřeli; kde jsme mohli přečíst jen část, říkáme to.`,

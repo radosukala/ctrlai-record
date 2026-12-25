@@ -34,6 +34,8 @@ export type DecisionBrief = {
   published: boolean;
   /** What is being decided, in two or three sentences. */
   summary: string;
+  /** Something that happened after `asOf` and changes the picture, shown at the top until the brief is revised. */
+  since?: { date: string; text: string; cites: Cite[] };
   /** Who has the power to decide, and who can influence it. */
   who: Fact[];
   /** Where it stands now. */

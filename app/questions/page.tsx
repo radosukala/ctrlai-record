@@ -5,6 +5,7 @@ import { ENTRIES, LATEST_DAY, WEEK } from '@/content/base';
 import { TOPICS } from '@/content/base/taxonomy';
 import { BRIEFS, visible as briefVisible } from '@/content/decisions';
 import { QUESTIONS, visible } from '@/content/questions';
+import { NotYetWeighed, SinceThen } from '@/components/questions/Stale';
 import { longDate } from '@/lib/site';
 
 export const metadata: Metadata = {
@@ -27,7 +28,7 @@ export default function QuestionsIndex() {
         <p className="ed-qi-lede">Every entry in the Base is filed under the questions it bears on. Where we have read enough, we answer: with a date, the evidence and where it stops, who disagrees and why, and a public history of every revision.</p>
       </header>
       <section className="ed-sec" aria-labelledby="qi-questions">
-        <header className="ed-sec-head"><h2 id="qi-questions">The questions</h2><p>In the order a newcomer tends to ask them. An answer changes when the evidence does, and says why.</p></header>
+        <header className="ed-sec-head"><h2 id="qi-questions">The questions</h2><p>In the order a newcomer tends to ask them. Each answer is as old as its date: what has come in since is counted beside it, not yet weighed.</p></header>
         <ol className="ed-qi">
           {TOPICS.map((t, i) => {
             const q = answered.get(t.id);
@@ -40,6 +41,7 @@ export default function QuestionsIndex() {
                 {q ? (
                   <>
                     <p className="ed-qi-a">{firstSentences(q.answer)}</p>
+                    <NotYetWeighed q={q} />
                     <p className="ed-more"><Link href={`/questions/${t.id}`}>The full answer <span aria-hidden="true">→</span></Link></p>
                   </>
                 ) : <p className="ed-note">{week} {week === 1 ? 'entry' : 'entries'} this week. <Link href={`/base#q-${t.id}`}>Read them <span aria-hidden="true">→</span></Link></p>}
@@ -59,6 +61,7 @@ export default function QuestionsIndex() {
                   <p className="ed-meta"><b>{b.jurisdiction}</b><span>Version {b.version}, as of {longDate(b.asOf)}</span>{next ? <span>Next date: {longDate(next.date)}</span> : null}</p>
                   <h2 className="ed-qi-q"><Link href={`/decisions/${b.id}`}>{b.title}</Link></h2>
                   <p className="ed-qi-a">{firstSentences(b.summary)}</p>
+                  <SinceThen b={b} />
                 </li>
               );
             })}

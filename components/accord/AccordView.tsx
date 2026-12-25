@@ -42,6 +42,7 @@ export function AccordView({ lang }: { lang: Lang }) {
             <Link href={T.other.href} hrefLang={T.other.lang} lang={T.other.lang} className="muted">{T.other.label}</Link>
           </p>
           <h1 className="headline">{T.headline[0]} <em>{T.headline[1]}</em></h1>
+          <p className="acc-paused"><b>{T.paused.title(fmtDate(lang, CHECKED_ON))}</b> {T.paused.text}</p>
           <p className="lede">{T.lede(published)}</p>
           {T.translationNote ? <p className="acc-note">{T.translationNote}</p> : null}
           <ul className="acc-figures">

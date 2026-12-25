@@ -8,6 +8,7 @@ import { ENTRIES, getEntry } from '@/content/base';
 import { CHANGE_LABEL } from '@/content/base/taxonomy';
 import { QUESTIONS, getQuestion, visible } from '@/content/questions';
 import type { Cite, Claim, Question } from '@/content/questions/types';
+import { NotYetWeighed } from '@/components/questions/Stale';
 import { longDate, shortDate } from '@/lib/site';
 
 export const dynamicParams = false;
@@ -88,6 +89,7 @@ export default async function QuestionPage({ params }: { params: Promise<{ id: s
           <p className="q-answer-label">Our answer, as of {longDate(q.asOf)}</p>
           <p className="lede">{q.answer}</p>
         </div>
+        <NotYetWeighed q={q} />
         <div className="b-source-link">
           <a className="key key-sm" href={challenge(q)}>Challenge this reading</a>
           <a className="key key-sm" href={mail(`Missing: ${q.question}`, 'What evidence or view is missing from this answer? Links help.\n\n')}>What is missing?</a>

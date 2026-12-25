@@ -10,6 +10,7 @@ import { BRIEFS, getBrief, visible } from '@/content/decisions';
 import { getQuestion } from '@/content/questions';
 import type { Argument, DecisionBrief, Fact } from '@/content/decisions/types';
 import type { Cite } from '@/content/questions/types';
+import { SinceThen } from '@/components/questions/Stale';
 import { longDate, shortDate } from '@/lib/site';
 
 export const dynamicParams = false;
@@ -87,6 +88,7 @@ export default async function DecisionPage({ params }: { params: Promise<{ id: s
           <p className="q-answer-label">What is being decided</p>
           <p className="lede">{b.summary}</p>
         </div>
+        <SinceThen b={b} />
         <div className="b-source-link">
           <a className="key key-sm" href={challenge(b)}>Challenge this brief</a>
           {b.questions.map(q => getQuestion(q) ? <Link key={q} href={`/questions/${q}`} className="small">{TOPIC[q].question}</Link> : <span key={q} className="small muted">{TOPIC[q].question}</span>)}

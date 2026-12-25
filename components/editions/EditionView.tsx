@@ -1,3 +1,4 @@
+import { NotYetWeighed } from '@/components/questions/Stale';
 import type { ReactNode } from 'react';
 import Link from 'next/link';
 import '@/components/editions/editions.css';
@@ -291,13 +292,14 @@ function Answers({ ed, id }: { ed: Edition; id: string }) {
   if (!answered.length) return null;
   return (
     <section className="ed-sec ed-sec-answers" aria-labelledby={id}>
-      <SecHead id={id} title="Where the answers stand" note={<>{answered.length} of the nine questions have an answer we keep up to date, with the reason for every change. <Link href="/questions">All nine questions <span aria-hidden="true">→</span></Link></>} />
+      <SecHead id={id} title="Where the answers stand" note={<>{answered.length} of the nine questions have an answer. Each is as old as its date: what has come in since is counted, not yet weighed. <Link href="/questions">All nine questions <span aria-hidden="true">→</span></Link></>} />
       <div className="ed-answers">
         {answered.map(q => (
           <article key={q.id} className="ed-answer">
             <p className="ed-meta"><span>Answer, version {q.version}, as of {longDate(q.asOf)}</span>{q.asOf >= ed.from ? <b>Revised {ed.horizon === 'day' ? 'recently' : words(ed).when}</b> : null}</p>
             <h3><Link href={`/questions/${q.id}`}>{q.question}</Link></h3>
             <p>{firstSentences(q.answer)}</p>
+            <NotYetWeighed q={q} />
             <p className="ed-more"><Link href={`/questions/${q.id}`}>The full answer: what is established, where it stops, who disagrees <span aria-hidden="true">→</span></Link></p>
           </article>
         ))}

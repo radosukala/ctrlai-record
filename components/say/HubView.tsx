@@ -54,6 +54,7 @@ export function HubView({ lang }: { lang: Lang }) {
         <div className="say-now">
           <p className="dateline"><b>{T.nowTitle}</b><span>{A.daysAfter(DAYS_SINCE)}</span><span>{A.checked} {fmtDate(lang, CHECKED_ON)}</span></p>
           <h2>{nb(T.nowLine(CELLS_WITH_NEWS(), CELLS_OWN_WORDS_REFER(), CELLS.length), lang)}</h2>
+          <p><b>{A.paused.title(fmtDate(lang, CHECKED_ON))}</b></p>
           <p>{nb(T.nowText, lang)}</p>
           <div className="say-now-actions">
             <Link className="key key-primary" href={A.path}>{T.nowOpen}</Link>
