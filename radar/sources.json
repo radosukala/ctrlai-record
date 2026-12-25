@@ -1,6 +1,6 @@
 {
  "note": "The sources the Radar reads. Public on purpose: every claim about what is happening is \"in the sources we monitor\". Adding a source is a one-line change. tier 1 = the speaker's or organization's own channel or an official record; 2 = a major outlet's own reporting; 3 = discovery only (needs a tier 1 or 2 source before anything is published). filter: on-topic = everything is read; ai = AI sources, read when it touches safety, control or governance; general = read only when it is about AI and touches safety, control, governance, work or rights.",
- "updated": "2026-10-13",
+ "updated": "2026-12-25",
  "sources": [
   {
    "id": "yt-dwarkesh-patel-youtube",
@@ -625,6 +625,24 @@
    "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
    "tier": 1,
    "filter": "ai",
+   "lab": true
+  },
+  {
+   "id": "openai-incident-reports",
+   "name": "OpenAI incident reports",
+   "kind": "reports",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/",
+   "tier": 1,
+   "filter": "on-topic",
+   "lab": true
+  },
+  {
+   "id": "anthropic-incident-reports",
+   "name": "Anthropic incident reports",
+   "kind": "reports",
+   "url": "https://alignment.anthropic.com/reports/",
+   "tier": 1,
+   "filter": "on-topic",
    "lab": true
   },
   {

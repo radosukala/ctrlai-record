@@ -11,7 +11,7 @@ export const UA = 'CtrlAIBot/0.1 (+https://ctrlai.com/about; reads public feeds 
 export type Source = {
   id: string;
   name: string;
-  kind: 'youtube' | 'podcast' | 'blog' | 'gov' | 'gov-api' | 'forum' | 'arxiv' | 'hn' | 'parliament';
+  kind: 'youtube' | 'podcast' | 'blog' | 'gov' | 'gov-api' | 'forum' | 'arxiv' | 'hn' | 'parliament' | 'reports';
   url: string;
   tier: 1 | 2 | 3;
   filter: 'on-topic' | 'ai' | 'general';

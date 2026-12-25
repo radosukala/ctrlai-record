@@ -17,6 +17,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { parseFeed, parseGovUk, parseHn, parseYouTubeVideos, relevant, UA, uploadsPlaylist, type Item, type Source } from './feeds';
 import { readParliament } from './parliament';
 import { radarDir } from './paths';
+import { parseReports } from './reports';
 
 const arg = (name: string, dflt?: string) => {
   const i = process.argv.indexOf(`--${name}`);
@@ -105,6 +106,7 @@ async function read(src: Source): Promise<Item[]> {
   }
   if (src.kind === 'gov-api') return parseGovUk(src, await get(src.url));
   if (src.kind === 'parliament') return readParliament(src, { from: new Date(from).toISOString().slice(0, 10), to: new Date(to).toISOString().slice(0, 10) });
+  if (src.kind === 'reports') return parseReports(src, await get(src.url));
   if (src.kind === 'arxiv') return parseFeed(src, await get(arxivUrl()));
   if (src.kind === 'youtube' && YOUTUBE_KEY) {
     try { return await readYouTube(src); } catch (e) { apiFailed.set(src.id, String((e as Error).message ?? e)); }

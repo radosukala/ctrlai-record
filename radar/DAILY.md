@@ -15,7 +15,7 @@ written out in full (see `scripts/radar/rt.sh`). As an *argument* `RUN` means th
 ```bash
 bash /Users/rado/code/ctrlai-com-radar/scripts/radar/rt.sh start
 ```
-It updates the checkout, reads the 114 sources in `radar/sources.json` for yesterday and today, and prints the numbered
+It updates the checkout, reads the 116 sources in `radar/sources.json` for yesterday and today, and prints the numbered
 **candidates**: kept items that no earlier run has handled. It prints `RUN=… DIR=…`; below, `RUN` means that folder.
 If it prints `STOP`, do nothing else: report the reason and end. YouTube channels are read through YouTube's Data API
 (`YOUTUBE_API_KEY` in `/Users/rado/code/ctrlai-com/.env.local`), with each channel's RSS feed as the fallback; the line
@@ -94,6 +94,11 @@ Write `RUN/REPORT.md`: candidates, deep and light counts, entries published, quo
 top stories (titles and slugs), sources that failed and how YouTube was read (API or RSS), what couldn't be read and why.
 Add a section `## Today's posts`: read `RUN/posts/POSTS.md` and copy it in as it is (the cards are beside it in
 `RUN/posts/`). If `finish` printed that the posts could not be drafted, say so there instead. Post nothing anywhere. If `finish` printed `NEW FILING:` lines (a new filing at the SEC by a company in the money section), add a section `## New SEC filing` to REPORT.md with those lines as they are, and a line to the summary saying so first: it is the news Rado is waiting for (the amended S-1 with the commitments table filled in). Never act on it; a person decides.
+If `finish` printed `INCIDENT REPORT:` lines (a new or edited report on OpenAI's or Anthropic's own incident list), add a section
+`## Incident reports` to REPORT.md with every line as it is, and a line to the summary that says how many there are and which
+"Was it fixed?" pages they may touch. Copy a `WARNING:` about these lists there too: it means a list could not be read, not
+that it was a quiet day. Never edit `content/fixed`: those pages say whether a company did what it promised, and they change
+only when Rado approves the new words.
 End the run with a five-line summary of the same, and a sixth line with the day's quotation for X (who, and the first
 words).
 

@@ -42,6 +42,12 @@ echo "== Filings"
 # publishes nothing. Never stops the run: the record is published either way.
 if npx tsx scripts/filings/watch.ts --out "$DIR/filings.md" > "$DIR/filings.log" 2>&1; then { grep -E "^(NEW FILING|WARNING)" "$DIR/filings.log" | head -6; } || true; else echo "WARNING: the filing watch failed (see $DIR/filings.log); the run publishes anyway"; fi
 
+echo "== Incident reports"
+# New and edited reports on OpenAI's and Anthropic's own incident lists (scripts/radar/reports-watch.ts), and which "Was it
+# fixed?" page each may touch. Prints an "INCIDENT REPORT:" line for each, copied into REPORT.md. A person decides whether a
+# page changes; nothing here edits one. Never stops the run: the record is published either way.
+if npx tsx scripts/radar/reports-watch.ts --out "$DIR/incident-reports.md" > "$DIR/incident-reports.log" 2>&1; then { grep -E "^(INCIDENT REPORT|WARNING)" "$DIR/incident-reports.log"; } || true; else echo "WARNING: the incident report watch failed (see $DIR/incident-reports.log); the run publishes anyway"; fi
+
 echo "== Archive"
 ARCHIVE_DIR="$ARCHIVE_DIR" npx tsx scripts/radar/archive.ts --run "$RUN" | tail -1
 ( cd "$ARCHIVE_DIR" && git add -A && { git diff --cached --quiet || git -c user.name=radosukala -c user.email=sukala@me.com commit -q -m "Radar run $RUN"; } && git pull -q --rebase && git push -q ) || echo "WARNING: the archive could not be pushed; it is safe locally in $ARCHIVE_DIR"
