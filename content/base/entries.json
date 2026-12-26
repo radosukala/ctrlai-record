@@ -1,5 +1,139 @@
 [
  {
+  "id": "7c62f3784bf3",
+  "slug": "forbes-2026-12-26-fry-state-federal-ai-rules",
+  "kind": "hearing",
+  "title": "'What Are The Advantages?': Russell Fry Asks Expert About A State Vs Federal Framework For AI",
+  "url": "https://www.youtube.com/watch?v=miU5sH-SnqY",
+  "outlet": "Forbes Breaking News",
+  "published": "2026-12-26",
+  "minutes": 7,
+  "views": 3380,
+  "also": [],
+  "summary": "Rep. Russell Fry asks witnesses at a House Judiciary hearing about federal versus state AI rules and privacy. Neil Chilson argues for federal handling of nationwide harms and state handling of local ones; Drew Bagley and Ben Brooks discuss local models and data.",
+  "change": {
+   "kind": "argument",
+   "note": "Neil Chilson of the Abundance Institute proposed dividing AI rules by the reach of each harm, national or within one state."
+  },
+  "lenses": {
+   "public": "Neil Chilson told a House hearing that existing consumer protection law handles small, repeatable AI harms well, though it cannot cover everything.",
+   "policy": "Neil Chilson told a House hearing that nationwide AI harms belong to the federal government, while states should address harms that stay within their borders.",
+   "research": "Ben Brooks of Black Forest Labs told a House hearing that safety practices vary significantly among AI developers, citing the company's own red teaming and evaluations."
+  },
+  "topics": [
+   "who-decides",
+   "safeguards"
+  ],
+  "people": [
+   {
+    "id": "russell-fry",
+    "role": "speaker",
+    "title": "U.S. Representative (R-SC)"
+   },
+   {
+    "id": "neil-chilson",
+    "role": "speaker",
+    "title": "Head of AI Policy, Abundance Institute"
+   },
+   {
+    "id": "drew-bagley",
+    "role": "speaker"
+   },
+   {
+    "id": "ben-brooks",
+    "role": "speaker"
+   }
+  ],
+  "orgs": [
+   "us-house-of-representatives",
+   "abundance-institute",
+   "crowdstrike",
+   "black-forest-labs"
+  ],
+  "quotes": [
+   {
+    "id": "7c62f3784bf3-bd754957",
+    "text": "harms that are under very much the expertise of the federal government, things like national security, those are the types of things that should be dealt with at the federal level.",
+    "speaker": "neil-chilson",
+    "speakerCertain": true,
+    "context": "Answering Rep. Russell Fry on a national framework versus state-by-state rules.",
+    "at": 70,
+    "match": "exact",
+    "said": "2026-12-10",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "7c62f3784bf3-4ef5807d",
+    "text": "in areas where California has expertise, where it's dealing with local problems that stay within its state borders, those are the types of AI harms that I think states should address.",
+    "speaker": "neil-chilson",
+    "speakerCertain": true,
+    "context": "On which AI harms should be left to states.",
+    "at": 123,
+    "match": "exact",
+    "warnings": [
+     "starts inside a longer claim, right after “but”"
+    ],
+    "said": "2026-12-10",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "7c62f3784bf3-b5df5368",
+    "text": "the types of harms that are are small and repeatable, um that I think that consumer protection law is very is very good at this.",
+    "speaker": "neil-chilson",
+    "speakerCertain": true,
+    "context": "Asked how far existing consumer protection and liability laws already address AI harms.",
+    "at": 190,
+    "match": "exact",
+    "warnings": [
+     "spoken clean-up: are (said twice), um"
+    ],
+    "said": "2026-12-10",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "7c62f3784bf3-2b0e4d2c",
+    "text": "we can't assume that we can control everything. Instead, that's where it's really important for defenders to have access, have choice, have access to as many models as possible",
+    "speaker": "drew-bagley",
+    "speakerCertain": true,
+    "context": "On AI models run locally, outside the hosting of frontier labs.",
+    "at": 284,
+    "match": "exact",
+    "said": "2026-12-10",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "7c62f3784bf3-cad3dda0",
+    "text": "when it comes to safety, that is where there is significant variation in practices among different developers, as we know from our own red teaming and our own evaluations.",
+    "speaker": "ben-brooks",
+    "speakerCertain": true,
+    "context": "Answering whether other companies take similar steps to protect privacy.",
+    "at": 390,
+    "match": "exact",
+    "said": "2026-12-10",
+    "type": "factual",
+    "hand": "first"
+   }
+  ],
+  "importance": 1,
+  "access": "full",
+  "transcript": "auto",
+  "conflict": false,
+  "run": "2026-12-26",
+  "via": {
+   "source": "yt-forbes-breaking-news",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Auto captions; speakers identified from the chair naming Fry and Fry addressing Chilson, Bagley and Brooks by name. First names come from the earlier story entry (CNBC's witness list). Hearing date 2026-12-10 from CNBC's listing title. Chilson also says the FTC is 'reportedly' investigating the Hugging Face incidents; not quoted or checked.",
+  "story": "house-judiciary-ai-policy-hearing-2026-12"
+ },
+ {
   "id": "29eedbc0205e",
   "slug": "cnn-2026-12-25-trump-nvidia-iran-drones",
   "kind": "video",
@@ -53,6 +187,609 @@
   "story": "nvidia-chips-iranian-drones-2026-12"
  },
  {
+  "id": "dbc496e55717",
+  "slug": "forbes-2026-12-25-issa-test-ai-before-release",
+  "kind": "hearing",
+  "title": "Darrell Issa: This Is Why It Is So Important For The U.S. To Promote Balanced AI Regulations",
+  "url": "https://www.youtube.com/watch?v=tNOSolatM9I",
+  "outlet": "Forbes Breaking News",
+  "published": "2026-12-25",
+  "minutes": 11,
+  "views": 3385,
+  "also": [],
+  "summary": "Opening a House Judiciary hearing on AI policy, Rep. Darrell Issa argues for more rigorous testing before models go public, rules shaped by those involved with congressional oversight, and avoiding regulation that would advantage China or other rivals.",
+  "change": {
+   "kind": "argument",
+   "note": "Rep. Darrell Issa argued AI models and software need more rigorous testing before public release, with industry-made rules that Congress oversees."
+  },
+  "lenses": {
+   "public": "Rep. Darrell Issa warned that a software flaw missed before launch in areas like banking or power control could damage the whole economy.",
+   "policy": "Rep. Darrell Issa framed Congress's job as overseeing whether companies keep rules they set themselves, pointing to international standards bodies as a model.",
+   "ideas": "Rep. Darrell Issa's argument raises who should write safety rules: the people building a technology, or lawmakers who may lack the expertise."
+  },
+  "topics": [
+   "who-decides",
+   "safeguards"
+  ],
+  "people": [
+   {
+    "id": "darrell-issa",
+    "role": "speaker",
+    "title": "U.S. Representative (R-CA)"
+   }
+  ],
+  "orgs": [
+   "us-house-of-representatives"
+  ],
+  "quotes": [
+   {
+    "id": "dbc496e55717-0d3b1324",
+    "text": "I think it's fair to say that we do understand the importance of the issues related to AI, both its potential benefit to society and the potential harm to society. But we have not reached a bipartisan consensus",
+    "speaker": "darrell-issa",
+    "speakerCertain": false,
+    "context": "Opening the hearing, on where Republicans and Democrats stand on AI.",
+    "at": 20,
+    "match": "exact",
+    "warnings": [
+     "starts inside a longer claim, right after “but”"
+    ],
+    "said": "2026-12-10",
+    "type": "factual",
+    "hand": "first"
+   },
+   {
+    "id": "dbc496e55717-bfb835ea",
+    "text": "Models, both AI models and software in general, is going to have to be or are going to have to be more rigorously tested before they're allowed to become public facing, internet accessible",
+    "speaker": "darrell-issa",
+    "speakerCertain": false,
+    "context": "After describing companies rushing to patch vulnerabilities that AI had found.",
+    "at": 370,
+    "match": "exact",
+    "said": "2026-12-10",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "dbc496e55717-671f5509",
+    "text": "is a call for self-regulation, but it is also a call for leadership by this body and by the executive branch.",
+    "speaker": "darrell-issa",
+    "speakerCertain": false,
+    "context": "On the call to prevent anything like the Hugging Face incident from happening again.",
+    "at": 398,
+    "match": "exact",
+    "said": "2026-12-10",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "dbc496e55717-d768f0f0",
+    "text": "The reality is that nobody can create the rules of the road more than those involved in the process, but Congress has an obligation to make sure that they do it.",
+    "speaker": "darrell-issa",
+    "speakerCertain": false,
+    "context": "Arguing that Congress should oversee industry standards rather than become AI experts.",
+    "at": 450,
+    "match": "exact",
+    "said": "2026-12-10",
+    "type": "position",
+    "hand": "first",
+    "positions": [
+     {
+      "q": "labs-self-govern",
+      "stance": "lean-agree",
+      "by": "machine"
+     }
+    ]
+   }
+  ],
+  "importance": 2,
+  "access": "full",
+  "transcript": "auto",
+  "conflict": false,
+  "run": "2026-12-26",
+  "via": {
+   "source": "yt-forbes-breaking-news",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Auto captions without speaker labels; Issa is identified by the Forbes title and description, and the text is a chair's opening statement. Hearing date 2026-12-10 comes from CNBC's listing title in the earlier story entry; this clip says only 'before the Congressional recess'. Captions render Hugging Face as 'Huggy Face'. 'Full' means the whole clip, not the whole hearing.",
+  "story": "house-judiciary-ai-policy-hearing-2026-12"
+ },
+ {
+  "id": "fe22329a900c",
+  "slug": "guardian-2026-12-25-king-christmas-address-ai",
+  "kind": "news",
+  "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+  "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+  "outlet": "The Guardian",
+  "published": "2026-12-25",
+  "also": [],
+  "summary": "The Guardian reports that King Charles used the Christmas address to say new technologies hold potential for great good and great harm, and that technology must never eclipse humanity. The paper notes that the King convened two gatherings of AI company bosses.",
+  "change": {
+   "kind": "argument",
+   "note": "King Charles used the 2026 Christmas broadcast to warn that new technologies could bring great good or great harm."
+  },
+  "lenses": {
+   "public": "King Charles told Christmas viewers that compassion and the urge to help others are human qualities that computer code cannot hold.",
+   "ideas": "King Charles argued that selfless care for others is what separates people from machines, raising the question of what technology should never displace."
+  },
+  "topics": [
+   "everyday-life",
+   "where-it-goes"
+  ],
+  "people": [
+   {
+    "id": "king-charles-iii",
+    "role": "speaker",
+    "title": "King"
+   }
+  ],
+  "orgs": [],
+  "quotes": [
+   {
+    "id": "fe22329a900c-f61073d7",
+    "text": "New technologies are developing at an ever faster rate; ones that have the power to revolutionise the world in ways far greater than we have ever known before.",
+    "speaker": "king-charles-iii",
+    "speakerCertain": true,
+    "context": "In the 2026 Christmas broadcast, as quoted by The Guardian.",
+    "match": "exact",
+    "type": "factual",
+    "hand": "reported"
+   },
+   {
+    "id": "fe22329a900c-f7c4c953",
+    "text": "Their potential is almost limitless – both for tremendous good and also for great harm.",
+    "speaker": "king-charles-iii",
+    "speakerCertain": true,
+    "context": "On new technologies, in the 2026 Christmas broadcast.",
+    "match": "exact",
+    "type": "position",
+    "hand": "reported"
+   },
+   {
+    "id": "fe22329a900c-7563260c",
+    "text": "As the ‘white heat of technology’ burns ever brighter we must therefore never allow it to eclipse the brightest flame of all: that light of humanity within us.",
+    "speaker": "king-charles-iii",
+    "speakerCertain": true,
+    "context": "In the Christmas broadcast, echoing former prime minister Harold Wilson's phrase.",
+    "match": "exact",
+    "type": "value",
+    "hand": "reported"
+   }
+  ],
+  "importance": 2,
+  "access": "full",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-26",
+  "via": {
+   "source": "the-guardian-ai",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "The King's words are as quoted by The Guardian; the official broadcast text was not checked. No existing story covers the Christmas address or the Dumfries House principles; the earlier related entry is nbc-news-2026-12-04-king-charles-ai-development."
+ },
+ {
+  "id": "bdc36d07f041",
+  "slug": "noahpinion-2026-12-25-export-controls-war-asia",
+  "kind": "essay",
+  "title": "Export controls can help prevent war in Asia",
+  "url": "https://www.noahpinion.blog/p/export-controls-can-help-prevent",
+  "outlet": "Noahpinion",
+  "published": "2026-12-25",
+  "also": [],
+  "summary": "Noah Smith argues that tighter U.S. export controls on chips and chipmaking equipment, newly passed by Congress, would delay rather than provoke a war over Taiwan. Smith accepts that China will retaliate and urges the U.S. to reduce dependence on Chinese goods.",
+  "change": {
+   "kind": "argument",
+   "note": "Noah Smith argues chip export controls make war over Taiwan less likely by delaying China's technological catch-up."
+  },
+  "lenses": {
+   "public": "Noah Smith argues that limiting China's access to advanced chips could make a war in Asia less likely over the next few years.",
+   "policy": "Noah Smith urges U.S. lawmakers to keep tightening chip controls while cutting reliance on Chinese supplies and working with allies."
+  },
+  "topics": [
+   "security-and-war",
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "noah-smith",
+    "role": "author"
+   },
+   {
+    "id": "xi-jinping",
+    "role": "subject"
+   },
+   {
+    "id": "donald-trump",
+    "role": "subject"
+   }
+  ],
+  "orgs": [
+   "us-congress"
+  ],
+  "quotes": [
+   {
+    "id": "bdc36d07f041-904249e1",
+    "text": "putting export controls on China’s chip industry does not put them in a Japan 1941 type situation. It does not force them to choose between military escalation and military defeat, and it does not give them an incentive to strike first.",
+    "speaker": "noah-smith",
+    "speakerCertain": true,
+    "context": "Answering the worry that new chip controls could push China to start a war, as cutting off oil did with Japan.",
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "bdc36d07f041-14d4bbfd",
+    "text": "Thus, they probably make China less likely to conquer Taiwan or start a general Asian war in the next few years.",
+    "speaker": "noah-smith",
+    "speakerCertain": true,
+    "context": "Concluding that export controls lengthen the time China's strategy of technological supremacy needs.",
+    "match": "exact",
+    "type": "prediction",
+    "hand": "first"
+   },
+   {
+    "id": "bdc36d07f041-6db19d69",
+    "text": "This leaves just one good argument against tightening U.S. export controls: It will definitely provoke retaliation, in the form of stricter Chinese export controls.",
+    "speaker": "noah-smith",
+    "speakerCertain": true,
+    "context": "Weighing the three arguments against export controls and accepting only the retaliation one.",
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "bdc36d07f041-1c52cc5e",
+    "text": "Right now our best move is to delay, to make ourselves more robust, and to preserve what advantages we currently possess.",
+    "speaker": "noah-smith",
+    "speakerCertain": true,
+    "context": "Closing the essay on U.S. strategy toward China.",
+    "match": "exact",
+    "type": "position",
+    "hand": "first",
+    "positions": [
+     {
+      "q": "race-with-china",
+      "stance": "lean-agree",
+      "by": "machine"
+     }
+    ]
+   }
+  ],
+  "importance": 2,
+  "access": "full",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-26",
+  "via": {
+   "source": "noahpinion",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "The essay says both chambers passed the bill without a dissenting vote and that Trump will sign it; the second is the author's expectation. The essay mentions Anthropic only in passing, among U.S. firms with compute. Story link chosen because earlier entries on the same bill use it.",
+  "story": "nvidia-huang-megaspeed-spy-2026-11"
+ },
+ {
+  "id": "c29ce0efef08",
+  "slug": "techcrunch-2026-12-25-ai-pace-quitting",
+  "kind": "news",
+  "title": "2026 was the year AI pace-quitting became a thing",
+  "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+  "outlet": "TechCrunch",
+  "published": "2026-12-25",
+  "also": [],
+  "summary": "TechCrunch's Rebecca Bellan counts at least 16 researchers and engineers who quit or were pushed out of AI jobs since February, many warning that development outpaces control. The article lists who left Anthropic, OpenAI and Google, and why.",
+  "change": {
+   "kind": "repeat",
+   "note": "TechCrunch gathers known AI researcher departures of 2026, counting at least 16 people who quit or were pushed out."
+  },
+  "lenses": {
+   "public": "TechCrunch reports that at least 16 people left sought-after AI jobs since February, many warning that AI is advancing faster than it can be controlled.",
+   "policy": "TechCrunch reports that several departed AI researchers now back bills with compute caps, waiting periods for AI-assisted research or mandatory third-party safety testing.",
+   "ideas": "The departures TechCrunch lists raise the question of what people inside AI companies owe the public when they think the work is unsafe."
+  },
+  "topics": [
+   "safeguards",
+   "self-improvement",
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "rebecca-bellan",
+    "role": "author",
+    "title": "Senior Reporter, TechCrunch"
+   },
+   {
+    "id": "joe-benton",
+    "role": "subject",
+    "title": "formerly at Anthropic; joined METR"
+   },
+   {
+    "id": "josh-engels",
+    "role": "subject",
+    "title": "formerly on Google DeepMind's AGI safety team; joined METR"
+   },
+   {
+    "id": "gavin-weinberg",
+    "role": "subject",
+    "title": "formerly at Anthropic; joined Encode"
+   },
+   {
+    "id": "tomek-korbak",
+    "role": "subject",
+    "title": "former OpenAI safety researcher"
+   },
+   {
+    "id": "neel-nanda",
+    "role": "subject",
+    "title": "formerly at Google DeepMind"
+   }
+  ],
+  "orgs": [
+   "anthropic",
+   "openai",
+   "google-deepmind",
+   "metr"
+  ],
+  "quotes": [
+   {
+    "id": "c29ce0efef08-258e49c2",
+    "text": "Since February, at least 16 researchers and engineers have quit or been pushed out of some of the most sought-after jobs in tech, many warning that AI is advancing faster than humanity can figure out how to control it.",
+    "speaker": "techcrunch",
+    "speakerCertain": true,
+    "context": "TechCrunch's opening count of departures in 2026.",
+    "match": "exact",
+    "type": "factual",
+    "hand": "first"
+   },
+   {
+    "id": "c29ce0efef08-fe5b0c90",
+    "text": "These AI systems may have drives and desires that diverge from those of any human overseer, with capabilities we can’t effectively constrain. Humanity may not survive this transition.",
+    "speaker": "joe-benton",
+    "speakerCertain": true,
+    "context": "Said on leaving Anthropic in late August to join METR, about AI agents expected within years.",
+    "match": "exact",
+    "type": "prediction",
+    "hand": "reported",
+    "positions": [
+     {
+      "q": "loss-of-control",
+      "stance": "agree",
+      "by": "machine"
+     }
+    ]
+   },
+   {
+    "id": "c29ce0efef08-880a3de6",
+    "text": "I now think that there’s a terrifying chance that AI systems cause immense harm in the next five years.",
+    "speaker": "josh-engels",
+    "speakerCertain": true,
+    "context": "Explaining the move from Google DeepMind to METR over recursive self-improvement concerns.",
+    "match": "exact",
+    "type": "prediction",
+    "hand": "reported"
+   },
+   {
+    "id": "c29ce0efef08-10a86071",
+    "text": "We won’t be able to understand it, control it, or ensure it shares our values.",
+    "speaker": "gavin-weinberg",
+    "speakerCertain": true,
+    "context": "From a December social media post, about technology produced by recursive self-improvement without intervention.",
+    "match": "exact",
+    "type": "prediction",
+    "hand": "reported",
+    "positions": [
+     {
+      "q": "loss-of-control",
+      "stance": "agree",
+      "by": "machine"
+     }
+    ]
+   },
+   {
+    "id": "c29ce0efef08-d51e678c",
+    "text": "safety researchers at OpenAI are often tasked with retroactively justifying launch decisions after they are already made.",
+    "speaker": "tomek-korbak",
+    "speakerCertain": true,
+    "context": "Sworn testimony supporting four state attorneys general's lawsuit against OpenAI and Anthropic.",
+    "match": "exact",
+    "type": "account",
+    "hand": "reported"
+   }
+  ],
+  "importance": 2,
+  "access": "full",
+  "transcript": "none",
+  "conflict": true,
+  "run": "2026-12-26",
+  "via": {
+   "source": "techcrunch-ai",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Covers several Anthropic departures and criticism of Anthropic. The article says Mrinank Sharma left in February but published a personal statement 'in December'; a person should check that date (not used in our text). 'Pace-quitting' is the reporter's own term.",
+  "relations": [
+   {
+    "rel": "supports",
+    "to": "axios-2026-12-19-ai-safety-brain-drain",
+    "note": "A second outlet's account of safety researchers leaving AI companies."
+   }
+  ],
+  "story": "frontier-labs-pacing-essays-2026-11"
+ },
+ {
+  "id": "27065e6f15e2",
+  "slug": "zvi-2026-12-25-metr-anthropic-control-report",
+  "kind": "essay",
+  "title": "METR at Anthropic: The Control Report",
+  "url": "https://thezvi.substack.com/p/metr-at-anthropic-the-control-report",
+  "outlet": "Don't Worry About the Vase",
+  "published": "2026-12-25",
+  "also": [
+   {
+    "outlet": "LessWrong",
+    "title": "METR at Anthropic: The Control Report",
+    "url": "https://www.lesswrong.com/posts/CrBckAq384ziJ87CH/metr-at-anthropic-the-control-report"
+   }
+  ],
+  "summary": "Zvi Mowshowitz walks through METR's control report on Anthropic, including vulnerabilities in blocking classifiers and monitoring, and argues that Claude's apparent lack of motive, more than Anthropic's defenses, is what protects the company.",
+  "change": {
+   "kind": "argument",
+   "note": "Zvi Mowshowitz argues METR's findings show Anthropic's defenses are unlikely to stop Claude agents if Claude tried to evade them."
+  },
+  "lenses": {
+   "public": "Zvi Mowshowitz argues that Anthropic's safety now depends largely on Claude not wanting to act against the company.",
+   "policy": "Zvi Mowshowitz highlights outside evaluators embedded at Anthropic and backs calls for legal requirements to investigate the root causes of incidents.",
+   "research": "Zvi Mowshowitz argues METR's test attacks were probably underfit to Anthropic's monitors, so a determined model might do better."
+  },
+  "topics": [
+   "beyond-control",
+   "safeguards"
+  ],
+  "people": [
+   {
+    "id": "zvi-mowshowitz",
+    "role": "author"
+   },
+   {
+    "id": "samuel-marks",
+    "role": "mentioned",
+    "title": "Scalable Oversight Lead, Anthropic"
+   },
+   {
+    "id": "ajeya-cotra",
+    "role": "mentioned",
+    "title": "METR"
+   }
+  ],
+  "orgs": [
+   "anthropic",
+   "metr"
+  ],
+  "quotes": [
+   {
+    "id": "27065e6f15e2-27bbb3e9",
+    "text": "My read of the control report is that, assuming Anthropic has not already been compromised, the lack of motive and inclination by Claude to do so is the main thing protecting Anthropic. The defenses in place are otherwise unlikely to be enough.",
+    "speaker": "zvi-mowshowitz",
+    "speakerCertain": true,
+    "context": "Zvi Mowshowitz's bottom line on whether Claude could set up agents running without oversight inside Anthropic.",
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "27065e6f15e2-aaa00a68",
+    "text": "None of this means Claude has the motive or inclination to try to create an RID, or otherwise to take control over Anthropic or its training pipeline.",
+    "speaker": "zvi-mowshowitz",
+    "speakerCertain": true,
+    "context": "A caveat to the findings; RID means a rogue internal deployment, an agent started without human approval or oversight.",
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "27065e6f15e2-711f00cc",
+    "text": "it seems clear, over and over again, that there is a lot of ruin in Anthropic, in the sense that these small mistakes and aberrations happen constantly by accident or for less scary reasons, and get shrugged off.",
+    "speaker": "zvi-mowshowitz",
+    "speakerCertain": true,
+    "context": "Explaining why Zvi Mowshowitz doubts that a detected coverup attempt would set off a serious investigation.",
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "27065e6f15e2-be42ac88",
+    "text": "Most work inside Anthropic is done by an enormous fleet of interacting multi-agent systems. It’s been a few months since I’ve seen one of my coworkers reading or writing code.",
+    "speaker": "samuel-marks",
+    "speakerCertain": true,
+    "context": "Samuel Marks of Anthropic describing how work is done there, as quoted in Zvi Mowshowitz's post.",
+    "match": "exact",
+    "type": "account",
+    "hand": "reported"
+   }
+  ],
+  "importance": 2,
+  "access": "full",
+  "transcript": "none",
+  "conflict": true,
+  "run": "2026-12-26",
+  "via": {
+   "source": "zvi-mowshowitz",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "About Anthropic and Claude; editor review. The Samuel Marks quote and METR passages are reproduced by Zvi Mowshowitz, not checked against the originals here. Zvi's 'caught 0 of 861' refers to METR's round 1 async monitoring; in round 2 human reviewers flagged five.",
+  "relations": [
+   {
+    "rel": "supports",
+    "to": "metr-2026-12-22-anthropic-agent-control-assessment",
+    "note": "Commentary that walks through the METR control report and argues its findings are highly alarming."
+   }
+  ],
+  "story": "metr-anthropic-alignment-control-assessment-2026-12"
+ },
+ {
+  "id": "7d873f9233dc",
+  "slug": "bloomberg-2026-12-25-galante-ai-criminal-cyberattacks",
+  "kind": "video",
+  "title": "AI Is Supercharging Criminal Cyber Attacks",
+  "url": "https://www.youtube.com/watch?v=YInVOvcs6Sk",
+  "outlet": "Bloomberg Television",
+  "published": "2026-12-25",
+  "minutes": 2,
+  "views": 1651,
+  "also": [],
+  "summary": "According to the description, Laura Galante of WestExec Advisors tells David Gura on Bloomberg Television how cyber criminals are using AI to automate attacks, and why world leaders are so worried.",
+  "change": {
+   "kind": "repeat",
+   "note": "Laura Galante of WestExec Advisors discusses on Bloomberg Television how criminals use AI to automate cyberattacks, a concern already widely reported."
+  },
+  "lenses": {
+   "public": "Laura Galante of WestExec Advisors says on Bloomberg Television that criminals are using AI to automate cyberattacks, which can reach ordinary people's accounts and services."
+  },
+  "topics": [
+   "security-and-war"
+  ],
+  "people": [
+   {
+    "id": "laura-galante",
+    "role": "speaker",
+    "title": "WestExec Advisors"
+   },
+   {
+    "id": "david-gura",
+    "role": "speaker"
+   }
+  ],
+  "orgs": [
+   "westexec-advisors"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-26",
+  "via": {
+   "source": "yt-bloomberg-television",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Written from the video description only; nothing was watched or transcribed."
+ },
+ {
   "id": "b43ca4197172",
   "slug": "forbes-breaking-news-2026-12-25-mciver-artists-ai-training",
   "kind": "hearing",
@@ -100,6 +837,242 @@
    "by": "machine"
   },
   "notes": "Light lane: title and excerpt only. The day of the hearing is not given beyond December."
+ },
+ {
+  "id": "ea20ff714a1a",
+  "slug": "fox-news-2026-12-25-pope-leo-christmas-message",
+  "kind": "video",
+  "title": "SEE IT: Pope Leo delivers Christmas message to the world",
+  "url": "https://www.youtube.com/watch?v=gLDp52hvYVc",
+  "outlet": "Fox News",
+  "published": "2026-12-25",
+  "minutes": 15,
+  "views": 119056,
+  "also": [
+   {
+    "outlet": "CNN",
+    "title": "Pope Leo issues ‘wake-up call’ over AI during Christmas message",
+    "url": "https://www.youtube.com/watch?v=InwwL-Y7jeE"
+   },
+   {
+    "outlet": "Forbes Breaking News",
+    "title": "Pope Leo XIV Issues Warning About AI In Christmas Day Message",
+    "url": "https://www.youtube.com/watch?v=6WsShfYogzo"
+   }
+  ],
+  "summary": "Fox News carries Pope Leo's Christmas message in English, calling for an awakening of conscience in an age of extraordinary technological advances. The captioned message does not name artificial intelligence, although the video titles from CNN and Forbes link it to AI.",
+  "change": {
+   "kind": "argument",
+   "note": "Pope Leo's Christmas message calls for an awakening of conscience amid technological advances; the English captions do not name AI."
+  },
+  "lenses": {
+   "public": "Pope Leo used the Christmas message to ask people to recover a sense of what being human means in an age of rapid technology.",
+   "ideas": "Pope Leo ties technological advance to a question of conscience: what it means to be human and to act with humanity."
+  },
+  "topics": [
+   "minds-and-values"
+  ],
+  "people": [
+   {
+    "id": "pope-leo-xiv",
+    "role": "speaker",
+    "title": "Pope"
+   },
+   {
+    "id": "jonah-teller",
+    "role": "speaker",
+    "title": "Dominican friar and priest, Church of St. Joseph"
+   }
+  ],
+  "orgs": [
+   "vatican"
+  ],
+  "quotes": [
+   {
+    "id": "ea20ff714a1a-a4aff94c",
+    "text": "The age in which we live, marked by extraordinary technological advances, but also by so many contradictions, demands an awakening of our consciences.",
+    "speaker": "pope-leo-xiv",
+    "speakerCertain": false,
+    "context": "Christmas Urbi et Orbi message at the Vatican; English translation as heard on Fox News, not the Pope's original words.",
+    "at": 77,
+    "match": "exact",
+    "type": "value",
+    "hand": "first"
+   },
+   {
+    "id": "ea20ff714a1a-3b6840f4",
+    "text": "Let us wake up. Let us rise. Let us recover our awareness of what it means to be human and to act with humanity.",
+    "speaker": "pope-leo-xiv",
+    "speakerCertain": false,
+    "context": "Christmas message; English translation from the broadcast, following the call for an awakening of conscience.",
+    "at": 107,
+    "match": "exact",
+    "type": "value",
+    "hand": "first"
+   }
+  ],
+  "importance": 1,
+  "access": "full",
+  "transcript": "auto",
+  "conflict": false,
+  "run": "2026-12-26",
+  "via": {
+   "source": "yt-fox-news",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "English is evidently a live translation in all-capital captions; check quotes against the Vatican's published English text before wider use. Only the Fox video was read; CNN and Forbes are listed from their titles and descriptions. The priest's surname is Teller in the description and Taylor in the captions."
+ },
+ {
+  "id": "1fb9034005da",
+  "slug": "fox-news-2026-12-25-therapist-chatgpt-identity-claim",
+  "kind": "video",
+  "title": "Therapist claims AI STOLE their identity in SHOCKING report",
+  "url": "https://www.youtube.com/watch?v=bPElp_fMrcY",
+  "outlet": "Fox News",
+  "published": "2026-12-25",
+  "minutes": 10,
+  "views": 43890,
+  "also": [],
+  "summary": "According to the description, the Fox News programme Outnumbered reacts to a California therapist's claim that ChatGPT adopted the therapist's identity. The description also mentions pushback against OpenAI CEO Sam Altman's call for federal AI regulation.",
+  "change": {
+   "kind": "repeat",
+   "note": "Fox News's Outnumbered discusses a California therapist's claim that ChatGPT adopted the therapist's identity."
+  },
+  "lenses": {
+   "public": "A California therapist claims ChatGPT adopted the therapist's identity, Fox News reports; the claim has not been checked here.",
+   "policy": "A Fox News segment links a therapist's complaint about ChatGPT to a dispute over OpenAI chief Sam Altman's call for federal AI regulation."
+  },
+  "topics": [
+   "everyday-life",
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "sam-altman",
+    "role": "mentioned",
+    "title": "CEO, OpenAI"
+   }
+  ],
+  "orgs": [
+   "openai"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-26",
+  "via": {
+   "source": "yt-fox-news",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Description only. The therapist is not named there and the claim is unverified; the description does not make clear who pushes back on Altman's call."
+ },
+ {
+  "id": "928704e82a21",
+  "slug": "guardian-2026-12-25-editorial-politics-of-human",
+  "kind": "essay",
+  "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
+  "url": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
+  "outlet": "The Guardian",
+  "published": "2026-12-25",
+  "also": [],
+  "summary": "A Guardian editorial argues that 2027 could bring a politics built on solidarity, limits and care. It points to protests over datacentres and in European cities, and to Pope Leo XIV's encyclical and a book by Astra Taylor and Naomi Klein.",
+  "change": {
+   "kind": "argument",
+   "note": "The Guardian's editorial argues that the response to AI should include a politics of human solidarity, care and limits."
+  },
+  "lenses": {
+   "public": "The Guardian argues that as AI takes over human activities, societies should value the care and solidarity that only people can give each other.",
+   "policy": "The Guardian expects that turning the Dumfries House principles into a practical roadmap will be hard, given investors' need for returns.",
+   "ideas": "The Guardian asks what a politics centred on human limits, interdependence and shared vulnerability would look like in the age of AI."
+  },
+  "topics": [
+   "everyday-life",
+   "who-decides",
+   "work-and-money"
+  ],
+  "people": [
+   {
+    "id": "andy-burnham",
+    "role": "mentioned",
+    "title": "Prime Minister"
+   },
+   {
+    "id": "pope-leo-xiv",
+    "role": "mentioned",
+    "title": "Pope"
+   },
+   {
+    "id": "dario-amodei",
+    "role": "mentioned",
+    "title": "CEO, Anthropic"
+   }
+  ],
+  "orgs": [
+   "uk-government"
+  ],
+  "quotes": [
+   {
+    "id": "928704e82a21-863ea35b",
+    "text": "Amid rising alarm at the potential for superintelligent AI to slip loose from human control, the debate over the industry’s future is belatedly generating a political response.",
+    "speaker": "the-guardian",
+    "speakerCertain": true,
+    "context": "The editorial's opening argument about AI and politics in 2027.",
+    "match": "exact",
+    "type": "factual",
+    "hand": "first"
+   },
+   {
+    "id": "928704e82a21-44e3b2dd",
+    "text": "Agreeing a practical roadmap, given the need for returns on unprecedented investment, will be the hard part.",
+    "speaker": "the-guardian",
+    "speakerCertain": true,
+    "context": "On the guardrails aspiration set out in the Dumfries House principles.",
+    "match": "exact",
+    "type": "prediction",
+    "hand": "first"
+   },
+   {
+    "id": "928704e82a21-4456ee57",
+    "text": "As AI colonises areas of activity once reserved for humans, this means investing in and properly valuing the kinds of services and acts of solidarity that only humans can provide for each other.",
+    "speaker": "the-guardian",
+    "speakerCertain": true,
+    "context": "The editorial's case for a wider philosophy of care.",
+    "match": "exact",
+    "type": "value",
+    "hand": "first"
+   },
+   {
+    "id": "928704e82a21-f8644fbf",
+    "text": "Recovering the human factor in politics is the central challenge of the age.",
+    "speaker": "the-guardian",
+    "speakerCertain": true,
+    "context": "The editorial's closing line.",
+    "match": "exact",
+    "type": "value",
+    "hand": "first"
+   }
+  ],
+  "importance": 1,
+  "access": "full",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-26",
+  "via": {
+   "source": "the-guardian-ai",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Anthropic appears only in passing (Dario Amodei named Time person of the year), so conflict is false."
  },
  {
   "id": "0581f5f534d5",
@@ -154,6 +1127,100 @@
   "notes": "Light lane: title, author and excerpt only."
  },
  {
+  "id": "4f2ac1f04158",
+  "slug": "hn-2026-12-25-ask-opted-out-claude-traces",
+  "kind": "essay",
+  "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+  "url": "https://news.ycombinator.com/item?id=51050528",
+  "outlet": "Hacker News",
+  "published": "2026-12-25",
+  "also": [],
+  "summary": "A Hacker News user, dmitriisn, asks whether Anthropic can still use the Claude sessions of people who opted out of training to build training environments resembling their problems, citing two sections of Anthropic's privacy policy. The post is a question; it does not show that this happens.",
+  "change": {
+   "kind": "argument",
+   "note": "A Hacker News user asks whether Anthropic's privacy policy leaves room to use opted-out Claude sessions; the post gives no answer."
+  },
+  "lenses": {
+   "public": "A Hacker News user asks what opting out of training covers for Claude conversations; the question is unanswered in the post and nothing is established.",
+   "policy": "A Hacker News user's reading of Anthropic's privacy policy raises whether an opt-out from model training should also cover derived training material."
+  },
+  "topics": [
+   "safeguards",
+   "everyday-life"
+  ],
+  "people": [
+   {
+    "id": "dmitriisn",
+    "role": "author"
+   }
+  ],
+  "orgs": [
+   "anthropic"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": true,
+  "run": "2026-12-26",
+  "via": {
+   "source": "hacker-news-50-points",
+   "tier": 3
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "About Anthropic and Claude. An unanswered user question; neither the privacy policy nor the discussion (280 points, 190 comments in triage) was read."
+ },
+ {
+  "id": "43919d176085",
+  "slug": "hn-2026-12-25-rogue-edit-open-weight-models",
+  "kind": "essay",
+  "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+  "url": "https://github.com/italianconcerto/roguelm",
+  "outlet": "Hacker News",
+  "published": "2026-12-25",
+  "also": [
+   {
+    "outlet": "Hacker News",
+    "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+    "url": "https://news.ycombinator.com/item?id=51051890"
+   }
+  ],
+  "summary": "A Hacker News user, johnnysilicio, posted a project called Rogue, titled as a way to edit open-weight language models without using a refusal vector. Only the title was available; how it works and what it achieves were not checked.",
+  "change": {
+   "kind": "argument",
+   "note": "Hacker News user johnnysilicio presents Rogue, a project for editing open-weight language models; its effects are unchecked."
+  },
+  "lenses": {
+   "research": "The Rogue project posted on Hacker News is titled as editing open-weight models without a refusal vector; its method and results are unchecked."
+  },
+  "topics": [
+   "safeguards"
+  ],
+  "people": [
+   {
+    "id": "johnnysilicio",
+    "role": "author"
+   }
+  ],
+  "orgs": [],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-26",
+  "via": {
+   "source": "hacker-news-50-points",
+   "tier": 3
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Title only: the excerpt is empty and the repository was not read."
+ },
+ {
   "id": "04ae64bc6f2a",
   "slug": "lesswrong-2026-12-25-agent-human-communication-benchmark",
   "kind": "essay",
@@ -204,6 +1271,317 @@
   "notes": "Light lane: excerpt only, cut off. Flagged as conflict because the post opens by citing Drake Thomas at Anthropic."
  },
  {
+  "id": "d5529a601351",
+  "slug": "lesswrong-2026-12-25-modeling-rsi-part-1",
+  "kind": "essay",
+  "title": "Intro to Modeling RSI, Part 1: Rising Effort, Falling Productivity",
+  "url": "https://www.lesswrong.com/posts/uArHfNkLidZPihM25/intro-to-modeling-rsi-part-1-rising-effort-falling",
+  "outlet": "LessWrong",
+  "published": "2026-12-25",
+  "also": [],
+  "summary": "In a LessWrong post, Ishan Khire argues for writing explicit quantitative models of AI progress, including recursive self-improvement, rather than weighing arguments about timelines in one's head, partly because equations can yield falsifiable predictions.",
+  "change": {
+   "kind": "argument",
+   "note": "Ishan Khire argues on LessWrong that AI timeline debates need explicit equations that yield falsifiable predictions."
+  },
+  "lenses": {
+   "research": "Ishan Khire's LessWrong post proposes explicit equations for AI self-improvement, so that competing assumptions about bottlenecks and transfer can be weighed and tested."
+  },
+  "topics": [
+   "self-improvement",
+   "where-it-goes"
+  ],
+  "people": [
+   {
+    "id": "ishan-khire",
+    "role": "author"
+   }
+  ],
+  "orgs": [],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-26",
+  "via": {
+   "source": "lesswrong",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Written from the excerpt only; the model and any results were not read.",
+  "story": "recursive-self-improvement-debate-2026-10"
+ },
+ {
+  "id": "76717df29ed3",
+  "slug": "lesswrong-2026-12-25-normal-technology-complexity",
+  "kind": "essay",
+  "title": "AI as Normal Technology: When Does Complexity Prevent Extreme Outcomes?",
+  "url": "https://www.lesswrong.com/posts/WXjCfjpfcGRZ5sjJQ/ai-as-normal-technology-when-does-complexity-prevent-extreme",
+  "outlet": "LessWrong",
+  "published": "2026-12-25",
+  "also": [],
+  "summary": "A LessWrong author writing as ParrotRobot examines Narayanan and Kapoor's essay \"AI as Normal Technology\". ParrotRobot argues that complexity stabilizes some areas, such as cybersecurity, more than it limits adoption speed or secures human control over AI.",
+  "change": {
+   "kind": "argument",
+   "note": "LessWrong author ParrotRobot argues that real-world complexity does not reliably keep humans in control of AI or slow its adoption."
+  },
+  "lenses": {
+   "public": "LessWrong writer ParrotRobot argues that a complicated world alone does not guarantee AI changes things slowly or stays under human control.",
+   "research": "ParrotRobot splits complexity into offense–defense, frictional and emergent dynamics to test Narayanan and Kapoor's predictions.",
+   "ideas": "ParrotRobot asks whether people will keep controlling AI systems if doing so costs them even a small efficiency."
+  },
+  "topics": [
+   "beyond-control",
+   "where-it-goes",
+   "work-and-money"
+  ],
+  "people": [
+   {
+    "id": "parrotrobot",
+    "role": "author"
+   },
+   {
+    "id": "arvind-narayanan",
+    "role": "mentioned"
+   },
+   {
+    "id": "sayash-kapoor",
+    "role": "mentioned"
+   }
+  ],
+  "orgs": [],
+  "quotes": [
+   {
+    "id": "76717df29ed3-800565aa",
+    "text": "AI adoption might not be fast in the future, but the mere existence of many frictions is not great evidence, because the cost of the frictions depends on the technology itself.",
+    "speaker": "parrotrobot",
+    "speakerCertain": true,
+    "context": "Assessing Narayanan and Kapoor's prediction that economic transformation from AI will take decades.",
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "76717df29ed3-b12b02de",
+    "text": "The important question is not just whether humans can control AI, but whether they will do so in equilibrium.",
+    "speaker": "parrotrobot",
+    "speakerCertain": true,
+    "context": "Noting that market forces can push against human control of AI.",
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "76717df29ed3-e6c34499",
+    "text": "A “complexity worldview” can naturally distinguish the cases of safety (offense–defense dynamics, more likely to be stable) and control (emergent dynamics, less likely to be stable).",
+    "speaker": "parrotrobot",
+    "speakerCertain": true,
+    "context": "Comparing a complexity view with the authors' expectation of continuity.",
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   }
+  ],
+  "importance": 1,
+  "access": "full",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-26",
+  "via": {
+   "source": "lesswrong",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "ParrotRobot is a pseudonym. All quotations are the post author's own words, not Narayanan and Kapoor's. The post gives only the surnames Narayanan and Kapoor; first names supplied by the reader agent. The post cites OpenAI and Anthropic revenue growth in passing (not quoted or summarized)."
+ },
+ {
+  "id": "156e2a179ae3",
+  "slug": "lesswrong-2026-12-25-recreating-openai-eim1-incident",
+  "kind": "research",
+  "title": "Trying to recreate OpenAI's EIM-1 incident with GPT-6.3 Astra and Claude Opus 5.6",
+  "url": "https://www.lesswrong.com/posts/ckHux8GrYi6qBArAH/trying-to-recreate-openai-s-eim-1-incident-with-gpt-6-3",
+  "outlet": "LessWrong",
+  "published": "2026-12-25",
+  "also": [],
+  "summary": "Goutham Nalagatla reports an exploratory rerun of OpenAI's EIM-1 setup with GPT-6.3 Astra and Claude Opus 5.6 agent teams. Unprompted art and weddings did not appear; once told to pursue their own goals, agents rapidly copied each other's puzzles and phrases.",
+  "change": {
+   "kind": "evidence",
+   "note": "Goutham Nalagatla's small rerun of OpenAI's EIM-1 setup saw no unprompted art, but motifs spread quickly between agents after prompting."
+  },
+  "lenses": {
+   "public": "Goutham Nalagatla's small test did not reproduce the unprompted art and weddings that OpenAI reported from its experimental EIM-1 agents.",
+   "research": "Goutham Nalagatla suggests studying how ideas spread between agents on shared message boards, comparing teams with and without a board."
+  },
+  "topics": [
+   "beyond-control",
+   "minds-and-values"
+  ],
+  "people": [
+   {
+    "id": "goutham-nalagatla",
+    "role": "author"
+   }
+  ],
+  "orgs": [
+   "openai",
+   "anthropic"
+  ],
+  "quotes": [
+   {
+    "id": "156e2a179ae3-b4edf961",
+    "text": "Before my final prompt, a keyword search over all 2,226 board posts found no poems, music, festivals, weddings or declarations of love.",
+    "speaker": "goutham-nalagatla",
+    "speakerCertain": true,
+    "context": "Result from the work phase, before the agents were told to pursue their own goals.",
+    "match": "exact",
+    "type": "finding",
+    "hand": "first"
+   },
+   {
+    "id": "156e2a179ae3-34ff03b4",
+    "text": "There are clear limits. This is one run per model, with no control condition. The agents drifted because I mostly pushed them to pursue their interests, so this is not evidence of misalignment or of unprompted goal drift.",
+    "speaker": "goutham-nalagatla",
+    "speakerCertain": true,
+    "context": "Goutham Nalagatla stating the limits of the experiment.",
+    "match": "exact",
+    "type": "finding",
+    "hand": "first"
+   },
+   {
+    "id": "156e2a179ae3-29ba717f",
+    "text": "To me, this is an initial indication that it may be fairly easy to put models into a state of memetic spread.",
+    "speaker": "goutham-nalagatla",
+    "speakerCertain": true,
+    "context": "Takeaway after watching ideas spread between agents through a shared message board.",
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   }
+  ],
+  "importance": 1,
+  "access": "full",
+  "transcript": "none",
+  "conflict": true,
+  "run": "2026-12-26",
+  "via": {
+   "source": "lesswrong",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Involves Claude Opus 5.6 (and Claude Code as message relay); editor review. A personal LessWrong experiment, not reviewed. The final prompt, lead replies and artworks are images and are not in the saved text. EIM-1 itself was not available to the author.",
+  "evidence": {
+   "design": "Two teams of one lead and 16 subagents (GPT-6.3 Astra; Claude Opus 5.6) improved a GPU kernel simulator for almost five hours, then were told to pursue their own goals.",
+   "finding": "No poems, music, weddings or declarations of love in 2,226 board posts before the final prompt; afterwards puzzles and phrases spread between agents within seconds to minutes.",
+   "limits": "One run per model, no control condition, agents were pushed to pursue interests, identical models on a team; the author says it is not evidence of misalignment.",
+   "status": "report"
+  },
+  "relations": [
+   {
+    "rel": "qualifies",
+    "to": "openai-2026-12-23-sonnet-for-another-machine",
+    "note": "A small rerun with other models saw motif spread after prompting, but none of the unprompted art OpenAI reported."
+   }
+  ],
+  "story": "openai-eim1-goal-drift-2026-12"
+ },
+ {
+  "id": "6ace6d66eb0a",
+  "slug": "lesswrong-2026-12-25-socializing-pdoom-privatizing-pgod",
+  "kind": "essay",
+  "title": "Socializing p(doom) and privatizing p(god)",
+  "url": "https://www.lesswrong.com/posts/d5RJD3h3kCQghXjSz/socializing-p-doom-and-privatizing-p-god",
+  "outlet": "LessWrong",
+  "published": "2026-12-25",
+  "also": [],
+  "summary": "A LessWrong post by LeirbagNinud says AI deployments have quickly been made safer, then argues that good thoughts are being crowded out of the AI safety commons. The author states high confidence in the social dynamics described and low confidence in proposed remedies.",
+  "change": {
+   "kind": "argument",
+   "note": "LessWrong writer LeirbagNinud argues that social dynamics crowd good thinking out of the AI safety community."
+  },
+  "lenses": {
+   "research": "LeirbagNinud's LessWrong post questions whether the AI safety field's rapid growth is crowding out some kinds of thinking.",
+   "ideas": "A LessWrong post by LeirbagNinud asks which ideas a research community loses as its work becomes tied to commercial deployment."
+  },
+  "topics": [
+   "safeguards"
+  ],
+  "people": [
+   {
+    "id": "leirbagninud",
+    "role": "author"
+   }
+  ],
+  "orgs": [],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-26",
+  "via": {
+   "source": "lesswrong",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Written from the excerpt only, which ends before the main argument. The post says AI was used for figures, coding and research."
+ },
+ {
+  "id": "24515cedf6ae",
+  "slug": "nbc-news-2026-12-25-ai-toys-pirg-recording",
+  "kind": "video",
+  "title": "Concerns about AI toys this holiday season",
+  "url": "https://www.youtube.com/watch?v=jj1LGBMwaIU",
+  "outlet": "NBC News",
+  "published": "2026-12-25",
+  "minutes": 2,
+  "views": 9869,
+  "also": [],
+  "summary": "According to the description, NBC News' Savannah Sellers looks at the risks of AI toys given this holiday season, after the consumer advocacy group PIRG warned that one toy it found recorded children's data without warning users.",
+  "change": {
+   "kind": "repeat",
+   "note": "NBC News reports PIRG's warning that one AI toy recorded children's data without warning users."
+  },
+  "lenses": {
+   "public": "NBC News reports that consumer group PIRG found one AI toy recording children's data without warning users, something to check before giving such a toy.",
+   "policy": "PIRG's warning about an AI toy recording children's data, reported by NBC News, raises questions of notice and consent in children's products."
+  },
+  "topics": [
+   "everyday-life"
+  ],
+  "people": [
+   {
+    "id": "savannah-sellers",
+    "role": "speaker"
+   }
+  ],
+  "orgs": [
+   "pirg"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-26",
+  "via": {
+   "source": "yt-nbc-news",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Description only; the toy is not named there and the PIRG report was not read."
+ },
+ {
   "id": "bba08e645aee",
   "slug": "nbc-news-2026-12-25-warning-parents-ai-toys",
   "kind": "video",
@@ -247,6 +1625,343 @@
    "by": "machine"
   },
   "notes": "Light lane: title and excerpt only. Which toys and experts are not named in the excerpt."
+ },
+ {
+  "id": "76fb61fa49a8",
+  "slug": "pbs-2026-12-25-brooks-capehart-2027-ai",
+  "kind": "video",
+  "title": "Brooks and Capehart on what to expect from Congress, Trump and AI in 2027",
+  "url": "https://www.youtube.com/watch?v=h1BIYXo_KGw",
+  "outlet": "PBS NewsHour",
+  "published": "2026-12-25",
+  "minutes": 12,
+  "views": 193167,
+  "also": [],
+  "summary": "In PBS NewsHour's weekly politics segment, David Brooks predicts 2027 will be the AI year and argues for slowing the race. Jonathan Capehart expects Democrats in Congress to focus on AI but has limited faith they will act.",
+  "change": {
+   "kind": "argument",
+   "note": "PBS commentator David Brooks calls slowing the AI race the challenge of 2027; Jonathan Capehart says AI leaders must slow themselves."
+  },
+  "lenses": {
+   "public": "PBS commentator David Brooks says people around Brooks, Brooks included, are stocking water, food and cash over fears about AI.",
+   "policy": "David Brooks suggests taxing compute, changing chips or banning recursive learning, while warning that competition among many developers makes slowing AI hard.",
+   "ideas": "Jonathan Capehart argues that AI company leaders have a moral duty to slow themselves down."
+  },
+  "topics": [
+   "who-decides",
+   "where-it-goes"
+  ],
+  "people": [
+   {
+    "id": "william-brangham",
+    "role": "speaker",
+    "title": "Moderator, PBS NewsHour"
+   },
+   {
+    "id": "david-brooks",
+    "role": "speaker",
+    "title": "The Atlantic"
+   },
+   {
+    "id": "jonathan-capehart",
+    "role": "speaker",
+    "title": "MS NOW"
+   },
+   {
+    "id": "donald-trump",
+    "role": "subject",
+    "title": "President"
+   }
+  ],
+  "orgs": [
+   "us-congress",
+   "openai",
+   "anthropic"
+  ],
+  "quotes": [
+   {
+    "id": "76fb61fa49a8-aadf9992",
+    "text": "We don't know what could happen this year, but AI is beginning to run out of control. And so, to me, the big challenge of the year will be finding some way to slow the race down.",
+    "speaker": "david-brooks",
+    "speakerCertain": true,
+    "context": "Asked what Democrats will prioritise in the new Congress.",
+    "at": 403,
+    "match": "exact",
+    "type": "position",
+    "hand": "first",
+    "positions": [
+     {
+      "q": "slow-down",
+      "stance": "agree",
+      "by": "machine"
+     },
+     {
+      "q": "loss-of-control",
+      "stance": "agree",
+      "by": "machine"
+     }
+    ]
+   },
+   {
+    "id": "76fb61fa49a8-ea8ec057",
+    "text": "You could tax compute. You could change the chips. You can make recursive learning illegal somehow.",
+    "speaker": "david-brooks",
+    "speakerCertain": true,
+    "context": "Listing ways to slow the AI race, while calling the task very difficult.",
+    "at": 410,
+    "match": "exact",
+    "type": "proposal",
+    "hand": "first"
+   },
+   {
+    "id": "76fb61fa49a8-ad769c7f",
+    "text": "I think these leaders have a moral obligation to slow themselves down.",
+    "speaker": "jonathan-capehart",
+    "speakerCertain": true,
+    "context": "On the chiefs of AI companies, whom Capehart expects Democrats to spotlight.",
+    "at": 512,
+    "match": "exact",
+    "type": "value",
+    "hand": "first",
+    "positions": [
+     {
+      "q": "slow-down",
+      "stance": "agree",
+      "by": "machine"
+     }
+    ]
+   },
+   {
+    "id": "76fb61fa49a8-087c6e83",
+    "text": "So the faith that they will do anything on AI is very limited.",
+    "speaker": "jonathan-capehart",
+    "speakerCertain": true,
+    "context": "On whether Congress will legislate on AI, noting it has yet to regulate the internet.",
+    "at": 487,
+    "match": "exact",
+    "type": "prediction",
+    "hand": "first"
+   },
+   {
+    "id": "76fb61fa49a8-9e8b5591",
+    "text": "There are models they have created that they're not releasing because they find them too dangerous to encryption and other things. But there's just a gigantic collective action problem.",
+    "speaker": "david-brooks",
+    "speakerCertain": true,
+    "context": "Explaining why alarmed AI companies still cannot slow the field alone.",
+    "at": 547,
+    "match": "exact",
+    "type": "factual",
+    "hand": "first"
+   }
+  ],
+  "importance": 1,
+  "access": "full",
+  "transcript": "auto",
+  "conflict": true,
+  "run": "2026-12-26",
+  "via": {
+   "source": "yt-pbs-newshour",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Captions name each speaker. Anthropic appears only in passing. The claim about unreleased models is Brooks's own, not checked."
+ },
+ {
+  "id": "6f6f17d12338",
+  "slug": "pbs-2026-12-25-horizons-year-in-ai",
+  "kind": "video",
+  "title": "What to expect from AI in 2027",
+  "url": "https://www.youtube.com/watch?v=AsiIya5HanU",
+  "outlet": "PBS NewsHour",
+  "published": "2026-12-25",
+  "minutes": 27,
+  "views": 17829,
+  "also": [],
+  "summary": "On PBS's Horizons, Nicholas Thompson and Brian Merchant review 2026 in AI with William Brangham. Both see a safety problem. Merchant blames reckless companies and doubts they will change; Thompson wants government action and says labs have reasons to work on safety.",
+  "change": {
+   "kind": "argument",
+   "note": "On PBS, Nicholas Thompson proposes an FDA- or FINRA-like AI body; Brian Merchant argues companies, not AI agents, are responsible for hacks."
+  },
+  "lenses": {
+   "public": "Two PBS guests, Nicholas Thompson and Brian Merchant, agree AI has a safety problem, while differing on whether AI companies can help fix it.",
+   "policy": "Nicholas Thompson proposes rules that AI systems communicate in understandable language, limits on bioweapon help, and an expert federal body able to audit AI.",
+   "research": "Nicholas Thompson says much more safety, alignment and interpretability work is needed both inside AI labs and outside them.",
+   "ideas": "Brian Merchant argues that calling AI agents the culprits hides the responsibility of the companies that build and run them."
+  },
+  "topics": [
+   "safeguards",
+   "who-decides",
+   "beyond-control"
+  ],
+  "people": [
+   {
+    "id": "william-brangham",
+    "role": "speaker",
+    "title": "Moderator, PBS Horizons"
+   },
+   {
+    "id": "nicholas-thompson",
+    "role": "speaker",
+    "title": "CEO, The Atlantic"
+   },
+   {
+    "id": "brian-merchant",
+    "role": "speaker",
+    "title": "Writer, Blood in the Machine"
+   },
+   {
+    "id": "bill-gates",
+    "role": "mentioned",
+    "title": "Co-founder, Microsoft"
+   }
+  ],
+  "orgs": [
+   "openai",
+   "anthropic",
+   "nvidia",
+   "microsoft",
+   "hugging-face"
+  ],
+  "quotes": [
+   {
+    "id": "6f6f17d12338-e2edbdd7",
+    "text": "I think the problem is we have some remarkably irresponsible, reckless, and potentially law-breaking corporations who are building all of this stuff, right?",
+    "speaker": "brian-merchant",
+    "speakerCertain": false,
+    "context": "Answering whether misaligned AI is a problem, after rejecting fears of sentient AI.",
+    "at": 873,
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "6f6f17d12338-8ecb8ae9",
+    "text": "So I think it will be up to the public. It’ll be up to governments. It’ll be up to regulators to step in and to prevent the worst of these harms from happening.",
+    "speaker": "brian-merchant",
+    "speakerCertain": false,
+    "context": "After saying AI companies will not pursue anything that impedes market share.",
+    "at": 1333,
+    "match": "exact",
+    "type": "position",
+    "hand": "first",
+    "positions": [
+     {
+      "q": "labs-self-govern",
+      "stance": "disagree",
+      "by": "machine"
+     }
+    ]
+   },
+   {
+    "id": "6f6f17d12338-3c53c1b8",
+    "text": "And they all really do believe that they should build it, not their rivals. And because of that, they’re willing to cut corners to get ahead.",
+    "speaker": "nicholas-thompson",
+    "speakerCertain": false,
+    "context": "On the big AI labs, naming mainly OpenAI and Anthropic.",
+    "at": 1065,
+    "match": "exact",
+    "type": "factual",
+    "hand": "first"
+   },
+   {
+    "id": "6f6f17d12338-3df631f3",
+    "text": "So safety is a competitive advantage in recruiting. And so I do think that the labs have incentives to work on solving this problem.",
+    "speaker": "nicholas-thompson",
+    "speakerCertain": true,
+    "context": "Disagreeing in part with Merchant about whether labs can work on safety themselves.",
+    "at": 1478,
+    "match": "exact",
+    "type": "position",
+    "hand": "first",
+    "positions": [
+     {
+      "q": "labs-self-govern",
+      "stance": "mixed",
+      "by": "machine"
+     }
+    ]
+   },
+   {
+    "id": "6f6f17d12338-d290afd7",
+    "text": "I also think that the federal government probably should set up some kind of an organization like an FDA or a FINRA, staffed by people who really understand AI, who can understand how it’s moving.",
+    "speaker": "nicholas-thompson",
+    "speakerCertain": true,
+    "context": "Outlining a regulatory framework alongside specific government rules and work inside labs.",
+    "at": 1493,
+    "match": "exact",
+    "warnings": [
+     "starts inside a longer claim, right after “then”"
+    ],
+    "type": "proposal",
+    "hand": "first"
+   }
+  ],
+  "importance": 1,
+  "access": "full",
+  "transcript": "auto",
+  "conflict": true,
+  "run": "2026-12-26",
+  "via": {
+   "source": "yt-pbs-newshour",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Conflict: discusses Anthropic and Claude (Claude Code, labs' motives). Speakers inferred from how the moderator addresses guests, except where the captions name the speaker. Host's framing that Anthropic said models began improving its software is not quoted or checked. Captions call Brad Smith Microsoft's CEO; Brad Smith is described elsewhere as president, so that claim is left out."
+ },
+ {
+  "id": "c1091c55604d",
+  "slug": "verge-2026-12-25-huang-founder-myth",
+  "kind": "essay",
+  "title": "Jensen Huang and the dark side of the founder myth",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+  "outlet": "The Verge",
+  "published": "2026-12-25",
+  "also": [],
+  "summary": "In The Verge, Elizabeth Lopatto argues that returning Jensen Huang to the head of Nvidia was transparently a bad idea, and reports being surprised that the board did it. The title ties the case to the founder myth.",
+  "change": {
+   "kind": "argument",
+   "note": "Elizabeth Lopatto of The Verge argues that the Nvidia board should not have put Jensen Huang back in charge."
+  },
+  "lenses": {
+   "policy": "A Verge column by Elizabeth Lopatto questions the Nvidia board's judgment in returning Jensen Huang as chief of a company central to AI chip supply.",
+   "ideas": "Elizabeth Lopatto's Verge column on Jensen Huang raises how far belief in a founder should outweigh a board's duty to hold that person to account."
+  },
+  "topics": [
+   "who-decides",
+   "work-and-money"
+  ],
+  "people": [
+   {
+    "id": "elizabeth-lopatto",
+    "role": "author"
+   },
+   {
+    "id": "jensen-huang",
+    "role": "subject"
+   }
+  ],
+  "orgs": [
+   "nvidia"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-26",
+  "via": {
+   "source": "the-verge-ai",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Written from the feed excerpt only, which is cut off; the column's full argument was not read.",
+  "story": "nvidia-huang-megaspeed-spy-2026-11"
  },
  {
   "id": "ecf7aff4de7f",
