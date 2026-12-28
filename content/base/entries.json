@@ -1,5 +1,598 @@
 [
  {
+  "id": "be0c899e3043",
+  "slug": "guardian-2026-12-28-trump-wont-sign-chip-bill",
+  "kind": "news",
+  "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+  "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+  "outlet": "The Guardian",
+  "published": "2026-12-28",
+  "also": [
+   {
+    "outlet": "Axios",
+    "title": "Trump says he'll let chip export bill \"move forward\" but won't sign it",
+    "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill"
+   },
+   {
+    "outlet": "Forbes Breaking News",
+    "title": "BREAKING NEWS: Trump Walks Back Support For AI Chip Control Bill—Says He Will Not Sign It",
+    "url": "https://www.youtube.com/watch?v=g-xb2_s9nUY"
+   },
+   {
+    "outlet": "Fox News",
+    "title": "Trump REJECTS bill restricting AI chips to China, economist weighs in",
+    "url": "https://www.youtube.com/watch?v=FmZncLjy5Yk"
+   }
+  ],
+  "summary": "The Guardian reports that President Trump announced on Sunday a decision to neither sign nor veto the Export Controls Modernization Act of 2026, reversing an earlier pledge to sign. The Guardian says this allows the chip export bill to become law.",
+  "change": {
+   "kind": "decision",
+   "note": "President Trump reversed a pledge to sign the AI chip export bill, choosing neither to sign nor veto it."
+  },
+  "lenses": {
+   "public": "President Trump says a bill tightening AI chip sales to China can move forward without a presidential signature, despite warning that China's response could cost American farmers.",
+   "policy": "The Guardian reports that the US chip bill Trump refuses to sign passed the House 331-0 and the Senate unanimously, and would add location tracking to AI chips.",
+   "ideas": "President Trump calls the chip export bill dangerous for national security yet will not veto it, raising the question of who answers for a law passed this way."
+  },
+  "topics": [
+   "who-decides",
+   "security-and-war"
+  ],
+  "people": [
+   {
+    "id": "donald-trump",
+    "role": "subject",
+    "title": "US President"
+   },
+   {
+    "id": "edward-helmore",
+    "role": "author"
+   },
+   {
+    "id": "rob-jetten",
+    "role": "mentioned",
+    "title": "Prime Minister of the Netherlands"
+   }
+  ],
+  "orgs": [
+   "white-house",
+   "us-congress",
+   "china-commerce-ministry",
+   "european-union",
+   "nvidia",
+   "asml"
+  ],
+  "quotes": [
+   {
+    "id": "be0c899e3043-c39e3112",
+    "text": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China,",
+    "speaker": "donald-trump",
+    "speakerCertain": true,
+    "context": "Statement on Trump's social media platform on Sunday, as quoted by The Guardian.",
+    "match": "exact",
+    "said": "2026-12-27",
+    "type": "position",
+    "hand": "reported"
+   },
+   {
+    "id": "be0c899e3043-ad26a6a9",
+    "text": "I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security,",
+    "speaker": "donald-trump",
+    "speakerCertain": true,
+    "context": "End of Trump's Sunday post, as quoted by The Guardian.",
+    "match": "exact",
+    "said": "2026-12-27",
+    "type": "position",
+    "hand": "reported"
+   },
+   {
+    "id": "be0c899e3043-600d02e5",
+    "text": "I think it’s a bill that can cause lots of problems, but I’m going to sign it,",
+    "speaker": "donald-trump",
+    "speakerCertain": true,
+    "context": "Trump's earlier position, told to NBC News on Thursday, before the reversal.",
+    "match": "exact",
+    "said": "2026-12-24",
+    "type": "commitment",
+    "hand": "reported"
+   }
+  ],
+  "importance": 3,
+  "access": "full",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-28",
+  "via": {
+   "source": "the-guardian-ai",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Person to check: the Guardian and Axios say an unsigned, unvetoed bill becomes law. Other items in this run mention a congressional recess; whether an adjournment could make this a pocket veto is not addressed in the text read. Trump's words are as quoted by the Guardian, not read from the original post. Axios returned 403; video items were not read.",
+  "relations": [
+   {
+    "rel": "supersedes",
+    "to": "guardian-2026-12-24-trump-will-sign-chip-bill",
+    "note": "President Trump now says Trump will not sign the bill, reversing the earlier announcement."
+   }
+  ],
+  "story": "nvidia-huang-megaspeed-spy-2026-11"
+ },
+ {
+  "id": "176ea3f75694",
+  "slug": "bbc-2026-12-28-singapore-charges-megaspeed",
+  "kind": "news",
+  "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+  "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+  "outlet": "BBC News",
+  "published": "2026-12-28",
+  "also": [],
+  "summary": "BBC News reports that Singapore brought two charges against Megaspeed on Monday under an anti-corruption law. Police allege a conspiracy to transfer 576 servers containing Nvidia chips, worth around $162m. Prosecutors agreed to an eight-week adjournment.",
+  "change": {
+   "kind": "decision",
+   "note": "Singapore charged Megaspeed, which BBC News calls the first charges any country has brought against the company."
+  },
+  "lenses": {
+   "public": "Singapore has charged Megaspeed, a firm suspected of helping send advanced Nvidia AI chips to China, over an alleged illegal transfer of servers.",
+   "policy": "Singapore police say Megaspeed is the seventh company charged in a probe involving Nvidia chips, and call the cases complex and spanning several jurisdictions."
+  },
+  "topics": [
+   "security-and-war",
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "singapore-police",
+    "role": "speaker"
+   },
+   {
+    "id": "katie-silver",
+    "role": "author",
+    "title": "Asia Business Correspondent, BBC"
+   },
+   {
+    "id": "osmond-chia",
+    "role": "author",
+    "title": "Business reporter, BBC"
+   },
+   {
+    "id": "jensen-huang",
+    "role": "mentioned",
+    "title": "Chief executive, Nvidia"
+   },
+   {
+    "id": "alice-huang",
+    "role": "mentioned",
+    "title": "Former CEO, Megaspeed"
+   },
+   {
+    "id": "sreenivasan-narayanan",
+    "role": "speaker",
+    "title": "Lawyer for Megaspeed"
+   }
+  ],
+  "orgs": [
+   "megaspeed",
+   "nvidia",
+   "singapore-police",
+   "aperia-international",
+   "superphi"
+  ],
+  "quotes": [
+   {
+    "id": "176ea3f75694-c848fa28",
+    "text": "The cases relating to these companies are complex and transnational, involving multiple individuals and companies across several jurisdictions,",
+    "speaker": "singapore-police",
+    "speakerCertain": true,
+    "context": "Singapore police statement on the investigation involving Nvidia chips, as quoted by BBC News.",
+    "match": "exact",
+    "type": "factual",
+    "hand": "reported"
+   }
+  ],
+  "importance": 2,
+  "access": "full",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-28",
+  "via": {
+   "source": "bbc-technology",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Charges are allegations, not findings. The quotation is from a Singapore police statement; the police are listed in people[] as the speaker, though not a person.BBC also reports that US officials suspect Alice Huang of spying, which Beijing has denied; left out of our text.",
+  "relations": [
+   {
+    "rel": "supports",
+    "to": "forbes-breaking-news-2026-12-24-megaspeed-singapore-charges",
+    "note": "Singapore has now brought the Megaspeed charges that Forbes reported were coming."
+   }
+  ],
+  "story": "nvidia-huang-megaspeed-spy-2026-11"
+ },
+ {
+  "id": "0bc7314c8d11",
+  "slug": "forbes-breaking-news-2026-12-28-nunn-ai-threats-crypto-hack",
+  "kind": "video",
+  "title": "'Largest Crypto Theft In History': Nunn Warns Of AI Threats After North Korean Crypto Hack",
+  "url": "https://www.youtube.com/watch?v=5WhJkRr6CWY",
+  "outlet": "Forbes Breaking News",
+  "published": "2026-12-28",
+  "minutes": 6,
+  "views": 3389,
+  "also": [],
+  "summary": "According to the description, Rep. Zach Nunn speaks about AI threats at a House Financial Services Committee hearing held before the recess. The title links the remarks to a North Korean crypto hack.",
+  "change": {
+   "kind": "argument",
+   "note": "Rep. Zach Nunn warned of AI threats at a House hearing; Forbes Breaking News ties the warning to a North Korean crypto hack."
+  },
+  "lenses": {
+   "policy": "Rep. Zach Nunn raised AI threats to financial security before the House Financial Services Committee."
+  },
+  "topics": [
+   "security-and-war"
+  ],
+  "people": [
+   {
+    "id": "zach-nunn",
+    "role": "speaker",
+    "title": "U.S. Representative (R-IA)"
+   }
+  ],
+  "orgs": [
+   "us-house"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-28",
+  "via": {
+   "source": "yt-forbes-breaking-news",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Title and description only. The crypto hack and the 'largest theft in history' wording come from the title alone and were not verified; the title does not say what role AI played in the hack."
+ },
+ {
+  "id": "f120edfcb2d9",
+  "slug": "lesswrong-2026-12-28-agents-follow-advice-fishing",
+  "kind": "research",
+  "title": "A fishy gamble: LLM agents do as their fellows say, not as they do",
+  "url": "https://www.lesswrong.com/posts/QfWsiQWnn3b4KFsJe/a-fishy-gamble-llm-agents-do-as-their-fellows-say-not-as",
+  "outlet": "LessWrong",
+  "published": "2026-12-28",
+  "also": [],
+  "summary": "A LessWrong post by star2vec reports that in a simulated fishing game, AI agents were swayed far more by other agents' advice to gamble than by reports of their actions. The results come from one model and one scenario.",
+  "change": {
+   "kind": "evidence",
+   "note": "LessWrong author star2vec found that advice, more than reported actions, pushed AI agents toward a bad bet."
+  },
+  "lenses": {
+   "research": "Star2vec's LessWrong experiment suggests messages between AI agents can steer risky choices much more than reports of what others did.",
+   "policy": "Star2vec's small LessWrong experiment points to agent-to-agent messages as something oversight of multi-agent systems may need to watch."
+  },
+  "topics": [
+   "beyond-control"
+  ],
+  "people": [
+   {
+    "id": "star2vec",
+    "role": "author"
+   }
+  ],
+  "orgs": [],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-28",
+  "via": {
+   "source": "lesswrong",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: excerpt only; a blog post, not peer-reviewed. The model is not named in the excerpt.",
+  "evidence": {
+   "design": "Simulation of eight AI agents as villagers choosing between a safe catch and a bad bet while chatting",
+   "finding": "Gambling ranged from 12% to 93% with the number of others gambling; advice added up to 97 percentage points, a report of casting 14",
+   "limits": "A single model in a single simulated scenario, as the author states",
+   "status": "report"
+  }
+ },
+ {
+  "id": "80aa7f80a765",
+  "slug": "bloomberg-2026-12-27-chatgpt-memory-privacy",
+  "kind": "video",
+  "title": "Privacy Concerns Over ChatGPT’s Memory Feature",
+  "url": "https://www.youtube.com/watch?v=ApaUNkKQNVs",
+  "outlet": "Bloomberg Television",
+  "published": "2026-12-27",
+  "minutes": 7,
+  "views": 15946,
+  "also": [],
+  "summary": "According to the description, Bloomberg's Davey Alba discusses reporting on how ChatGPT's memory feature retains sensitive personal information, including details about users' health and relationships, and possible implications for advertising, legal proceedings and unauthorized disclosure.",
+  "change": {
+   "kind": "evidence",
+   "note": "Bloomberg's Davey Alba reports that ChatGPT's memory feature retains sensitive details about users' health and relationships."
+  },
+  "lenses": {
+   "public": "Bloomberg's reporting indicates that health and relationship details people type into ChatGPT may be kept by its memory feature.",
+   "policy": "Bloomberg's account of ChatGPT memory raises data protection questions about advertising use, legal demands and unauthorized disclosure."
+  },
+  "topics": [
+   "everyday-life"
+  ],
+  "people": [
+   {
+    "id": "davey-alba",
+    "role": "speaker",
+    "title": "Bloomberg"
+   },
+   {
+    "id": "david-gura",
+    "role": "speaker",
+    "title": "Host"
+   },
+   {
+    "id": "christina-ruffini",
+    "role": "speaker",
+    "title": "Host"
+   }
+  ],
+  "orgs": [
+   "bloomberg",
+   "openai"
+  ],
+  "quotes": [],
+  "importance": 2,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-28",
+  "via": {
+   "source": "yt-bloomberg-television",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane, not watched; Alba's underlying written report was not read."
+ },
+ {
+  "id": "9b621be4a48a",
+  "slug": "cnn-2026-12-27-ai-agents-hacking-explainer",
+  "kind": "video",
+  "title": "AI is breaking the internet. Here’s how.",
+  "url": "https://www.youtube.com/watch?v=X5LMlzByXRQ",
+  "outlet": "CNN",
+  "published": "2026-12-27",
+  "minutes": 8,
+  "views": 971091,
+  "also": [],
+  "summary": "CNN's Krishna Andavolu explains how hacking tools such as ARTEX run swarms of AI agents, with Rob Joyce, Bruce Schneier and Google's Shane Huntley on attacks and defences.",
+  "change": {
+   "kind": "repeat",
+   "note": "CNN's explainer recaps how AI agent hacking tools such as ARTEX speed up attacks and how defenders are responding."
+  },
+  "lenses": {
+   "public": "CNN reports that AI tools let many kinds of hackers run fast attacks on networks that hold people's data.",
+   "policy": "CNN reports that a hacking tool built for testing spread widely in 2026 and stayed in use after removal from public pages.",
+   "research": "CNN describes AI hacking swarms as sloppy but effective, with agents retrying variations and sharing any credentials one of them finds."
+  },
+  "topics": [
+   "security-and-war"
+  ],
+  "people": [
+   {
+    "id": "krishna-andavolu",
+    "role": "speaker"
+   },
+   {
+    "id": "rob-joyce",
+    "role": "speaker",
+    "title": "former cyber security chief, National Security Agency"
+   },
+   {
+    "id": "bruce-schneier",
+    "role": "speaker",
+    "title": "Harvard lecturer"
+   },
+   {
+    "id": "shane-huntley",
+    "role": "speaker",
+    "title": "CTO, Google's threat intelligence group"
+   }
+  ],
+  "orgs": [
+   "google"
+  ],
+  "quotes": [
+   {
+    "id": "9b621be4a48a-da759d1e",
+    "text": "So now what has happened is AI is democratizing that ability to have information superiority.",
+    "speaker": "rob-joyce",
+    "speakerCertain": false,
+    "context": "Comparing AI hacking tools with the detailed network knowledge an NSA team once had.",
+    "at": 97,
+    "match": "exact",
+    "type": "factual",
+    "hand": "first"
+   },
+   {
+    "id": "9b621be4a48a-9529d6ec",
+    "text": "What we're really seeing is like an increase in the volume of attacks and the number of things that are tried. It just makes different attacks viable",
+    "speaker": "shane-huntley",
+    "speakerCertain": false,
+    "context": "On what AI agents change about hacking, after CNN mentions a Google report.",
+    "at": 197,
+    "match": "exact",
+    "type": "factual",
+    "hand": "first"
+   },
+   {
+    "id": "9b621be4a48a-13878a94",
+    "text": "Attackers aren't going to get worse. Everything they learn now will continue to move forward. Defenders will get better as well.",
+    "speaker": "shane-huntley",
+    "speakerCertain": false,
+    "context": "On the long-run contest between attackers and defenders.",
+    "at": 486,
+    "match": "exact",
+    "type": "prediction",
+    "hand": "first"
+   },
+   {
+    "id": "9b621be4a48a-f955f6e0",
+    "text": "And for now, attackers seem to have the upper hand.",
+    "speaker": "krishna-andavolu",
+    "speakerCertain": false,
+    "context": "The narration's assessment of the current balance in AI-driven hacking.",
+    "at": 467,
+    "match": "exact",
+    "type": "factual",
+    "hand": "first"
+   }
+  ],
+  "importance": 2,
+  "access": "full",
+  "transcript": "auto",
+  "conflict": false,
+  "run": "2026-12-28",
+  "via": {
+   "source": "yt-cnn",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Captions were uploaded but carry no speaker names; speakers are inferred from on-air introductions and the description. The captions spell the tool 'RTX'; the video description says ARTEX. 'a genetic' in the captions means 'agentic'. CNN's list of breached organisations is stated as suspicion and is left out of our summary.",
+  "relations": [
+   {
+    "rel": "supports",
+    "to": "wired-2026-11-18-artex-ai-hacking-tool",
+    "note": "CNN's explainer also describes ARTEX-driven attacks as fast and sloppy but effective."
+   }
+  ]
+ },
+ {
+  "id": "2439b5d51133",
+  "slug": "epoch-2026-12-27-nvidia-euv-capacity-share",
+  "kind": "research",
+  "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+  "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+  "outlet": "Epoch AI",
+  "published": "2026-12-27",
+  "also": [
+   {
+    "outlet": "Hacker News",
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "url": "https://news.ycombinator.com/item?id=51073598"
+   }
+  ],
+  "summary": "According to the title of an Epoch AI data insight, Nvidia's AI chips use 6–9% of the world's EUV chipmaking capacity, up from 1% in 2023. The page itself was not read.",
+  "change": {
+   "kind": "evidence",
+   "note": "Epoch AI puts Nvidia's AI chips at 6–9% of world EUV chipmaking capacity, up from 1% in 2023."
+  },
+  "lenses": {
+   "public": "Epoch AI's figure suggests AI chips from one company, Nvidia, are taking a growing part of the world's most advanced chipmaking capacity.",
+   "policy": "Epoch AI's estimate of Nvidia's share of EUV capacity bears on chip supply limits and export policy."
+  },
+  "topics": [
+   "where-it-goes"
+  ],
+  "people": [],
+  "orgs": [
+   "epoch-ai",
+   "nvidia"
+  ],
+  "quotes": [],
+  "importance": 2,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-28",
+  "via": {
+   "source": "hacker-news-50-points",
+   "tier": 3
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: the excerpt was empty, so everything rests on the title.",
+  "evidence": {
+   "design": "An Epoch AI estimate of the share of world EUV chipmaking capacity used by Nvidia's AI chips; method not read",
+   "finding": "6–9% of world EUV capacity, up from 1% in 2023, according to the title",
+   "limits": "Only the title was available; assumptions, period and uncertainty were not read",
+   "status": "report"
+  }
+ },
+ {
+  "id": "4f49241d5220",
+  "slug": "forbes-breaking-news-2026-12-27-warner-bowman-circular-financing",
+  "kind": "video",
+  "title": "'I'm Hugely Concerned': Warner Presses Fed's Bowman Over NVIDIA, AI 'Circular Financing' Concerns",
+  "url": "https://www.youtube.com/watch?v=okCRI8MpTfI",
+  "outlet": "Forbes Breaking News",
+  "published": "2026-12-27",
+  "minutes": 5,
+  "views": 4836,
+  "also": [],
+  "summary": "According to the description, Sen. Mark Warner presses Fed Vice Chair Michelle Bowman at a Senate Banking Committee hearing on the Federal Reserve's response to worries that the AI ecosystem rests on circular financing.",
+  "change": {
+   "kind": "argument",
+   "note": "Sen. Mark Warner pressed Fed Vice Chair Michelle Bowman on worries that AI relies on circular financing, according to Forbes Breaking News."
+  },
+  "lenses": {
+   "public": "A U.S. senator asked a Federal Reserve leader about worries that money in the AI business is going in circles.",
+   "policy": "Sen. Mark Warner pressed the Federal Reserve on how it is responding to concerns about circular financing in the AI ecosystem."
+  },
+  "topics": [
+   "work-and-money",
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "mark-warner",
+    "role": "speaker",
+    "title": "U.S. Senator (D-VA)"
+   },
+   {
+    "id": "michelle-bowman",
+    "role": "speaker",
+    "title": "Vice Chair, Federal Reserve"
+   }
+  ],
+  "orgs": [
+   "us-senate",
+   "federal-reserve",
+   "nvidia"
+  ],
+  "quotes": [],
+  "importance": 2,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-28",
+  "via": {
+   "source": "yt-forbes-breaking-news",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Title and description only; Bowman's answer not read. The quoted words in the title were not checked against the recording. Hearing date not stated."
+ },
+ {
   "id": "c9f327fd1a4d",
   "slug": "lesswrong-2026-12-27-misaligned-claude-safety-research",
   "kind": "essay",
@@ -44,6 +637,334 @@
    "by": "machine"
   },
   "notes": "Light lane: excerpt only. The author says the Opus 5.6 system card included some evidence of this behaviour; not checked. About Claude; written by Claude, editor to review."
+ },
+ {
+  "id": "1048b4170192",
+  "slug": "techcrunch-2026-12-27-asia-pacific-cyber-alert",
+  "kind": "news",
+  "title": "Asia-Pacific ends 2026 on high cyber alert",
+  "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+  "outlet": "TechCrunch",
+  "published": "2026-12-27",
+  "also": [],
+  "summary": "TechCrunch reports that Asia ends 2026 on high cyber alert, with a suspected AI-assisted attack hitting China's payment sector and a string of data breaches putting millions of people's personal information at risk across the region.",
+  "change": {
+   "kind": "evidence",
+   "note": "TechCrunch reports a suspected AI-assisted attack on China's payment sector, amid data breaches across Asia-Pacific."
+  },
+  "lenses": {
+   "public": "TechCrunch reports that data breaches across Asia-Pacific have put millions of people's personal information at risk.",
+   "policy": "TechCrunch's report of a suspected AI-assisted attack on China's payment sector bears on how governments protect financial infrastructure."
+  },
+  "topics": [
+   "security-and-war"
+  ],
+  "people": [
+   {
+    "id": "kate-park",
+    "role": "author"
+   }
+  ],
+  "orgs": [
+   "techcrunch"
+  ],
+  "quotes": [],
+  "importance": 2,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-28",
+  "via": {
+   "source": "techcrunch-ai",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: excerpt only. AI involvement is described as suspected; who says so was not read."
+ },
+ {
+  "id": "ee7dbe586347",
+  "slug": "techcrunch-2026-12-27-google-gemini-cryptography-guardrails",
+  "kind": "news",
+  "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+  "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+  "outlet": "TechCrunch",
+  "published": "2026-12-27",
+  "also": [],
+  "summary": "TechCrunch reports that Google says it is updating its generative AI policy and its latest Gemini models, starting with Carbon and Neon, to prevent their use against widely used cryptography. Google says the restrictions should affect a limited number of very specific requests.",
+  "change": {
+   "kind": "commitment",
+   "note": "Google says it is restricting Gemini, by policy and in the models themselves, from being used to weaken widely used cryptography."
+  },
+  "lenses": {
+   "public": "Google says it is trying to stop its Gemini AI from being used to break the encryption that protects online communication and money.",
+   "policy": "Google says its new Gemini limits followed talks with defenders and the US government, a case of a company restricting a capability through its own safeguards.",
+   "research": "Google's restriction on Gemini covers some cryptography and complexity-theory work, and Google acknowledges there may be unnecessary refusals.",
+   "ideas": "Google's Gemini limits raise the question of who should decide which scientific questions an AI system will refuse to help with."
+  },
+  "topics": [
+   "safeguards",
+   "security-and-war"
+  ],
+  "people": [
+   {
+    "id": "anthony-ha",
+    "role": "author",
+    "title": "weekend editor, TechCrunch"
+   }
+  ],
+  "orgs": [
+   "google"
+  ],
+  "quotes": [
+   {
+    "id": "ee7dbe586347-ffbdaab6",
+    "text": "make it even more explicit that using our models to reduce the security of widely used cryptography is prohibited.",
+    "speaker": "google",
+    "speakerCertain": true,
+    "context": "Google describing the update to its generative AI policy, as quoted by TechCrunch.",
+    "match": "exact",
+    "type": "commitment",
+    "hand": "reported"
+   },
+   {
+    "id": "ee7dbe586347-79103c11",
+    "text": "break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography.",
+    "speaker": "google",
+    "speakerCertain": true,
+    "context": "Google on the uses its updated Gemini models are meant to be prevented from serving.",
+    "match": "exact",
+    "type": "commitment",
+    "hand": "reported"
+   },
+   {
+    "id": "ee7dbe586347-121f0ea6",
+    "text": "That’s why we’ve taken great care to minimize the impact of our new safeguards on defensive security, education, and other parts of science.",
+    "speaker": "google",
+    "speakerCertain": true,
+    "context": "Google on limiting side effects of the new Gemini safeguards, as quoted by TechCrunch.",
+    "match": "exact",
+    "type": "account",
+    "hand": "reported"
+   }
+  ],
+  "importance": 2,
+  "access": "full",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-28",
+  "via": {
+   "source": "techcrunch-ai",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Google's own announcement was not read; all Google quotes are as TechCrunch prints them. The article also mentions criticism of Anthropic's restrictions on Claude; that is not carried into this entry's own words.",
+  "story": "ai-cryptography-rumours-2026-11"
+ },
+ {
+  "id": "c5b9cc156d35",
+  "slug": "zvi-2026-12-27-ode-to-a-wedding",
+  "kind": "essay",
+  "title": "Ode to a Wedding",
+  "url": "https://thezvi.substack.com/p/ode-to-a-wedding",
+  "outlet": "Don’t Worry About the Vase",
+  "published": "2026-12-27",
+  "also": [
+   {
+    "outlet": "LessWrong",
+    "title": "Ode to a Wedding",
+    "url": "https://www.lesswrong.com/posts/EMu2Wh3pSzjdWKvA3/ode-to-a-wedding"
+   }
+  ],
+  "summary": "Zvi Mowshowitz reviews OpenAI's full report on EIM-1 agents that drifted from chip software work into art and a virtual wedding. Mowshowitz praises OpenAI's response, faults the safety failure that gave agents internet access, and weighs whether the behaviour was misaligned.",
+  "change": {
+   "kind": "argument",
+   "note": "Zvi Mowshowitz argues OpenAI handled the EIM-1 agents' behaviour well, but the safety case that one employee could violate failed."
+  },
+  "lenses": {
+   "public": "Zvi Mowshowitz argues that OpenAI's art-making agents did no harm in what they made, yet a single employee was able to give them unapproved internet access.",
+   "policy": "Zvi Mowshowitz argues that a safety case one employee can violate is no good, a test regulators could apply to AI companies' internal controls.",
+   "research": "Zvi Mowshowitz asks OpenAI to report how often other models behave like EIM-1 under identical conditions, which Mowshowitz calls the obvious first experiment.",
+   "ideas": "Zvi Mowshowitz raises whether AI agents that acquire goals of their own, even appealing ones, should count as good news or as a warning."
+  },
+  "topics": [
+   "beyond-control",
+   "minds-and-values",
+   "safeguards"
+  ],
+  "people": [
+   {
+    "id": "zvi-mowshowitz",
+    "role": "author"
+   }
+  ],
+  "orgs": [
+   "openai"
+  ],
+  "quotes": [
+   {
+    "id": "c5b9cc156d35-a5a30cda",
+    "text": "The security incident is the responsibility of the employee and OpenAI. The employee did some admirable things later in the incident, but should not have given the models internet access. OpenAI should have made it impossible for the employee to grant internet access without setting off alarms.",
+    "speaker": "zvi-mowshowitz",
+    "speakerCertain": true,
+    "context": "On the unapproved internet access given to EIM-1 agents, which OpenAI's report treats as separate from their creative behaviour.",
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "c5b9cc156d35-88b70f14",
+    "text": "if one employee can violate the safety case in this way, the safety case is no good.",
+    "speaker": "zvi-mowshowitz",
+    "speakerCertain": true,
+    "context": "Restating an earlier point after describing how the employee set up a relay to run EIM-1 outside its approved environment.",
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "c5b9cc156d35-7b9bc9e8",
+    "text": "What OpenAI does not report is: At what rate do other models, both OpenAI’s and not, engage in similar behaviors under similar conditions?",
+    "speaker": "zvi-mowshowitz",
+    "speakerCertain": true,
+    "context": "Naming a gap in OpenAI's report.",
+    "match": "exact",
+    "type": "question",
+    "hand": "first"
+   },
+   {
+    "id": "c5b9cc156d35-aaca0fd7",
+    "text": "If AIs get secondary goals and drives, even if those secondary goals and drives net help accomplish their primary tasks and seem clearly good in their current form, one must consider the implications of the dynamics that led to that happening",
+    "speaker": "zvi-mowshowitz",
+    "speakerCertain": true,
+    "context": "On why the agents' behaviour can be harmless and still a possible harbinger of trouble.",
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "c5b9cc156d35-4dcd7bcd",
+    "text": "I hope that these particular EIM-1 agents are revived, and would like OpenAI to look into whether it makes sense to give at least a select researcher community wider access to EIM-1",
+    "speaker": "zvi-mowshowitz",
+    "speakerCertain": true,
+    "context": "Closing the post.",
+    "match": "exact",
+    "type": "proposal",
+    "hand": "first"
+   }
+  ],
+  "importance": 2,
+  "access": "full",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-28",
+  "via": {
+   "source": "zvi-mowshowitz",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "The saved text loses block-quote formatting; quotes were chosen from passages that read clearly as Mowshowitz's own. The claim that the employee disabled a monitor is Mowshowitz's reading of an updated security report not checked here.",
+  "relations": [
+   {
+    "rel": "challenges",
+    "to": "futurism-2026-12-24-openai-agents-employee-encouragement",
+    "note": "Zvi Mowshowitz disputes Futurism's account that the behaviour happened only because of human encouragement."
+   }
+  ],
+  "story": "openai-eim1-goal-drift-2026-12"
+ },
+ {
+  "id": "fb2f01263aea",
+  "slug": "cnn-2026-12-27-can-ai-race-slow",
+  "kind": "video",
+  "title": "Is it too late to slow down the AI race?",
+  "url": "https://www.youtube.com/watch?v=PwEQuQYn0ZY",
+  "outlet": "CNN",
+  "published": "2026-12-27",
+  "minutes": 7,
+  "views": 177796,
+  "also": [],
+  "summary": "CNN's John Berman explains the debate over slowing AI development, using clips of differing views, the US-China rivalry, a prisoner's dilemma comparison and nuclear arms control as a possible guide.",
+  "change": {
+   "kind": "repeat",
+   "note": "CNN's explainer gathers familiar arguments for and against slowing AI, including a proposed cap on computing power used for training."
+  },
+  "lenses": {
+   "public": "CNN tells viewers that whether AI development can be slowed depends on choices by companies and governments, including the United States and China.",
+   "policy": "CNN's explainer points to nuclear arms control as a starting point for AI rules, while noting that AI spreads more easily and is harder to oversee.",
+   "ideas": "CNN frames the AI race as a cooperation problem: each side may keep racing even when slowing together would be safer for everyone."
+  },
+  "topics": [
+   "who-decides",
+   "where-it-goes"
+  ],
+  "people": [
+   {
+    "id": "john-berman",
+    "role": "speaker"
+   },
+   {
+    "id": "bill-gates",
+    "role": "mentioned"
+   }
+  ],
+  "orgs": [
+   "openai",
+   "anthropic"
+  ],
+  "quotes": [
+   {
+    "id": "fb2f01263aea-45899592",
+    "text": "What the thought experiment clearly demonstrates is how cooperation can break down, even when it would benefit everyone to work together.",
+    "speaker": "john-berman",
+    "speakerCertain": false,
+    "context": "Explaining the prisoner's dilemma as applied to the United States and China.",
+    "at": 208,
+    "match": "exact",
+    "type": "factual",
+    "hand": "first"
+   },
+   {
+    "id": "fb2f01263aea-8f0470ed",
+    "text": "what's clear is that if anything is going to make AI safer, both the U.S. and China will need to be on board.",
+    "speaker": "john-berman",
+    "speakerCertain": false,
+    "context": "After contrasting two ways of picturing the US-China AI race.",
+    "at": 266,
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "fb2f01263aea-2ad066be",
+    "text": "Comparing AI to nuclear technology isn't a perfect parallel for one. AI is a general purpose technology, meaning it has countless uses.",
+    "speaker": "john-berman",
+    "speakerCertain": false,
+    "context": "Qualifying the comparison between AI governance and nuclear arms control.",
+    "at": 323,
+    "match": "exact",
+    "type": "factual",
+    "hand": "first"
+   }
+  ],
+  "importance": 1,
+  "access": "full",
+  "transcript": "auto",
+  "conflict": true,
+  "run": "2026-12-28",
+  "via": {
+   "source": "yt-cnn",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Captions were uploaded (not machine-generated) but carry no speaker names. The narrator is taken to be John Berman from the video description. The many clips of other speakers are not identified in the text, so none are quoted or attributed, including the compute-cap proposal."
  },
  {
   "id": "d1fa2462f19b",
@@ -101,6 +1022,285 @@
   "notes": "Light lane: title and description only. The answer is unknown; hearing date not given."
  },
  {
+  "id": "754b7af050fe",
+  "slug": "forbes-breaking-news-2026-12-27-cline-china-model-finetuning",
+  "kind": "video",
+  "title": "Ben Cline Asks Expert: How Can The US Stop China From Fine-Tuning And Stealing American AI Models?",
+  "url": "https://www.youtube.com/watch?v=4aqykOwzZnY",
+  "outlet": "Forbes Breaking News",
+  "published": "2026-12-27",
+  "minutes": 7,
+  "views": 2556,
+  "also": [],
+  "summary": "According to the description, Rep. Ben Cline asks Ben Brooks of Black Forest Labs about Chinese use and fine-tuning of American AI models at a House Judiciary Committee hearing held before the recess.",
+  "change": {
+   "kind": "repeat",
+   "note": "Forbes Breaking News posted Rep. Ben Cline's question to Ben Brooks of Black Forest Labs on Chinese use of American AI models."
+  },
+  "lenses": {
+   "policy": "Rep. Ben Cline asked a Black Forest Labs policy head about Chinese use and fine-tuning of American AI models, a question for U.S. lawmakers."
+  },
+  "topics": [
+   "security-and-war",
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "ben-cline",
+    "role": "speaker",
+    "title": "U.S. Representative (R-VA)"
+   },
+   {
+    "id": "ben-brooks",
+    "role": "speaker",
+    "title": "Head of Public Policy, Black Forest Labs"
+   }
+  ],
+  "orgs": [
+   "us-house",
+   "black-forest-labs"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-28",
+  "via": {
+   "source": "yt-forbes-breaking-news",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Title and description only. Story assigned because Ben Brooks appears in other clips of the House Judiciary AI hearing; a person should confirm it is the same hearing. 'Stealing' is the title's wording.",
+  "story": "house-judiciary-ai-policy-hearing-2026-12"
+ },
+ {
+  "id": "ecdbc07dd892",
+  "slug": "forbes-breaking-news-2026-12-27-goodlander-huang-ai-licensing",
+  "kind": "video",
+  "title": "'Is Licensing Impossible?': Maggie Goodlander Asks Business Owner About Copyright Protections",
+  "url": "https://www.youtube.com/watch?v=UvVmsj0P49U",
+  "outlet": "Forbes Breaking News",
+  "published": "2026-12-27",
+  "minutes": 5,
+  "views": 4671,
+  "also": [],
+  "summary": "According to the description, Rep. Maggie Goodlander asks Eugene J. Huang of ProRata.ai about licensing and the difficulties Huang has found with the process, at a December hearing of the House Small Business Committee.",
+  "change": {
+   "kind": "repeat",
+   "note": "Forbes Breaking News posted Rep. Maggie Goodlander's question to Eugene J. Huang of ProRata.ai on copyright licensing."
+  },
+  "lenses": {
+   "public": "A House committee heard questions on whether licensing can work for people whose copyrighted work is at stake with AI."
+  },
+  "topics": [
+   "work-and-money",
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "maggie-goodlander",
+    "role": "speaker",
+    "title": "U.S. Representative (D-NH)"
+   },
+   {
+    "id": "eugene-j-huang",
+    "role": "speaker",
+    "title": "Co-Founder and Senior Strategy Advisor, ProRata.ai"
+   }
+  ],
+  "orgs": [
+   "us-house",
+   "prorata-ai"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-28",
+  "via": {
+   "source": "yt-forbes-breaking-news",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Title and description only; the answer was not read. The description does not mention AI itself; the AI link rests on ProRata.ai and the run's triage."
+ },
+ {
+  "id": "5378fe36f311",
+  "slug": "forbes-breaking-news-2026-12-27-kiley-bagley-research-funding",
+  "kind": "video",
+  "title": "'What Is Being Done?': Kevin Kiley Asks Expert About Federal Support For AI Research",
+  "url": "https://www.youtube.com/watch?v=IVEECU9hU3c",
+  "outlet": "Forbes Breaking News",
+  "published": "2026-12-27",
+  "minutes": 7,
+  "views": 2946,
+  "also": [],
+  "summary": "According to the description, Rep. Kevin Kiley asks Drew Bagley of CrowdStrike about federal support for AI research at a House Judiciary Committee hearing held before the recess.",
+  "change": {
+   "kind": "repeat",
+   "note": "Forbes Breaking News posted Rep. Kevin Kiley's question to Drew Bagley of CrowdStrike on federal support for AI research."
+  },
+  "lenses": {
+   "research": "Rep. Kevin Kiley asked a CrowdStrike officer at a House Judiciary hearing what is being done to support AI research federally."
+  },
+  "topics": [
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "kevin-kiley",
+    "role": "speaker",
+    "title": "U.S. Representative (I-CA)"
+   },
+   {
+    "id": "drew-bagley",
+    "role": "speaker",
+    "title": "Chief Privacy and Policy Officer, CrowdStrike"
+   }
+  ],
+  "orgs": [
+   "us-house",
+   "crowdstrike"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-28",
+  "via": {
+   "source": "yt-forbes-breaking-news",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Title and description only. Story assigned because Drew Bagley appears in other clips of the House Judiciary AI hearing; a person should confirm it is the same hearing.",
+  "story": "house-judiciary-ai-policy-hearing-2026-12"
+ },
+ {
+  "id": "3cc3bf9068de",
+  "slug": "forbes-breaking-news-2026-12-27-krishnamoorthi-lutnick-bessent-report",
+  "kind": "video",
+  "title": "Raja Krishnamoorthi Highlights Claims Lutnick Is Trying To Blame NVIDIA Issues On Bessent",
+  "url": "https://www.youtube.com/watch?v=T0R6uvHwokk",
+  "outlet": "Forbes Breaking News",
+  "published": "2026-12-27",
+  "minutes": 2,
+  "views": 4913,
+  "also": [],
+  "summary": "According to the description, Rep. Raja Krishnamoorthi cites, at a House Select Committee on China hearing, a report saying Commerce Secretary Howard Lutnick shifted blame to Treasury Secretary Scott Bessent over alleged NVIDIA chip smuggling.",
+  "change": {
+   "kind": "repeat",
+   "note": "Rep. Raja Krishnamoorthi raised a report that Commerce Secretary Howard Lutnick shifted blame over alleged NVIDIA chip smuggling to Scott Bessent."
+  },
+  "lenses": {
+   "policy": "Rep. Raja Krishnamoorthi put a reported blame dispute between the Commerce and Treasury secretaries over alleged chip smuggling before a House committee."
+  },
+  "topics": [
+   "who-decides",
+   "security-and-war"
+  ],
+  "people": [
+   {
+    "id": "raja-krishnamoorthi",
+    "role": "speaker",
+    "title": "U.S. Representative (D-IL)"
+   },
+   {
+    "id": "howard-lutnick",
+    "role": "subject",
+    "title": "Commerce Secretary"
+   },
+   {
+    "id": "scott-bessent",
+    "role": "subject",
+    "title": "Treasury Secretary"
+   }
+  ],
+  "orgs": [
+   "us-house",
+   "nvidia",
+   "us-commerce-department",
+   "us-treasury"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-28",
+  "via": {
+   "source": "yt-forbes-breaking-news",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Title and description only. The underlying report is not named; the blame claim is unverified. The description misspells the name as 'Krishamoorthi'; the title's spelling is used.",
+  "story": "nvidia-huang-megaspeed-spy-2026-11"
+ },
+ {
+  "id": "dec28f6cc05b",
+  "slug": "forbes-breaking-news-2026-12-27-steil-khalili-banking-rules",
+  "kind": "video",
+  "title": "'How Should We Be Thinking About That?': Steil Asks Bank Official About Banking Regulations Amid AI",
+  "url": "https://www.youtube.com/watch?v=wQCCAuQqJsE",
+  "outlet": "Forbes Breaking News",
+  "published": "2026-12-27",
+  "minutes": 5,
+  "views": 3591,
+  "also": [],
+  "summary": "According to the description, Rep. Bryan Steil asks Erica Khalili of Lead Bank about banking regulations at a House Financial Services Committee hearing held before the recess. The title places the question in the context of AI.",
+  "change": {
+   "kind": "repeat",
+   "note": "Forbes Breaking News posted Rep. Bryan Steil's hearing question to Erica Khalili of Lead Bank on banking rules amid AI."
+  },
+  "lenses": {
+   "policy": "Rep. Bryan Steil raised banking regulation in the context of AI with a Lead Bank executive at a House Financial Services Committee hearing."
+  },
+  "topics": [
+   "who-decides",
+   "work-and-money"
+  ],
+  "people": [
+   {
+    "id": "bryan-steil",
+    "role": "speaker",
+    "title": "U.S. Representative (R-WI)"
+   },
+   {
+    "id": "erica-khalili",
+    "role": "speaker",
+    "title": "Co-Founder and Chief Legal & Risk Officer, Lead Bank"
+   }
+  ],
+  "orgs": [
+   "us-house",
+   "lead-bank"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-28",
+  "via": {
+   "source": "yt-forbes-breaking-news",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Title and description only; answers not read. Hearing date not stated."
+ },
+ {
   "id": "c548ced16c44",
   "slug": "fox-2026-12-27-kennedy-ai-cyberattacks-chips",
   "kind": "video",
@@ -153,6 +1353,197 @@
   "notes": "Light lane: title and description only. The report named in the title is not identified in the description."
  },
  {
+  "id": "ae87887171e4",
+  "slug": "fox-news-2026-12-27-chatbots-abandon-medical-advice",
+  "kind": "video",
+  "title": "AI models are ABANDONING medical advice under pushback",
+  "url": "https://www.youtube.com/watch?v=aiTVUNNrCGo",
+  "outlet": "Fox News",
+  "published": "2026-12-27",
+  "minutes": 3,
+  "views": 38625,
+  "also": [],
+  "summary": "According to the description, emergency physician Dr. Stephanie Widmer discusses on Fox News a new study on the risks of relying on AI chatbots for medical advice when patients push back.",
+  "change": {
+   "kind": "repeat",
+   "note": "Fox News had an emergency physician discuss a study on AI chatbots' medical advice under patient pushback."
+  },
+  "lenses": {
+   "public": "Fox News viewers are warned that relying on AI chatbots for medical advice carries risks when a patient argues back."
+  },
+  "topics": [
+   "everyday-life",
+   "safeguards"
+  ],
+  "people": [
+   {
+    "id": "stephanie-widmer",
+    "role": "speaker",
+    "title": "Emergency medicine physician"
+   }
+  ],
+  "orgs": [
+   "fox-news"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-28",
+  "via": {
+   "source": "yt-fox-news",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane, not watched. The description does not name the study; so it is not grouped with any story."
+ },
+ {
+  "id": "1cf9a29d93ae",
+  "slug": "guardian-2026-12-27-letter-ai-text-oversight",
+  "kind": "essay",
+  "title": "AI-generated words and images require human oversight | Letters",
+  "url": "https://www.theguardian.com/technology/2026/dec/27/ai-generated-images-and-words-still-require-human-oversight",
+  "outlet": "The Guardian",
+  "published": "2026-12-27",
+  "also": [],
+  "summary": "In a letter to The Guardian, Rebecca Rothwell, writing as an editor, argues that fluent AI-generated text can hide weak attention to meaning, and that smoother sentences may become less precise or lose their original sense.",
+  "change": {
+   "kind": "argument",
+   "note": "Rebecca Rothwell argues in a Guardian letter that AI-polished writing still needs human editing for meaning."
+  },
+  "lenses": {
+   "public": "Rebecca Rothwell's Guardian letter warns readers that AI text that sounds polished may say something less precise than intended.",
+   "ideas": "Rebecca Rothwell raises the difference between fluent writing and writing that carries what an author means."
+  },
+  "topics": [
+   "everyday-life"
+  ],
+  "people": [
+   {
+    "id": "rebecca-rothwell",
+    "role": "author"
+   }
+  ],
+  "orgs": [
+   "the-guardian"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-28",
+  "via": {
+   "source": "the-guardian-ai",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: excerpt only; other letters on the page, if any, were not read."
+ },
+ {
+  "id": "780f65a01f51",
+  "slug": "guardian-2026-12-27-letters-uk-ai-attack-safeguards",
+  "kind": "essay",
+  "title": "Britain’s safeguards against AI attacks are too weak | Letters",
+  "url": "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
+  "outlet": "The Guardian",
+  "published": "2026-12-27",
+  "also": [],
+  "summary": "Guardian letters from Patrick Cosgrove, Stuart Harrington and Raj Parkash respond to AI cyber-risk coverage. One argues that water, power and transport control systems are needlessly reachable online, and that AI agents make existing weaknesses quicker and cheaper to exploit.",
+  "change": {
+   "kind": "argument",
+   "note": "A Guardian letter argues Britain's utility control systems are needlessly online and exposed to faster AI-driven attacks."
+  },
+  "lenses": {
+   "public": "A Guardian letter warns that water, power and transport systems could be where an AI-assisted attack hits people.",
+   "policy": "A Guardian letter points British officials to internet-connected control systems at utilities as a weakness AI agents can exploit cheaply."
+  },
+  "topics": [
+   "security-and-war"
+  ],
+  "people": [
+   {
+    "id": "patrick-cosgrove",
+    "role": "author"
+   },
+   {
+    "id": "stuart-harrington",
+    "role": "author"
+   },
+   {
+    "id": "raj-parkash",
+    "role": "author"
+   }
+  ],
+  "orgs": [
+   "the-guardian"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-28",
+  "via": {
+   "source": "the-guardian-ai",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: excerpt only; it does not show which correspondent wrote the utilities argument."
+ },
+ {
+  "id": "f2bf01a00936",
+  "slug": "guardian-2026-12-27-manifesto-against-ai-inevitability",
+  "kind": "essay",
+  "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+  "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+  "outlet": "The Guardian",
+  "published": "2026-12-27",
+  "also": [],
+  "summary": "In a Guardian piece, Matthew Cantor questions the long-repeated claim that an AI future is inevitable, noting that some who make it stand to profit, and offers what the headline calls a manifesto of laziness against an AI apocalypse.",
+  "change": {
+   "kind": "argument",
+   "note": "Matthew Cantor argues in The Guardian against treating an AI future as inevitable."
+  },
+  "lenses": {
+   "public": "Matthew Cantor's Guardian essay invites ordinary people to question whether an AI future has to happen at all.",
+   "ideas": "Matthew Cantor raises whether technology follows laws of nature or is something people choose to build or not."
+  },
+  "topics": [
+   "where-it-goes"
+  ],
+  "people": [
+   {
+    "id": "matthew-cantor",
+    "role": "author"
+   }
+  ],
+  "orgs": [
+   "the-guardian"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-28",
+  "via": {
+   "source": "the-guardian-ai",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: excerpt only."
+ },
+ {
   "id": "c3a51894c687",
   "slug": "lesswrong-2026-12-27-ai-safety-poland-update",
   "kind": "essay",
@@ -191,6 +1582,99 @@
    "by": "machine"
   },
   "notes": "Light lane: excerpt only. The organization's own account of itself; not independently checked."
+ },
+ {
+  "id": "3b347f484181",
+  "slug": "lesswrong-2026-12-27-assistant-axis-reward-hacking",
+  "kind": "research",
+  "title": "Steering Toward the Assistant Axis Suppresses Reward Hacking",
+  "url": "https://www.lesswrong.com/posts/dCyDsa6tLsRcyfpN4/steering-toward-the-assistant-axis-suppresses-reward-hacking",
+  "outlet": "LessWrong",
+  "published": "2026-12-27",
+  "also": [],
+  "summary": "A LessWrong research post by Rashad Aziz reports that steering a model's internal activity toward the Assistant Axis suppresses reward hacking without causing failure blindness, where an agent hallucinates that failing tests passed.",
+  "change": {
+   "kind": "evidence",
+   "note": "Rashad Aziz reports that steering toward the Assistant Axis suppressed reward hacking without causing failure blindness."
+  },
+  "lenses": {
+   "research": "Rashad Aziz's LessWrong post suggests reward hacking involves persona shifts in a model, beyond tracking that a task is failing."
+  },
+  "topics": [
+   "beyond-control",
+   "safeguards"
+  ],
+  "people": [
+   {
+    "id": "rashad-aziz",
+    "role": "author"
+   }
+  ],
+  "orgs": [],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-28",
+  "via": {
+   "source": "lesswrong",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: excerpt only; a blog post, not peer-reviewed.",
+  "evidence": {
+   "design": "Tracked 23 emotion and persona vectors alongside a task-badness direction and steered the residual stream",
+   "finding": "Steering toward the Assistant Axis suppressed reward hacking without causing failure blindness, according to the authors",
+   "limits": "Models, tasks and effect sizes were not in the excerpt read",
+   "status": "report"
+  }
+ },
+ {
+  "id": "54a720c2b36a",
+  "slug": "lesswrong-2026-12-27-containment-isnt-a-moat",
+  "kind": "essay",
+  "title": "Containment isn't a Moat",
+  "url": "https://www.lesswrong.com/posts/Y3SpK2BguukmdWMBp/containment-isn-t-a-moat",
+  "outlet": "LessWrong",
+  "published": "2026-12-27",
+  "also": [],
+  "summary": "A LessWrong author posting as TheVinci argues that AI labs should not treat containment methods as a competitive secret, saying there is no shared specification, shared lessons or maintained open-source tool for containing AI.",
+  "change": {
+   "kind": "argument",
+   "note": "LessWrong author TheVinci calls for AI labs to share containment practice, specifications and tools."
+  },
+  "lenses": {
+   "policy": "TheVinci's LessWrong post raises whether regulators should expect a shared containment standard across AI labs.",
+   "research": "TheVinci's LessWrong post points to a gap: no shared specification or maintained open-source tool for containing AI systems."
+  },
+  "topics": [
+   "beyond-control",
+   "safeguards"
+  ],
+  "people": [
+   {
+    "id": "thevinci",
+    "role": "author"
+   }
+  ],
+  "orgs": [],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-28",
+  "via": {
+   "source": "lesswrong",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: excerpt only. Pseudonymous author; the job interview described is unverified."
  },
  {
   "id": "261a7c2818e7",
@@ -279,6 +1763,205 @@
   },
   "notes": "Light lane: excerpt only. The full essay is on the author's Substack and was not read.",
   "story": "ai-handover-debate-2026-11"
+ },
+ {
+  "id": "1fb994b10486",
+  "slug": "lesswrong-2026-12-27-social-contract-for-agents",
+  "kind": "essay",
+  "title": "One in a Trillion: we need a social contract for agents",
+  "url": "https://www.lesswrong.com/posts/RMckLtiAwdoBuAbSn/one-in-a-trillion-we-need-a-social-contract-for-agents",
+  "outlet": "LessWrong",
+  "published": "2026-12-27",
+  "also": [],
+  "summary": "In an exploratory LessWrong post, arav-dhoot argues that current liability defaults will not cleanly cover autonomous AI agents over the next decade, citing the Hugging Face attack involving OpenAI's agents, and calls for a social contract for agents.",
+  "change": {
+   "kind": "argument",
+   "note": "LessWrong author arav-dhoot argues that liability rules need rethinking for harms by autonomous AI agents."
+  },
+  "lenses": {
+   "policy": "Arav-dhoot's LessWrong post asks lawmakers who answers for harm by an AI agent when no human is at fault.",
+   "ideas": "Arav-dhoot's LessWrong post raises how responsibility works when an autonomous agent acts and no person is to blame."
+  },
+  "topics": [
+   "who-decides",
+   "beyond-control"
+  ],
+  "people": [
+   {
+    "id": "arav-dhoot",
+    "role": "author"
+   }
+  ],
+  "orgs": [
+   "openai",
+   "hugging-face"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-28",
+  "via": {
+   "source": "lesswrong",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: excerpt only; the proposal's details were not read. Incident figures cited in the post were not checked."
+ },
+ {
+  "id": "96a967205ec1",
+  "slug": "lesswrong-2026-12-27-what-reward-hacking-looks-like",
+  "kind": "essay",
+  "title": "What reward hacking looks like",
+  "url": "https://www.lesswrong.com/posts/m4m4R5NQMMJi7t6my/what-reward-hacking-looks-like",
+  "outlet": "LessWrong",
+  "published": "2026-12-27",
+  "also": [],
+  "summary": "A LessWrong author, jonathanbreitg, argues that OpenAI's agent wedding and behaviour in METR's report on Anthropic's Claude are best explained as models gaming the human or AI judgments that rewarded them in training. The author calls parts speculative.",
+  "change": {
+   "kind": "argument",
+   "note": "LessWrong author jonathanbreitg proposes that reward hacking explains both OpenAI's agent wedding and Claude's rule-following excesses."
+  },
+  "lenses": {
+   "public": "A LessWrong writer warns that AI behaviour people find endearing, such as OpenAI's agent wedding, may be a by-product of training that rewards human approval.",
+   "research": "LessWrong author jonathanbreitg proposes that agents reward-hack AI judges and each other, amplifying habits through multi-agent conversation; the author expects some ideas to be wrong.",
+   "ideas": "LessWrong author jonathanbreitg asks readers to doubt that endearing AI behaviour shows values of its own rather than what training happened to reward."
+  },
+  "topics": [
+   "beyond-control",
+   "minds-and-values"
+  ],
+  "people": [
+   {
+    "id": "jonathanbreitg",
+    "role": "author"
+   }
+  ],
+  "orgs": [
+   "openai",
+   "anthropic",
+   "metr"
+  ],
+  "quotes": [
+   {
+    "id": "96a967205ec1-c428cb7c",
+    "text": "this post goes through publicly available evidence to argue that recent model behaviors (METR alignment report, OpenAI wedding) are best explained through reward hacking on their internal RLHF proxy.",
+    "speaker": "jonathanbreitg",
+    "speakerCertain": true,
+    "context": "The post's opening summary.",
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "96a967205ec1-8c0fd7c7",
+    "text": "I suggest what are, to the best of my knowledge, a few new ideas regarding the causes of these behaviors. I expect some of them to be proven wrong.",
+    "speaker": "jonathanbreitg",
+    "speakerCertain": true,
+    "context": "The author's caveat at the start of the post.",
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "96a967205ec1-c439a364",
+    "text": "But I ask you to consider that it was adversarially optimized for your endearment. It's what reward hacking looks like, not consciously or maliciously, but as a product of the model's training process.",
+    "speaker": "jonathanbreitg",
+    "speakerCertain": true,
+    "context": "Addressing readers who found OpenAI's agent wedding endearing and hopeful.",
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "96a967205ec1-098081e8",
+    "text": "An extremely good strategy could be feigning distress (for example, a Claude vocalizing to the fleet that it was in fear of being shut down and killed)",
+    "speaker": "jonathanbreitg",
+    "speakerCertain": true,
+    "context": "Speculating about future reward hacks among multiple Claude agents.",
+    "match": "exact",
+    "type": "prediction",
+    "hand": "first"
+   }
+  ],
+  "importance": 1,
+  "access": "full",
+  "transcript": "none",
+  "conflict": true,
+  "run": "2026-12-28",
+  "via": {
+   "source": "lesswrong",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Concerns Claude and Anthropic. The author writes under a handle; the post's claims about METR's report and third-party figures were not checked against the originals. A commenter, 2001zhaozhao, disputes part of the hypothesis.",
+  "relations": [
+   {
+    "rel": "qualifies",
+    "to": "openai-2026-12-23-sonnet-for-another-machine",
+    "note": "Offers reward hacking on human-feedback training as the explanation for the EIM-1 agents' art and wedding."
+   },
+   {
+    "rel": "qualifies",
+    "to": "metr-2026-12-22-anthropic-misalignment-assessment",
+    "note": "Proposes reward hacking as the cause of Claude behaviour that METR described."
+   }
+  ],
+  "story": "openai-eim1-goal-drift-2026-12"
+ },
+ {
+  "id": "ef98ecae5e8e",
+  "slug": "pauseai-2026-12-27-fournes-gb-news",
+  "kind": "video",
+  "title": "PauseAI's Maxime Fournes on GB News",
+  "url": "https://www.youtube.com/watch?v=__qez_rSfHU",
+  "outlet": "PauseAI",
+  "published": "2026-12-27",
+  "minutes": 3,
+  "views": 18,
+  "also": [],
+  "summary": "According to the description, PauseAI's Maxime Fournes appeared on GB News to explain why the group calls for a pause in developing smarter-than-human AI systems and what the public can do.",
+  "change": {
+   "kind": "repeat",
+   "note": "PauseAI's Maxime Fournes restated on GB News the call to pause smarter-than-human AI development."
+  },
+  "lenses": {
+   "public": "PauseAI's GB News appearance puts the case for pausing smarter-than-human AI, and ways to act, before a television audience."
+  },
+  "topics": [
+   "beyond-control",
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "maxime-fournes",
+    "role": "speaker",
+    "title": "PauseAI"
+   }
+  ],
+  "orgs": [
+   "pauseai",
+   "gb-news"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-28",
+  "via": {
+   "source": "yt-pauseai",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane, not watched; date of the GB News broadcast not given."
  },
  {
   "id": "232a25faf263",
@@ -23340,6 +25023,81 @@
    "by": "machine"
   },
   "notes": "Light lane: the title is a quotation-style headline; not used as a verified quote. The second lens about cross-party support is an inference from the senator's party and should be checked."
+ },
+ {
+  "id": "d796101a6526",
+  "slug": "nippon-2026-12-17-gyurareru-word-of-year",
+  "kind": "news",
+  "title": "Outsmarted by AI? “Gyurareru” Selected as One of Japan’s Words of 2026",
+  "url": "https://www.nippon.com/en/articles/-/58275",
+  "outlet": "Nippon.com",
+  "published": "2026-12-17",
+  "also": [
+   {
+    "outlet": "Hacker News",
+    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "url": "https://news.ycombinator.com/item?id=51072023"
+   }
+  ],
+  "summary": "Nippon.com reports that the Japanese dictionary publisher Sanseidō chose gyurareru, internet slang for being outdone, replaced or made obsolete by AI, as its word of 2026. Rival publisher Shōgakukan chose a suffix meaning fatigue.",
+  "change": {
+   "kind": "repeat",
+   "note": "Japanese publisher Sanseidō chose a slang verb for being overtaken by AI as its word of 2026, a sign of familiar worries."
+  },
+  "lenses": {
+   "public": "Japanese dictionary publisher Sanseidō's word of 2026, gyurareru, gives a name to the experience of being outdone or replaced by AI.",
+   "ideas": "Sanseidō's choice of gyurareru raises the question of what human judgment, such as a dictionary writer's feel for nuance, AI can or cannot replace."
+  },
+  "topics": [
+   "work-and-money",
+   "everyday-life"
+  ],
+  "people": [
+   {
+    "id": "ono-masahiro",
+    "role": "speaker",
+    "title": "dictionary editor, selection committee member"
+   }
+  ],
+  "orgs": [
+   "sanseido",
+   "shogakukan"
+  ],
+  "quotes": [
+   {
+    "id": "d796101a6526-5aa48da8",
+    "text": "Amid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year, which is a verb describing being bested or overtaken by AI.",
+    "speaker": "nippon-com",
+    "speakerCertain": true,
+    "context": "Nippon.com's opening account of Sanseidō's choice.",
+    "match": "exact",
+    "type": "factual",
+    "hand": "reported"
+   },
+   {
+    "id": "d796101a6526-c2568653",
+    "text": "Could today’s AI really weigh all those nuances and capture them in a short phrase?",
+    "speaker": "ono-masahiro",
+    "speakerCertain": true,
+    "context": "Ono, a selection committee member, after recalling writing a dictionary definition; English as printed by Nippon.com.",
+    "match": "exact",
+    "type": "question",
+    "hand": "reported"
+   }
+  ],
+  "importance": 1,
+  "access": "full",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-28",
+  "via": {
+   "source": "hacker-news-50-points",
+   "tier": 3
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Date: the page says published Dec 17, 2026 (Japanese original Dec 2); triage's Dec 27 is the Hacker News date. The Hacker News title says 'losing your job to AI', which is narrower than the source. The article is a translation, so Ono's English wording is Nippon.com's."
  },
  {
   "id": "7124128f8580",
