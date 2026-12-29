@@ -1,5 +1,76 @@
 [
  {
+  "id": "02f8f5f061fc",
+  "slug": "lesswrong-2026-12-29-model-self-reports-about-wants",
+  "kind": "research",
+  "title": "Can we trust what language models say about their wants?",
+  "url": "https://www.lesswrong.com/posts/kH4uZhCFbwrFvgnQg/can-we-trust-what-language-models-say-about-their-wants",
+  "outlet": "LessWrong",
+  "published": "2026-12-29",
+  "also": [],
+  "summary": "Pranav Viswanath steered the open model Gemma-3-27B internally and compared which task it said it preferred with which it carried out. Both mostly moved together, which Viswanath reads as early evidence of one shared internal state, not yet fully isolated.",
+  "change": {
+   "kind": "evidence",
+   "note": "In Pranav Viswanath's test of one open model, internal steering usually flipped both the task it said it preferred and the task it did."
+  },
+  "lenses": {
+   "public": "In one small experiment, what an AI model said it wanted to do and what it then did moved together when researchers could change it from inside.",
+   "research": "Pranav Viswanath's steering test on Gemma-3-27B suggests stated and acted task preferences share a source; the mechanism has not been traced.",
+   "ideas": "Pranav Viswanath's test bears on whether an AI model's own account can be trusted when people ask about its welfare."
+  },
+  "topics": [
+   "minds-and-values"
+  ],
+  "people": [
+   {
+    "id": "pranav-viswanath",
+    "role": "author"
+   }
+  ],
+  "orgs": [],
+  "quotes": [
+   {
+    "id": "02f8f5f061fc-235b98ba",
+    "text": "This flipped both its stated choice and actual task choice over 80% of the time, compared to <10% for a random push.",
+    "speaker": "pranav-viswanath",
+    "speakerCertain": true,
+    "context": "On steering Gemma-3-27B along a 'preference axis' from earlier work.",
+    "match": "exact",
+    "type": "finding",
+    "hand": "first"
+   },
+   {
+    "id": "02f8f5f061fc-9b5c032e",
+    "text": "The fact that preference steering strongly moves both the words and actions is early evidence that there is a single coherent internal state driving the model",
+    "speaker": "pranav-viswanath",
+    "speakerCertain": true,
+    "context": "On what the result could mean for measuring a model's welfare.",
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   }
+  ],
+  "importance": 2,
+  "access": "full",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-29",
+  "via": {
+   "source": "lesswrong",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Not peer-reviewed; a short LessWrong post. Reread in full after first being entered from the excerpt.",
+  "evidence": {
+   "design": "Gemma-3-27B chose between pairs of tasks; the stated preference and the task actually executed were recorded, then compared again under internal steering across 150 task-choice prompt sets.",
+   "finding": "Steering against the model's pick flipped both stated and actual choice over 80% of the time, against under 10% for a random push.",
+   "limits": "One model. The author says the state has not been fully isolated. Work done in a personal capacity, with ongoing updates.",
+   "status": "report"
+  }
+ },
+ {
   "id": "1b3ea0f06b20",
   "slug": "lesswrong-2026-12-29-what-other-labs-incidents",
   "kind": "essay",
@@ -96,56 +167,6 @@
    "by": "machine"
   },
   "notes": "Light lane: written from the feed excerpt only, which breaks off before the main conclusion. Company-law claims are the author's and unchecked."
- },
- {
-  "id": "02f8f5f061fc",
-  "slug": "lesswrong-2026-12-29-model-self-reports-about-wants",
-  "kind": "research",
-  "title": "Can we trust what language models say about their wants?",
-  "url": "https://www.lesswrong.com/posts/kH4uZhCFbwrFvgnQg/can-we-trust-what-language-models-say-about-their-wants",
-  "outlet": "LessWrong",
-  "published": "2026-12-29",
-  "also": [],
-  "summary": "According to the post's summary, Pranav Viswanath tested whether Gemma-3-27B's stated task preferences match the tasks it actually carries out. Steering the model internally flipped both the stated and the actual choice over 80% of the time.",
-  "change": {
-   "kind": "evidence",
-   "note": "Pranav Viswanath reports that one internal adjustment to Gemma-3-27B shifted both what the model said it preferred and what it did."
-  },
-  "lenses": {
-   "public": "Pranav Viswanath tested whether an AI model's statements about what it wants match what it does, using one openly available model.",
-   "research": "Pranav Viswanath's steering experiment suggests stated and acted preferences in Gemma-3-27B share an internal source, which bears on trusting self-reports.",
-   "ideas": "Pranav Viswanath's work bears on whether anyone can rely on an AI model's own account when asking about its welfare."
-  },
-  "topics": [
-   "minds-and-values"
-  ],
-  "people": [
-   {
-    "id": "pranav-viswanath",
-    "role": "author"
-   }
-  ],
-  "orgs": [],
-  "quotes": [],
-  "importance": 1,
-  "access": "excerpt",
-  "transcript": "none",
-  "conflict": false,
-  "run": "2026-12-29",
-  "via": {
-   "source": "lesswrong",
-   "tier": 1
-  },
-  "review": {
-   "by": "machine"
-  },
-  "notes": "Light lane: written from the feed excerpt only. The excerpt drops the comparison after 'compared to', so the 80% figure has no stated baseline. Not peer-reviewed.",
-  "evidence": {
-   "design": "Gemma-3-27B was given pairs of tasks; stated preference and executed task were recorded, then compared again under internal steering along a 'preference axis'.",
-   "finding": "Steering flipped both the stated choice and the actual task choice over 80% of the time, according to the post's summary.",
-   "limits": "One model is named. The excerpt breaks off before giving the comparison baseline; the author lists other models as future work.",
-   "status": "report"
-  }
  },
  {
   "id": "f497cc008265",
@@ -498,52 +519,6 @@
   "story": "nvidia-huang-megaspeed-spy-2026-11"
  },
  {
-  "id": "56bbb72aef67",
-  "slug": "bleepingcomputer-2026-12-28-mistral-discloses-breach",
-  "kind": "news",
-  "title": "Mistral AI discloses breach, asks users to rotate credentials",
-  "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
-  "outlet": "BleepingComputer",
-  "published": "2026-12-28",
-  "also": [
-   {
-    "outlet": "Hacker News",
-    "title": "Mistral AI discloses breach, asks users to rotate credentials",
-    "url": "https://news.ycombinator.com/item?id=51091536"
-   }
-  ],
-  "summary": "According to the headline, BleepingComputer reports that Mistral AI disclosed a breach and asked users to change their credentials. The article itself was not read.",
-  "change": {
-   "kind": "evidence",
-   "note": "BleepingComputer reports that Mistral AI disclosed a security breach and asked users to rotate credentials."
-  },
-  "lenses": {
-   "public": "BleepingComputer reports a breach at Mistral AI; affected users are asked to replace passwords or access keys."
-  },
-  "topics": [
-   "security-and-war",
-   "safeguards"
-  ],
-  "people": [],
-  "orgs": [
-   "mistral"
-  ],
-  "quotes": [],
-  "importance": 2,
-  "access": "excerpt",
-  "transcript": "none",
-  "conflict": false,
-  "run": "2026-12-29",
-  "via": {
-   "source": "hacker-news-50-points",
-   "tier": 3
-  },
-  "review": {
-   "by": "machine"
-  },
-  "notes": "Headline only, no excerpt. The URL suggests Vibe sandbox users are the ones affected; scope, cause and date of the breach unchecked. Date is that of the Hacker News submission."
- },
- {
   "id": "6888ba84126b",
   "slug": "guardian-2026-12-28-singapore-charges-megaspeed-nvidia",
   "kind": "news",
@@ -575,8 +550,8 @@
   ],
   "summary": "The Guardian reports that Singapore charged Megaspeed, a firm under US investigation for allegedly helping smuggle advanced Nvidia AI chips to China. Politico's Associated Press report says police described two charges over the transfer of 576 servers to another Singapore firm.",
   "change": {
-   "kind": "decision",
-   "note": "Singapore brought criminal charges against Megaspeed in a case the Guardian links to alleged smuggling of Nvidia AI chips to China."
+   "kind": "repeat",
+   "note": "The Guardian and others repeat the news that Singapore has charged Megaspeed, already reported by BBC News."
   },
   "lenses": {
    "public": "Singapore is taking Megaspeed to court in a case tied to Nvidia AI chips; the charges are allegations that no court has yet ruled on.",
@@ -1188,6 +1163,64 @@
    "by": "machine"
   },
   "notes": "Excerpt only, cut off. The mid-2027 date is the author's own forecast."
+ },
+ {
+  "id": "56bbb72aef67",
+  "slug": "bleepingcomputer-2026-12-28-mistral-discloses-breach",
+  "kind": "news",
+  "title": "Mistral AI discloses breach, asks users to rotate credentials",
+  "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+  "outlet": "BleepingComputer",
+  "published": "2026-12-28",
+  "also": [
+   {
+    "outlet": "Hacker News",
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "url": "https://news.ycombinator.com/item?id=51091536"
+   }
+  ],
+  "summary": "BleepingComputer reports that an unidentified attacker accessed a limited number of Mistral's Vibe sandboxes created on November 3 and 4. Mistral says it cannot confirm what was copied, which may include source code and session history, and asks customers to rotate credentials.",
+  "change": {
+   "kind": "evidence",
+   "note": "Mistral told customers an unidentified attacker got into some of its Vibe coding sandboxes in early November, BleepingComputer reports."
+  },
+  "lenses": {
+   "public": "Some users of Mistral's Vibe tool are asked to replace any passwords or access keys they had stored there.",
+   "policy": "Mistral began emailing affected customers on December 24 about an intrusion into sandboxes created in early November, and has not said how many were affected."
+  },
+  "topics": [
+   "security-and-war",
+   "safeguards"
+  ],
+  "people": [],
+  "orgs": [
+   "mistral"
+  ],
+  "quotes": [
+   {
+    "id": "56bbb72aef67-e8a1171d",
+    "text": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November.",
+    "speaker": "bleepingcomputer",
+    "speakerCertain": true,
+    "context": "BleepingComputer's own account of the disclosure.",
+    "match": "exact",
+    "type": "factual",
+    "hand": "first"
+   }
+  ],
+  "importance": 1,
+  "access": "full",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2026-12-29",
+  "via": {
+   "source": "hacker-news-50-points",
+   "tier": 3
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Mistral's statements are as BleepingComputer reports them. No attribution of the attack and no customer count given."
  },
  {
   "id": "49c3f658a631",
