@@ -106,6 +106,11 @@ returns a summary, not the page. Don't download anything except page text and ca
   "transcript": "official | auto | stt | none",
   "access": "full | partial | abstract | excerpt",
   "conflict": false,                       // true when the entry is about Anthropic or Claude (Claude wrote it; the editor reviews)
+  "allegation": "who alleges what about whom", // ONLY for wrongdoing nobody official has established (a post, a rumour,
+                                           // one person's claim): the entry is then held for a person, not published.
+                                           // Not for charges, lawsuits or regulators' findings, reported as such.
+  "fullTextTried": "why",                  // ONLY for a decision or finding whose source you tried and couldn't read
+  "newBecause": "what is new",             // ONLY for a decision in a story that already has an earlier decision
   "notes": "what you could not settle, what a person should check"
 }
 ```

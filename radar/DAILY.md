@@ -26,6 +26,8 @@ Read the candidate list; `RUN/candidates.jsonl` has each item's excerpt. Decide 
 - **deep**: worth reading in full and quoting. A major event, a new finding, a long interview with someone who shapes the
   field, a law or official decision, a widely watched explainer. Usually 3–10 a day. Include the strongest skeptical
   voice when there is one.
+- **New research is always deep** (a new finding, experiment or measurement), even a short post: a light entry can't
+  appear under "What changed".
 - **light**: relevant, but an entry from its description is enough. Usually 10–30 a day.
 - **skip**: not about AI safety, control, governance, work or rights; product demos; reruns; duplicates of an entry the
   Base already has. A video's length shows in the list (`3m`): one-minute Shorts and clips cut from a longer programme
@@ -81,6 +83,13 @@ you can fix entry files first, and `bash /Users/rado/code/ctrlai-com-radar/scrip
 ```bash
 bash /Users/rado/code/ctrlai-com-radar/scripts/radar/rt.sh finish RUN
 ```
+**The check before publishing** (`scripts/radar/gate.ts`) comes first. `FIX:` lines stop `finish`: for a skimmed
+decision or finding, fetch the source, rewrite the entry from the full text, or set `"fullTextTried"` to why it can't
+be read; for a second decision in a story, set `change.kind` to `repeat`, or `"newBecause"` to what is new. Never
+write either field just to get past the check. `HELD:` lines are unproven allegations moved to `RUN/held/`: the rest
+publishes. Copy them into REPORT.md under `## Held for you` and say how many in the summary. **Never run `release`, set
+`approved`, or move a held file back**: only Rado decides that.
+
 It checks every quotation (against both transcripts when there are two), rebuilds the Base, runs the type check and all
 tests, saves the full texts to the private archive (`/Users/rado/code/ctrlai-archive`), and pushes to `main`; Vercel
 deploys in about a minute. It times the day's recorded quotations, word by word, for the site's play buttons

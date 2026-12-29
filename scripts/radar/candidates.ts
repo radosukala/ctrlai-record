@@ -17,6 +17,9 @@ const done = new Set<string>();
 for (const r of readdirSync(RADAR_DOCS).filter(d => existsSync(join(RADAR_DOCS, d, 'items.jsonl')))) {
   const entries = join(RADAR_DOCS, r, 'entries');
   if (existsSync(entries)) for (const f of readdirSync(entries)) done.add(f.split('.')[0]);
+  // Held for a person (scripts/radar/gate.ts): written, so not offered again.
+  const held = join(RADAR_DOCS, r, 'held');
+  if (existsSync(held)) for (const f of readdirSync(held)) done.add(f.split('.')[0]);
   const skipped = join(RADAR_DOCS, r, 'skipped.txt');
   // One skip per line: the id, then (from Oct 14 2026) a few words on why.
   if (existsSync(skipped)) for (const line of readFileSync(skipped, 'utf8').split('\n')) { const id = line.trim().split(/\s+/)[0]; if (id) done.add(id); }

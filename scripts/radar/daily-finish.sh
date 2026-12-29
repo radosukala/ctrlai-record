@@ -10,6 +10,9 @@ RADAR_DOCS="$(npx tsx -e "import { RADAR_DOCS } from './scripts/radar/paths'; co
 DIR="$RADAR_DOCS/$RUN"
 ARCHIVE_DIR="$(npx tsx -e "import { ARCHIVE_DIR } from './scripts/radar/paths'; console.log(ARCHIVE_DIR)")"
 shopt -s nullglob
+echo "== Before publishing"
+# Holds unproven allegations for a person, and stops on a skimmed change or a likely repeat (scripts/radar/gate.ts).
+npx tsx scripts/radar/gate.ts "$DIR" "$RUN" || { echo "STOP: deal with each FIX line above in the run's entry files, then run this again"; exit 1; }
 ENTRIES=("$DIR"/entries/*.json)
 if [ ${#ENTRIES[@]} -eq 0 ]; then echo "No entries in $DIR/entries: nothing to publish."; exit 0; fi
 

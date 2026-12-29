@@ -14,6 +14,7 @@
 #   db "SELECT …"          one read-only question to the record's database
 #   compose-dry            build the Base in memory and list problems, writing nothing
 #   finish RUN             check, build, test, archive and publish (the run's last step)
+#   release RUN ID         publish a held entry at the next finish; only when a person says so (see scripts/radar/gate.ts)
 #
 # RUN is a date (2026-10-15). Paths are checked, so a prompt-injected argument cannot write outside the run folders.
 set -euo pipefail
@@ -56,5 +57,6 @@ case "$tool" in
   db)          NODE_NO_WARNINGS=1 npx tsx scripts/radar/query.ts "${1:-}" ;;
   compose-dry) npx tsx scripts/radar/compose.ts --dry ;;
   finish)      run_dir "${1:-}" >/dev/null; bash scripts/radar/daily-finish.sh "$1" ;;
+  release)     [[ "${2:-}" =~ ^[0-9a-f]{12}$ ]] || die "release needs RUN and a 12-character id"; npx tsx scripts/radar/gate.ts --release "$(run_dir "${1:-}")" "$2" ;;
   *)           sed -n '2,/^# RUN is a date/p' "$0" | sed 's/^# \{0,1\}//' ; [ -z "$tool" ] || die "unknown tool '$tool'" ;;
 esac

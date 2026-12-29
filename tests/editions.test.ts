@@ -25,6 +25,13 @@ test('there is a day edition for every daily run, and the front page reads the n
   assert.ok(MONTHS.includes(LATEST_DAY_RUN.slice(0, 7)));
 });
 
+test('a day with no change read in full never claims there was none at all', () => {
+  for (const d of DAYS) {
+    const ed = dayEdition(d)!;
+    if (!ed.written && !ed.changes.length) assert.match(ed.line, /read in full/, `${d}: the headline claims more than we read`);
+  }
+});
+
 test('a day edition is exactly its run; a week, the seven days up to the newest entry; a month, the entries published in it', () => {
   for (const d of DAYS) assert.deepEqual(dayEdition(d)!.entries.map(e => e.slug).sort(), ENTRIES.filter(e => e.run === d).map(e => e.slug).sort());
   assert.equal(weekEdition().entries.length, WEEK.length);
