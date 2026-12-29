@@ -205,7 +205,7 @@ export function spanLabel(from: string, to: string) {
 function lineFor(horizon: Horizon, key: string, changes: Pick[], month?: string): { line: string; written: boolean } {
   if (LINES[key]) return { line: LINES[key], written: true };
   if (horizon === 'day') {
-    return { line: changes[0]?.e.change?.note ?? 'No decisions, new evidence or commitments in this run: only arguments and familiar ground.', written: false };
+    return { line: changes[0]?.e.change?.note ?? 'Nothing we read in full in this run was a decision, new evidence, a correction or a commitment.', written: false };
   }
   if (horizon === 'week') return { line: `${NUMBER[changes.length] ?? changes.length} ${changes.length === 1 ? 'thing' : 'things'} that changed in AI safety and control this week`, written: false };
   return { line: `What changed in AI safety and control in ${monthName(month!)}`, written: false };

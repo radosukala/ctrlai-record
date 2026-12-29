@@ -115,7 +115,7 @@ function Changes({ ed, id }: { ed: Edition; id: string }) {
             </article>
           ))}
         </div>
-      ) : <p className="ed-empty">Nothing we read {w.when} was a decision, new evidence, a correction or a commitment. Everything is listed under “Everything else”.</p>}
+      ) : <p className="ed-empty">Nothing we read in full {w.when} was a decision, new evidence, a correction or a commitment. Everything is listed under “Everything else”.</p>}
     </section>
   );
 }
