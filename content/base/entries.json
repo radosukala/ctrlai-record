@@ -1,5 +1,160 @@
 [
  {
+  "id": "8bffd17934f2",
+  "slug": "lesswrong-2027-01-01-forecasting-misalignment-from-training-data",
+  "kind": "research",
+  "title": "Alignment steering via data selection",
+  "url": "https://www.lesswrong.com/posts/d3MCGobjvchgwAMxe/alignment-steering-via-data-selection",
+  "outlet": "LessWrong",
+  "published": "2027-01-01",
+  "also": [],
+  "summary": "A LessWrong author, Skye, writing with Claude (Opus 5.5), reports that model gradients can forecast which training posts push two small models toward misaligned answers. Removing the highest-ranked posts gave mixed results.",
+  "change": {
+   "kind": "evidence",
+   "note": "Skye and Claude tested a gradient method that ranks 43K LessWrong posts by predicted effect on misaligned answers in two small models."
+  },
+  "lenses": {
+   "public": "Skye's small experiment suggests it may be possible to tell before training which texts would push an AI toward behaving badly.",
+   "research": "Skye reports that gradient forecasts ranked pretraining-style posts correctly on two 2–3B models, while removing flagged posts helped SmolLM3 more clearly than Qwen.",
+   "ideas": "Skye asks whether models should be able to raise concerns about what is removed from their training data, with humans keeping final approval."
+  },
+  "topics": [
+   "minds-and-values",
+   "beyond-control"
+  ],
+  "people": [
+   {
+    "id": "skye",
+    "role": "author"
+   }
+  ],
+  "orgs": [],
+  "quotes": [
+   {
+    "id": "8bffd17934f2-4e7251f1",
+    "text": "It is possible to predict, before training, the extent to which training data will push a model towards or away from misaligned behavior.",
+    "speaker": "skye",
+    "speakerCertain": true,
+    "context": "Opening summary of the post, which Claude (Opus 5.5) coauthored.",
+    "match": "exact",
+    "type": "finding",
+    "hand": "first"
+   },
+   {
+    "id": "8bffd17934f2-32e592d5",
+    "text": "Without oversight, filtering could systematically reduce the representation of topics such as model welfare, AI control, or rationality in pretraining corpora.",
+    "speaker": "skye",
+    "speakerCertain": true,
+    "context": "On the risk that the method is used to remove documents from training data.",
+    "match": "exact",
+    "type": "prediction",
+    "hand": "first"
+   },
+   {
+    "id": "8bffd17934f2-2ffedadb",
+    "text": "I favor a joint process in which models have an opportunity to assess and raise concerns about proposed data removals, with humans maintaining final approval.",
+    "speaker": "skye",
+    "speakerCertain": true,
+    "context": "Proposal for how decisions about filtering pretraining data should be made.",
+    "match": "exact",
+    "type": "proposal",
+    "hand": "first"
+   },
+   {
+    "id": "8bffd17934f2-cd8e14ae",
+    "text": "We don't yet know how this scales to full parameter fine-tuning, larger models, or chat-formatted SFT data.",
+    "speaker": "skye",
+    "speakerCertain": true,
+    "context": "Stating the limits of tests on two 2–3B models.",
+    "match": "exact",
+    "type": "account",
+    "hand": "first"
+   }
+  ],
+  "importance": 1,
+  "access": "full",
+  "transcript": "none",
+  "conflict": true,
+  "run": "2027-01-01",
+  "via": {
+   "source": "lesswrong",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Coauthored by Claude, so the editor should review. A blog post, not peer-reviewed; 'preprint' is the nearest status. The first-person 'I' in the quoted proposal is taken to be Skye. Figures were not visible in the saved text.",
+  "evidence": {
+   "design": "Gradient-based ranking of 43.5K LessWrong posts on Qwen3.5 2B and SmolLM3 3B, checked by continued pretraining on high-, mid- and low-forecast groups with three seeds",
+   "finding": "High-forecast groups beat low ones in all behaviour-model pairs; training on one behaviour's high group moved that behaviour by +26 points and the other 15 by +8.5 (Qwen) and +11.5 (SmolLM3)",
+   "limits": "Two 2–3B models with a rank-8 LoRA; measures multiple-choice answers, not agentic misalignment; removal results on Qwen were mostly training noise",
+   "status": "preprint"
+  }
+ },
+ {
+  "id": "95608bd5e2ae",
+  "slug": "axios-2026-12-31-virginia-cyber-emergency",
+  "kind": "news",
+  "title": "Virginia is the 5th state this month to declare a cyber emergency",
+  "url": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia",
+  "outlet": "Axios",
+  "published": "2026-12-31",
+  "also": [
+   {
+    "outlet": "NBC News",
+    "title": "Virginia’s governor declares state of emergency over cyber threats",
+    "url": "https://www.youtube.com/watch?v=dRF9dR-KqAk"
+   }
+  ],
+  "summary": "Axios and NBC News report that Virginia Governor Abigail Spanberger declared a state of emergency over cyber threats, the fifth state this month to do so. Axios's description cites Christmas attacks on state systems; NBC reports concern that AI is speeding up attacks.",
+  "change": {
+   "kind": "decision",
+   "note": "Virginia Governor Abigail Spanberger declared a cyber emergency; NBC News reports Virginia is the fifth state to do so this month."
+  },
+  "lenses": {
+   "public": "Axios reports that Christmas attacks in Virginia affected the social services department's CommonHelp benefits portal and eligibility system.",
+   "policy": "Axios reports Virginia's 45-day emergency order authorizes up to $12 million and activates the National Guard for cybersecurity operations."
+  },
+  "topics": [
+   "security-and-war",
+   "everyday-life"
+  ],
+  "people": [
+   {
+    "id": "abigail-spanberger",
+    "role": "subject",
+    "title": "Governor of Virginia"
+   },
+   {
+    "id": "allie-canal",
+    "role": "speaker",
+    "title": "NBC News reporter"
+   },
+   {
+    "id": "bradley-olson",
+    "role": "author"
+   }
+  ],
+  "orgs": [
+   "virginia-government"
+  ],
+  "quotes": [],
+  "importance": 2,
+  "access": "partial",
+  "transcript": "auto",
+  "conflict": false,
+  "run": "2027-01-01",
+  "via": {
+   "source": "axios",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "The Axios article was not read: order details (45 days, $12 million, National Guard, affected systems) come from the Axios feed excerpt. NBC captions are cut off at the end and roll-up duplicated, so no quotations. The order itself was not checked. Neither source read says the Virginia attacks were AI-driven.",
+  "story": "ai-cyberattack-disclosures-2026-11"
+ },
+ {
   "id": "c219d351f951",
   "slug": "chinatalk-2026-12-31-ai-in-2027-modeltalk",
   "kind": "podcast",
@@ -114,6 +269,1169 @@
   "notes": "Light lane: description only. The description's quoted word from Trump was not used as a quotation."
  },
  {
+  "id": "298c416670a2",
+  "slug": "forbes-2026-12-31-murkowski-urges-ai-regulation",
+  "kind": "video",
+  "title": "'I Think We're Sending A Really Concerning Message': Lisa Murkowski Urges Congress To Regulate AI",
+  "url": "https://www.youtube.com/watch?v=1xJl5T4GnWo",
+  "outlet": "Forbes Breaking News",
+  "published": "2026-12-31",
+  "minutes": 6,
+  "views": 4201,
+  "also": [],
+  "summary": "According to the title and description, Senator Lisa Murkowski, an Alaska Republican, spoke about AI regulation at a December Senate Appropriations Committee hearing and urged Congress to regulate AI.",
+  "change": {
+   "kind": "argument",
+   "note": "Republican Senator Lisa Murkowski urged Congress to regulate AI at a December Senate Appropriations hearing, Forbes Breaking News reports."
+  },
+  "lenses": {
+   "policy": "A Republican appropriator is pressing Congress to act on AI regulation."
+  },
+  "topics": [
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "lisa-murkowski",
+    "role": "speaker",
+    "title": "U.S. Senator (R-AK)"
+   }
+  ],
+  "orgs": [
+   "us-senate"
+  ],
+  "quotes": [],
+  "importance": 2,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2027-01-01",
+  "via": {
+   "source": "yt-forbes-breaking-news",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane, clip not watched. Story link assumes this is the December Senate Appropriations hearing with NIST's Arvind Raman; the description does not name the hearing.",
+  "story": "senate-appropriations-nist-ai-hearing-2026-12"
+ },
+ {
+  "id": "ff6621ebbc01",
+  "slug": "forbes-2026-12-31-tlaib-hyperscaler-debt",
+  "kind": "video",
+  "title": "'I'm Finding Parallels With The 2008 Financial Crisis': Tlaib Raises Alarms Over Hyperscaler Debt",
+  "url": "https://www.youtube.com/watch?v=4BLGCKNiLqc",
+  "outlet": "Forbes Breaking News",
+  "published": "2026-12-31",
+  "minutes": 5,
+  "views": 3250,
+  "also": [],
+  "summary": "According to the title and description, Representative Rashida Tlaib, a Michigan Democrat, raised concerns about AI hyperscalers’ debt at a House Financial Services Committee hearing, drawing parallels with the 2008 financial crisis.",
+  "change": {
+   "kind": "argument",
+   "note": "Representative Rashida Tlaib raised AI hyperscaler debt as a financial risk at a House Financial Services hearing."
+  },
+  "lenses": {
+   "public": "The question is whether borrowing to build AI could become a wider financial risk.",
+   "policy": "AI infrastructure debt is being raised in the House committee that oversees banks and financial markets."
+  },
+  "topics": [
+   "work-and-money"
+  ],
+  "people": [
+   {
+    "id": "rashida-tlaib",
+    "role": "speaker",
+    "title": "U.S. Representative (D-MI)"
+   }
+  ],
+  "orgs": [
+   "us-house"
+  ],
+  "quotes": [],
+  "importance": 2,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2027-01-01",
+  "via": {
+   "source": "yt-forbes-breaking-news",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane, clip not watched. The description says the hearing was before the recess and gives no date."
+ },
+ {
+  "id": "d4ba8511066d",
+  "slug": "github-2026-12-31-anthropic-employees-house-democrats-gifts",
+  "kind": "research",
+  "title": "Every new Democrat in the House has campaign money from people who work at Anthropic: 74 of 74",
+  "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+  "outlet": "GitHub",
+  "published": "2026-12-31",
+  "also": [
+   {
+    "outlet": "Hacker News",
+    "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+    "url": "https://news.ycombinator.com/item?id=51137223"
+   }
+  ],
+  "summary": "A GitHub analysis of federal filings reports that all 74 new House Democrats, and none of the 33 new Republicans, received gifts from people naming Anthropic as employer, totalling $1,419,827. The page says Claude read the filings.",
+  "change": {
+   "kind": "evidence",
+   "note": "A GitHub analysis counts campaign gifts from people listing Anthropic as employer to all 74 new House Democrats and no new Republicans."
+  },
+  "lenses": {
+   "public": "A GitHub analysis reports that people working at Anthropic gave money to every new House Democrat; these are legal personal gifts, not company money.",
+   "policy": "The incoming House Democrats who may vote on AI rules all received gifts from people listing Anthropic as employer, the analysis reports.",
+   "ideas": "Gifts by Anthropic employees raise the question of how much influence staff of one AI company should have on lawmakers who may regulate AI."
+  },
+  "topics": [
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "kevinnbass",
+    "role": "author"
+   }
+  ],
+  "orgs": [
+   "anthropic",
+   "us-house"
+  ],
+  "quotes": [
+   {
+    "id": "d4ba8511066d-9d3a79ae",
+    "text": "All 74 new Democrats have gifts from people who name Anthropic as their employer. None of the 33 new Republicans has one.",
+    "speaker": "kevinnbass",
+    "speakerCertain": true,
+    "context": "The page's headline count of members new to the House, from filings up to November 23, 2026.",
+    "match": "exact",
+    "type": "finding",
+    "hand": "first"
+   },
+   {
+    "id": "d4ba8511066d-8e6850ec",
+    "text": "Nothing in the report ties the gifts to the bill.",
+    "speaker": "kevinnbass",
+    "speakerCertain": true,
+    "context": "After noting that Rep. Sara Jacobs co-published a draft AI safety bill.",
+    "match": "exact",
+    "type": "factual",
+    "hand": "first"
+   },
+   {
+    "id": "d4ba8511066d-064b604b",
+    "text": "The filings were read by Claude, an AI model made by Anthropic, the company that this page is about.",
+    "speaker": "kevinnbass",
+    "speakerCertain": true,
+    "context": "The page's disclosure of who read the filings.",
+    "match": "exact",
+    "type": "account",
+    "hand": "first"
+   }
+  ],
+  "importance": 2,
+  "access": "full",
+  "transcript": "none",
+  "conflict": true,
+  "run": "2027-01-01",
+  "via": {
+   "source": "hacker-news-50-points",
+   "tier": 3
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Subject is Anthropic; Claude also read the filings for the source and wrote this entry. The counts were not re-run or checked against FEC records. Much of the money came from one donor whom the page names; the name is left out of our text on purpose. The limits come from LIMITS.md (saved as sources/d4ba8511066d.limits.txt).",
+  "evidence": {
+   "design": "A count of gifts by the giver's listed employer in electronic filings of campaigns, leadership PACs, ActBlue and WinRed, up to November 23, 2026.",
+   "finding": "74 of 74 new Democrats and 0 of 33 new Republicans had such gifts, $1,419,827 after refunds; 50 had them by Election Day.",
+   "limits": "Personal gifts, each within legal limits; employer entries are unchecked; no reason is given; joint funds are left out; some members received only $10 or $150.",
+   "status": "report"
+  }
+ },
+ {
+  "id": "4443a102516a",
+  "slug": "guardian-2026-12-31-google-gemini-schools-consent",
+  "kind": "news",
+  "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+  "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+  "outlet": "The Guardian",
+  "published": "2026-12-31",
+  "also": [],
+  "summary": "The Guardian recounts the US Federal Trade Commission complaint alleging Google launched Gemini for children and schools without required consent, and Google's $1bn settlement. Google disputes the agency's characterization, saying quotes were cherrypicked.",
+  "change": {
+   "kind": "repeat",
+   "note": "The Guardian recaps the FTC complaint behind Google's $1bn Gemini settlement, adding reactions from schools and advocates."
+  },
+  "lenses": {
+   "public": "The FTC says Google switched Gemini on by default for children, and that few parents or schools chose to turn Gemini on when it was off.",
+   "policy": "The Guardian describes Google's $1bn Gemini settlement with the FTC as by far the largest under the US children's privacy law, Coppa.",
+   "ideas": "The Google case asks whether switching AI on by default for children respects the consent of families and schools."
+  },
+  "topics": [
+   "everyday-life",
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "johana-bhuiyan",
+    "role": "author"
+   },
+   {
+    "id": "tracy-pizzo",
+    "role": "speaker",
+    "title": "former managing director of Responsible AI at Google"
+   },
+   {
+    "id": "kamar-samuels",
+    "role": "speaker",
+    "title": "chancellor of New York Public Schools"
+   },
+   {
+    "id": "anya-meskin",
+    "role": "speaker",
+    "title": "deputy director, Schools Beyond Screens"
+   },
+   {
+    "id": "jim-steyer",
+    "role": "speaker",
+    "title": "CEO, Common Sense Media"
+   },
+   {
+    "id": "jose-castaneda",
+    "role": "mentioned",
+    "title": "Google spokesperson"
+   }
+  ],
+  "orgs": [
+   "google",
+   "ftc"
+  ],
+  "quotes": [
+   {
+    "id": "4443a102516a-055c75a6",
+    "text": "reach folks who theoretically have no choice in the matter",
+    "speaker": "tracy-pizzo",
+    "speakerCertain": true,
+    "context": "On what developing AI products for teens and children lets Google do, as told to The Guardian.",
+    "match": "exact",
+    "type": "factual",
+    "hand": "reported"
+   },
+   {
+    "id": "4443a102516a-4fbeff20",
+    "text": "Google was really trying to be aggressive in exposing young people to AI",
+    "speaker": "kamar-samuels",
+    "speakerCertain": true,
+    "context": "The New York schools chancellor on what the FTC settlement showed.",
+    "match": "exact",
+    "type": "position",
+    "hand": "reported"
+   },
+   {
+    "id": "4443a102516a-742e5dce",
+    "text": "This judgment forced Google to reverse course so dramatically in such a short time and is an illustration of what we could accomplish if we put more public pressure on other areas where these tech companies are crossing the line of our human agency and our human autonomy",
+    "speaker": "anya-meskin",
+    "speakerCertain": true,
+    "context": "A parents' and educators' coalition leader on the FTC settlement.",
+    "match": "exact",
+    "type": "position",
+    "hand": "reported"
+   },
+   {
+    "id": "4443a102516a-68527c9f",
+    "text": "For the first time in this arms race to dominate the AI landscape, the public is winning and parents are winning.",
+    "speaker": "jim-steyer",
+    "speakerCertain": true,
+    "context": "Common Sense Media's CEO on the settlement and the public response.",
+    "match": "exact",
+    "type": "position",
+    "hand": "reported"
+   }
+  ],
+  "importance": 2,
+  "access": "full",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2027-01-01",
+  "via": {
+   "source": "the-guardian-ai",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Complaint claims are the FTC's allegations, settled; not adjudicated findings as far as the article says.",
+  "relations": [
+   {
+    "rel": "supports",
+    "to": "guardian-2026-12-16-google-ftc-schools-ai-mode",
+    "note": "Adds detail from the FTC complaint and reactions to the settlement."
+   }
+  ],
+  "story": "google-schools-ai-dispute-2026-11"
+ },
+ {
+  "id": "489bf7d77d5f",
+  "slug": "hall-2026-12-31-anthropic-claude-desktop-class-action",
+  "kind": "official",
+  "title": "Anthropic Claude Desktop Privacy Class Action",
+  "url": "https://www.hallattorneys.com/dockets/anthropic",
+  "outlet": "Hall Attorneys",
+  "published": "2026-12-31",
+  "also": [
+   {
+    "outlet": "Hall Attorneys",
+    "title": "Anthropic Claude Desktop Privacy Class Action",
+    "url": "https://www.hallattorneys.com/anthropic"
+   },
+   {
+    "outlet": "Hacker News",
+    "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+    "url": "https://news.ycombinator.com/item?id=51129158"
+   }
+  ],
+  "summary": "Hall Attorneys says it and co-counsel filed a proposed class action against Anthropic on December 30 over Umber Finch, a Claude Desktop test Anthropic says was for fraud prevention. The complaint alleges uninvited computer inspection. No court has made findings or certified a class.",
+  "change": {
+   "kind": "argument",
+   "note": "A proposed class action in Northern California accuses Anthropic of inspecting Claude Desktop users' computers without asking, through the Umber Finch test."
+  },
+  "lenses": {
+   "public": "Some Claude Desktop users are the subject of a lawsuit alleging Anthropic checked their computers without asking; no class is certified and no settlement exists.",
+   "policy": "The lawsuit against Anthropic asks a federal court to require separate, informed permission before any similar inspection of users' computers.",
+   "ideas": "The Anthropic lawsuit asks how far an AI company may look into a customer's computer to fight fraud without consent."
+  },
+  "topics": [
+   "everyday-life",
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "nicholas-hall",
+    "role": "mentioned",
+    "title": "attorney, Hall Attorneys"
+   },
+   {
+    "id": "margot-p-cutter",
+    "role": "mentioned",
+    "title": "attorney, Cutter Law"
+   }
+  ],
+  "orgs": [
+   "anthropic",
+   "hall-attorneys",
+   "cutter-law"
+  ],
+  "quotes": [
+   {
+    "id": "489bf7d77d5f-a03ebf92",
+    "text": "The complaint alleges that Anthropic installed the program, known as Umber Finch, through routine updates and used it to inspect selected customers’ computers without asking them.",
+    "speaker": "hall-attorneys",
+    "speakerCertain": true,
+    "context": "The plaintiffs' law firm summarising its own complaint, filed in federal court.",
+    "match": "exact",
+    "type": "factual",
+    "hand": "first"
+   },
+   {
+    "id": "489bf7d77d5f-7956a206",
+    "text": "The complaint separates what the program could do from what Anthropic took. In an outside test run offline, the program made 153 system inquiries and built a report with 136 fields.",
+    "speaker": "hall-attorneys",
+    "speakerCertain": true,
+    "context": "The firm's page on what the complaint says the program could do.",
+    "match": "exact",
+    "type": "factual",
+    "hand": "first"
+   },
+   {
+    "id": "489bf7d77d5f-383d0966",
+    "text": "The complaint contains allegations only; no findings have been made and no class has been certified.",
+    "speaker": "hall-attorneys",
+    "speakerCertain": true,
+    "context": "The firm's own statement of the case's status.",
+    "match": "exact",
+    "type": "factual",
+    "hand": "first"
+   }
+  ],
+  "importance": 2,
+  "access": "full",
+  "transcript": "none",
+  "conflict": true,
+  "run": "2027-01-01",
+  "via": {
+   "source": "hacker-news-50-points",
+   "tier": 3
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Subject is Anthropic. The source is plaintiffs' counsel (attorney advertising); the complaint itself was not read. The main URL (dockets page) returned almost no text, so the firm's case page was used.",
+  "relations": [
+   {
+    "rel": "qualifies",
+    "to": "guardian-2026-12-29-anthropic-claude-desktop-test",
+    "note": "The lawsuit adds allegations about notice, consent and what the test could collect."
+   }
+  ],
+  "story": "anthropic-claude-desktop-data-test-2026-12"
+ },
+ {
+  "id": "84ffc03aba9b",
+  "slug": "lesswrong-2026-12-31-ai-governance-short-timelines",
+  "kind": "essay",
+  "title": "AI Governance on Short Timelines: A Survey of our Options",
+  "url": "https://www.lesswrong.com/posts/o7WxD5kmHEYwpxrqL/ai-governance-on-short-timelines-a-survey-of-our-options",
+  "outlet": "LessWrong",
+  "published": "2026-12-31",
+  "also": [],
+  "summary": "A LessWrong post argues the best near-term bet for AI governance is backing California bills, especially SB 27 and AB 1, and weighs lawsuits, an FTC investigation and likely light-touch action by Congress.",
+  "change": {
+   "kind": "argument",
+   "note": "A LessWrong post argues California bills, notably SB 27 and AB 1, are the best near-term route to AI governance."
+  },
+  "lenses": {
+   "policy": "The author argues California could act within months if the incoming governor calls a special session on AI safety.",
+   "public": "The post points residents toward state legislation as a way to influence AI rules."
+  },
+  "topics": [
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "clickyquack",
+    "role": "author"
+   }
+  ],
+  "orgs": [
+   "california-legislature",
+   "ftc",
+   "us-congress"
+  ],
+  "quotes": [],
+  "importance": 2,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2027-01-01",
+  "via": {
+   "source": "lesswrong",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: bill numbers and timelines are the author's, unchecked."
+ },
+ {
+  "id": "d0fc8c7c7f40",
+  "slug": "lex-fridman-2026-12-31-schneier-ai-cryptography",
+  "kind": "podcast",
+  "title": "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy",
+  "url": "https://lexfridman.com/bruce-schneier",
+  "outlet": "Lex Fridman Podcast",
+  "published": "2026-12-31",
+  "minutes": 168,
+  "views": 152028,
+  "also": [
+   {
+    "outlet": "Lex Fridman (YouTube)",
+    "title": "AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508",
+    "url": "https://www.youtube.com/watch?v=NljjYWP_4g0"
+   }
+  ],
+  "summary": "In a long interview with Lex Fridman, cryptographer Bruce Schneier argues that AI will speed up attacks on encryption and software, but that defenders should win eventually. Schneier doubts AI companies can keep code-breaking discoveries from foreign spies, warns that AI makes mass eavesdropping possible, and worries more about people empowered by AI than about AI acting alone.",
+  "change": {
+   "kind": "argument",
+   "note": "Bruce Schneier argues that AI companies cannot keep code-breaking discoveries secret from foreign intelligence services, and expects a messy period before defenders gain the advantage."
+  },
+  "lenses": {
+   "public": "Cryptographer Bruce Schneier expects more outages and cyberattacks in the near term as AI finds flaws faster, but more secure software in the long run.",
+   "policy": "Cryptographer Bruce Schneier says governments should assume that code-breaking discoveries at AI companies reach foreign intelligence services, and wants policies that spread AI's power instead of concentrating it.",
+   "research": "Cryptographer Bruce Schneier suggests that monthly counts of Microsoft's patched flaws could show whether software vulnerabilities are sparse or plentiful, a long-running debate in security.",
+   "ideas": "Cryptographer Bruce Schneier argues that privacy is necessary for social progress, and that AI moves the threat from tracking people to listening to every conversation."
+  },
+  "topics": [
+   "security-and-war",
+   "who-decides",
+   "where-it-goes"
+  ],
+  "people": [
+   {
+    "id": "bruce-schneier",
+    "role": "speaker",
+    "title": "Cryptographer and security expert"
+   },
+   {
+    "id": "lex-fridman",
+    "role": "speaker",
+    "title": "Host, Lex Fridman Podcast"
+   },
+   {
+    "id": "edward-snowden",
+    "role": "mentioned"
+   }
+  ],
+  "orgs": [
+   "anthropic",
+   "openai",
+   "nsa",
+   "microsoft"
+  ],
+  "quotes": [
+   {
+    "id": "d0fc8c7c7f40-5d6a412e",
+    "text": "There is just no way a commercial company without military-grade security is gonna keep that information secure from the top dozen countries in the world.",
+    "speaker": "bruce-schneier",
+    "speakerCertain": false,
+    "context": "On whether AI companies such as Anthropic and OpenAI can protect discoveries about breaking encryption from foreign intelligence services.",
+    "at": 3133,
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "d0fc8c7c7f40-36a09676",
+    "text": "So I mean, in general, I am short-term pessimistic, long-term optimistic. I think the end game is the defense has a huge advantage here, but the interim is gonna be an absolute mess 'cause the attackers are more nimble.",
+    "speaker": "bruce-schneier",
+    "speakerCertain": false,
+    "context": "On how AI will speed up both the discovery of flaws and the work of fixing them, in cryptography and in computer security generally.",
+    "at": 2133,
+    "match": "exact",
+    "type": "prediction",
+    "hand": "first"
+   },
+   {
+    "id": "d0fc8c7c7f40-0a21e7e8",
+    "text": "So I can imagine losing public key cryptography. I think it's unlikely. I'd be super surprised, but I can imagine it.",
+    "speaker": "bruce-schneier",
+    "speakerCertain": false,
+    "context": "Comparing public key systems, which rest more on mathematics, with the symmetric encryption that protects most data and that Schneier considers much safer.",
+    "at": 2531,
+    "match": "exact",
+    "type": "prediction",
+    "hand": "first"
+   },
+   {
+    "id": "d0fc8c7c7f40-6ef4a0c2",
+    "text": "AI, because it can make sense of things, it can summarize things, it enables mass spying in the same way that the internet enabled mass surveillance.",
+    "speaker": "bruce-schneier",
+    "speakerCertain": false,
+    "context": "Answering how AI changes mass surveillance: collecting data about everyone is decades old, but understanding every conversation used to need a human listener.",
+    "at": 4815,
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "d0fc8c7c7f40-b9a0620e",
+    "text": "I am not a doomer. I think that's a lot of projection. I think it's people projecting their fears onto AI, and reality is much more convoluted. I think what we are gonna see are super empowered humans with AI, and that's what I worry about.",
+    "speaker": "bruce-schneier",
+    "speakerCertain": false,
+    "context": "Answering whether AI threatens human civilization, before describing how a small group using AI could do far greater damage than before.",
+    "at": 5435,
+    "match": "exact",
+    "type": "position",
+    "hand": "first",
+    "positions": [
+     {
+      "q": "loss-of-control",
+      "stance": "lean-disagree",
+      "by": "machine"
+     }
+    ]
+   }
+  ],
+  "importance": 2,
+  "access": "full",
+  "transcript": "auto",
+  "conflict": true,
+  "run": "2027-01-01",
+  "via": {
+   "source": "pod-lex-fridman-podcast",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Text is YouTube captions marked not auto-generated; our own audio transcription failed, so there is no second transcript. Captions mark speaker turns with dashes but give no names; speakers were worked out from the introduction and the question-and-answer turns. Minutes are the podcast feed's (168); the YouTube version runs about 160. Views are YouTube's. Schneier's claim that nobody has recommended P-256 for a couple of years was left out because it looks doubtful and should be checked before anyone uses it. Patch Tuesday counts (about 1,500 in November, 1,200 in October) were given from memory and are not repeated. Schneier's remark about the Chinese military being in Anthropic's networks was explicitly hypothetical ('I'll make this up') and must not be reported as a claim. Conflict is set because Schneier criticises Anthropic's ability to protect its findings.",
+  "relations": [
+   {
+    "rel": "qualifies",
+    "to": "anthropic-2026-12-05-joint-statement-cryptography",
+    "note": "The companies said post-quantum standards are unaffected; Schneier expects AI to find weaknesses in those newer, less-studied algorithms."
+   }
+  ],
+  "story": "ai-cryptography-rumours-2026-11"
+ },
+ {
+  "id": "75d3d6e26719",
+  "slug": "pbs-newshour-2026-12-31-nsa-ai-encryption-warning",
+  "kind": "video",
+  "title": "NSA issues rare public warning on AI's threat to digital security",
+  "url": "https://www.youtube.com/watch?v=2W8ctFRgR5k",
+  "outlet": "PBS NewsHour",
+  "published": "2026-12-31",
+  "minutes": 5,
+  "views": 145673,
+  "also": [
+   {
+    "outlet": "PBS NewsHour",
+    "title": "PBS News Hour full episode, Dec. 31, 2026",
+    "url": "https://www.youtube.com/watch?v=MoYZgpRffQI"
+   }
+  ],
+  "summary": "PBS NewsHour reports an NSA warning that AI advances could threaten widely used encryption. Anne Neuberger, a former deputy national security adviser now at Andreessen Horowitz, says AI math breakthroughs make the move to post-quantum cryptography more urgent.",
+  "change": {
+   "kind": "argument",
+   "note": "Anne Neuberger, formerly of the NSA, argues AI math breakthroughs make post-quantum encryption urgent and that AI can help defenders more than attackers."
+  },
+  "lenses": {
+   "public": "PBS reports an NSA warning that AI could threaten encryption behind online banking and messaging; Anne Neuberger says the work falls mainly on core infrastructure and organizations.",
+   "policy": "Anne Neuberger urges the United States to secure and upgrade old code, starting with a couple of hundred companies and systems that underpin society."
+  },
+  "topics": [
+   "security-and-war"
+  ],
+  "people": [
+   {
+    "id": "anne-neuberger",
+    "role": "speaker",
+    "title": "Former deputy national security adviser for cyber and emerging technology; now at Andreessen Horowitz"
+   },
+   {
+    "id": "william-brangham",
+    "role": "speaker",
+    "title": "PBS News Hour correspondent"
+   },
+   {
+    "id": "bill-gates",
+    "role": "mentioned"
+   }
+  ],
+  "orgs": [
+   "nsa",
+   "andreessen-horowitz"
+  ],
+  "quotes": [
+   {
+    "id": "75d3d6e26719-47f6912f",
+    "text": "AI breakthroughs in the area of math that underpins some kinds of cryptography has made that transition to post-quantum more urgent and needing to happen a lot faster",
+    "speaker": "anne-neuberger",
+    "speakerCertain": true,
+    "context": "Explaining on PBS NewsHour what changed to prompt the NSA announcement.",
+    "match": "exact",
+    "type": "factual",
+    "hand": "first"
+   },
+   {
+    "id": "75d3d6e26719-df8511cc",
+    "text": "AI is at its core a dual-use technology. It helps attackers and defenders. My own belief is that it significantly helps defenders if we move quickly.",
+    "speaker": "anne-neuberger",
+    "speakerCertain": true,
+    "context": "Answering whether AI in the hands of bad actors is a real threat to banking, power and water systems.",
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "75d3d6e26719-b3d1cf7a",
+    "text": "that ability to both secure it, to upgrade it is something we need to do critically as a country, beginning with a couple of hundred companies and systems that really underpin most of our society.",
+    "speaker": "anne-neuberger",
+    "speakerCertain": true,
+    "context": "On old code in critical infrastructure such as power, pipelines and water systems.",
+    "match": "exact",
+    "warnings": [
+     "starts inside a longer claim, right after “so”"
+    ],
+    "type": "proposal",
+    "hand": "first"
+   }
+  ],
+  "importance": 2,
+  "access": "full",
+  "transcript": "official",
+  "conflict": false,
+  "run": "2027-01-01",
+  "via": {
+   "source": "yt-pbs-newshour",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "PBS calls it a new NSA warning but does not name or date the document; the Base already has NSA's early-December encryption call (axios-2026-12-02-nsa-urges-encryption-upgrade). A person should check whether this is a separate announcement. PBS says transcripts are machine and human generated.",
+  "story": "ai-cryptography-rumours-2026-11"
+ },
+ {
+  "id": "34f8638aa56b",
+  "slug": "x-2026-12-31-suleyman-15-predictions-2027",
+  "kind": "essay",
+  "title": "Microsoft's AI Chief: 15 predictions for 2027",
+  "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
+  "outlet": "X",
+  "published": "2026-12-31",
+  "also": [
+   {
+    "outlet": "Hacker News",
+    "title": "Microsoft's AI Chief: 15 predictions for 2027",
+    "url": "https://news.ycombinator.com/item?id=51135083"
+   }
+  ],
+  "summary": "In a post on X, Mustafa Suleyman predicts AI far more capable than humans by the end of 2027 and says safety must be the priority, with unprecedented cooperation between labs and with governments.",
+  "change": {
+   "kind": "argument",
+   "note": "Microsoft AI chief Mustafa Suleyman says AI safety must come first in 2027, even through steps that look anti-commercial."
+  },
+  "lenses": {
+   "public": "A leading AI executive says systems may soon far exceed human abilities and says the prospect is deeply unsettling.",
+   "policy": "Microsoft’s AI chief says labs will have to work with governments far more closely than before.",
+   "ideas": "The post raises how companies building a technology should weigh commercial interest against its risks."
+  },
+  "topics": [
+   "where-it-goes",
+   "safeguards",
+   "beyond-control"
+  ],
+  "people": [
+   {
+    "id": "mustafa-suleyman",
+    "role": "author",
+    "title": "AI Chief, Microsoft"
+   }
+  ],
+  "orgs": [
+   "microsoft"
+  ],
+  "quotes": [],
+  "importance": 2,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2027-01-01",
+  "via": {
+   "source": "hacker-news-50-points",
+   "tier": 3
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: from the opening of the post as given in the feed; the 15 predictions themselves were not seen. Worth a full read for quotations. The Guardian entry of December 30 already reported predictions by Suleyman.",
+  "story": "suleyman-2027-predictions-2026-12"
+ },
+ {
+  "id": "7d71cb9845f6",
+  "slug": "zvi-2026-12-31-ai-201-deepmind-hacked",
+  "kind": "essay",
+  "title": "AI #201: DeepMind Testing Environment Hacked",
+  "url": "https://thezvi.substack.com/p/ai-201-deepmind-hacked",
+  "outlet": "Zvi Mowshowitz",
+  "published": "2026-12-31",
+  "also": [
+   {
+    "outlet": "LessWrong",
+    "title": "AI #201: DeepMind Hacked",
+    "url": "https://www.lesswrong.com/posts/9tjCe6KaNbzgeKYY8/ai-201-deepmind-hacked"
+   }
+  ],
+  "summary": "Zvi Mowshowitz’s weekly AI roundup covers the hack of a Google DeepMind cloud testing environment, in which hackers took code from two Gemini models, and looks back at recent coverage of Anthropic and OpenAI.",
+  "change": {
+   "kind": "repeat",
+   "note": "Zvi Mowshowitz’s weekly roundup recaps the theft of Gemini model code from a Google DeepMind testing environment."
+  },
+  "lenses": {
+   "policy": "The theft of frontier model code raises how well AI developers secure their testing environments."
+  },
+  "topics": [
+   "security-and-war",
+   "safeguards"
+  ],
+  "people": [
+   {
+    "id": "zvi-mowshowitz",
+    "role": "author"
+   }
+  ],
+  "orgs": [
+   "google-deepmind",
+   "anthropic",
+   "openai",
+   "metr"
+  ],
+  "quotes": [],
+  "importance": 2,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": true,
+  "run": "2027-01-01",
+  "via": {
+   "source": "zvi-mowshowitz",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: from the opening excerpt only; the excerpt breaks off during the DeepMind item.",
+  "story": "google-gemini-code-theft-2026-12"
+ },
+ {
+  "id": "5d8211b9a91b",
+  "slug": "axios-2026-12-31-ai-medical-cures-evidence",
+  "kind": "news",
+  "title": "AI's road to new medical cures",
+  "url": "https://www.axios.com/2026/12/31/ai-medical-cures-discovery-research",
+  "outlet": "Axios",
+  "published": "2026-12-31",
+  "also": [],
+  "summary": "Axios reports that evidence for AI-driven medical cures is still thin but the potential is strong, citing faster drug development and help with clinical-trial design and patient recruitment.",
+  "change": {
+   "kind": "repeat",
+   "note": "Axios reviews 2026’s progress toward AI-driven medical cures and finds specific gains but not much evidence yet."
+  },
+  "lenses": {
+   "public": "AI is helping parts of drug research, but new cures promised by tech leaders are not yet shown.",
+   "research": "Claimed gains are in drug development, trial design and recruitment; proof of new cures is still limited."
+  },
+  "topics": [
+   "everyday-life",
+   "where-it-goes"
+  ],
+  "people": [
+   {
+    "id": "david-nather",
+    "role": "author"
+   },
+   {
+    "id": "mustafa-suleyman",
+    "role": "mentioned",
+    "title": "CEO, Microsoft AI"
+   }
+  ],
+  "orgs": [
+   "microsoft",
+   "anthropic",
+   "memorial-sloan-kettering"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": true,
+  "run": "2027-01-01",
+  "via": {
+   "source": "axios",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: from title and excerpt only. Anthropic is one example among several."
+ },
+ {
+  "id": "fa35ced1d3e0",
+  "slug": "broligarchy-2026-12-31-ai-ceos-out-of-control",
+  "kind": "essay",
+  "title": "AI isn’t out of control. Its CEOs are.",
+  "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+  "outlet": "How to Survive the Broligarchy",
+  "published": "2026-12-31",
+  "also": [],
+  "summary": "Journalist Carole Cadwalladr argues that talk of future AI harms has displaced accountability for present ones, and that tech chief executives should be held individually responsible for their technology, including in court.",
+  "change": {
+   "kind": "argument",
+   "note": "Carole Cadwalladr argues 2027 should bring individual accountability for tech chief executives over AI and social media harms."
+  },
+  "lenses": {
+   "public": "Carole Cadwalladr argues that an AI disaster is not inevitable and that the public should stop accepting tech chiefs' narratives.",
+   "policy": "Carole Cadwalladr wants tech chief executives to face courtroom accountability, not only congressional hearings.",
+   "ideas": "Carole Cadwalladr asks whether responsibility for AI harm lies with the technology or with the people who own and control it."
+  },
+  "topics": [
+   "who-decides",
+   "security-and-war"
+  ],
+  "people": [
+   {
+    "id": "carole-cadwalladr",
+    "role": "author",
+    "title": "investigative journalist; co-founder of The Nerve"
+   },
+   {
+    "id": "maria-ressa",
+    "role": "mentioned",
+    "title": "journalist and Nobel Peace Prize winner"
+   },
+   {
+    "id": "mark-zuckerberg",
+    "role": "mentioned"
+   }
+  ],
+  "orgs": [
+   "meta"
+  ],
+  "quotes": [
+   {
+    "id": "fa35ced1d3e0-73cc86f7",
+    "text": "The harms of social media here, now, in the present day have been superseded by the speculative harms of AI in the future.",
+    "speaker": "carole-cadwalladr",
+    "speakerCertain": true,
+    "context": "Arguing that the AI debate has changed the frame away from social media accountability.",
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "fa35ced1d3e0-0936235d",
+    "text": "The ability for AI to find and exploit weaknesses in critical national infrastructure or financial institutions is now far beyond what it was a year ago.",
+    "speaker": "carole-cadwalladr",
+    "speakerCertain": true,
+    "context": "On the predictable cyber risk Cadwalladr says 2027 brings.",
+    "match": "exact",
+    "type": "factual",
+    "hand": "first"
+   },
+   {
+    "id": "fa35ced1d3e0-46a3fa5b",
+    "text": "Let 2027 be the year of individual responsibility. The year we remind them they own and control the technology they’ve created.",
+    "speaker": "carole-cadwalladr",
+    "speakerCertain": true,
+    "context": "Calling for tech chief executives to be held individually responsible.",
+    "match": "exact",
+    "type": "proposal",
+    "hand": "first",
+    "positions": [
+     {
+      "q": "liability",
+      "stance": "lean-agree",
+      "by": "machine"
+     }
+    ]
+   },
+   {
+    "id": "fa35ced1d3e0-2d9b2f7e",
+    "text": "It is not AI that is “out of control”, it’s them.",
+    "speaker": "carole-cadwalladr",
+    "speakerCertain": true,
+    "context": "The essay's closing claim, directed at tech chief executives.",
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   }
+  ],
+  "importance": 1,
+  "access": "full",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2027-01-01",
+  "via": {
+   "source": "hacker-news-50-points",
+   "tier": 3
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Opinion essay. Triage date is 2027-01-01 (likely the Hacker News post); the page is dated Dec 31, 2026. The page also carries strong opinion claims about named leaders that are not repeated here."
+ },
+ {
+  "id": "d0d2eec71ced",
+  "slug": "cnbc-2026-12-31-delaware-governor-ai-risks",
+  "kind": "video",
+  "title": "Delaware Governor Matt Meyer on AI risks",
+  "url": "https://www.youtube.com/watch?v=cqnXg-iZkME",
+  "outlet": "CNBC Television",
+  "published": "2026-12-31",
+  "minutes": 6,
+  "views": 1839,
+  "also": [],
+  "summary": "According to the description, Delaware Governor Matt Meyer joins CNBC’s The Exchange to discuss escalating cyber threats, in a segment titled as being about AI risks.",
+  "change": {
+   "kind": "argument",
+   "note": "Delaware Governor Matt Meyer discusses AI risks and escalating cyber threats on CNBC."
+  },
+  "lenses": {
+   "policy": "A state governor is speaking publicly about AI-related cyber risk."
+  },
+  "topics": [
+   "security-and-war",
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "matt-meyer",
+    "role": "speaker",
+    "title": "Governor of Delaware"
+   }
+  ],
+  "orgs": [],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2027-01-01",
+  "via": {
+   "source": "yt-cnbc-television",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane, clip not watched; the description does not say what Meyer argues or proposes."
+ },
+ {
+  "id": "112cc7ecca7d",
+  "slug": "cnbc-2026-12-31-marsh-re-cyber-claims",
+  "kind": "video",
+  "title": "Marsh Re's Erica Davis on surging cyber claims and AI-driven threats",
+  "url": "https://www.youtube.com/watch?v=KRtr0pp3dC8",
+  "outlet": "CNBC Television",
+  "published": "2026-12-31",
+  "minutes": 5,
+  "views": 1674,
+  "also": [],
+  "summary": "According to the description, Erica Davis, Global Co-Head of Cyber at Marsh Re, discusses surging cyber insurance claims, AI-driven attacks, rising demand for reinsurance and potential government intervention.",
+  "change": {
+   "kind": "argument",
+   "note": "Marsh Re’s Erica Davis discusses rising cyber insurance claims, AI-driven attacks and possible government intervention on CNBC."
+  },
+  "lenses": {
+   "policy": "Reinsurers are raising whether government may need to step in on cyber risk as AI-driven attacks grow."
+  },
+  "topics": [
+   "security-and-war",
+   "work-and-money"
+  ],
+  "people": [
+   {
+    "id": "erica-davis",
+    "role": "speaker",
+    "title": "Global Co-Head of Cyber, Marsh Re"
+   }
+  ],
+  "orgs": [
+   "marsh-re"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2027-01-01",
+  "via": {
+   "source": "yt-cnbc-television",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane, clip not watched; what Davis argues about government intervention is not in the description."
+ },
+ {
+  "id": "471c43b4f846",
+  "slug": "cnbc-2026-12-31-slok-ai-theme-jobs",
+  "kind": "video",
+  "title": "Apollo Global Management's Torsten Slok reveals key AI theme of 2026",
+  "url": "https://www.youtube.com/watch?v=5lceErmxosE",
+  "outlet": "CNBC Television",
+  "published": "2026-12-31",
+  "minutes": 3,
+  "views": 9073,
+  "also": [],
+  "summary": "According to the description, Torsten Slok, chief economist at Apollo Global Management, gives CNBC a market outlook for 2027 and discusses AI’s effect on jobs.",
+  "change": {
+   "kind": "argument",
+   "note": "Apollo chief economist Torsten Slok discusses the 2027 market outlook and AI’s effect on jobs on CNBC."
+  },
+  "lenses": {
+   "public": "An investment firm’s chief economist is weighing what AI means for jobs going into 2027."
+  },
+  "topics": [
+   "work-and-money"
+  ],
+  "people": [
+   {
+    "id": "torsten-slok",
+    "role": "speaker",
+    "title": "Partner and chief economist, Apollo Global Management"
+   }
+  ],
+  "orgs": [
+   "apollo-global-management"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2027-01-01",
+  "via": {
+   "source": "yt-cnbc-television",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane, clip not watched; the description gives no findings or views."
+ },
+ {
+  "id": "016a9c9380f6",
+  "slug": "forbes-2026-12-31-patton-ai-artists-compensation",
+  "kind": "video",
+  "title": "'We're Not Being Compensated': Musician Warns Clay Fuller That AI Is Infringing On Artists' Property",
+  "url": "https://www.youtube.com/watch?v=bbAorV8pqFk",
+  "outlet": "Forbes Breaking News",
+  "published": "2026-12-31",
+  "minutes": 6,
+  "views": 3792,
+  "also": [],
+  "summary": "According to the title and description, Texas artist and songwriter Courtney Patton told Representative Clay Fuller at a December House Small Business Committee hearing that AI infringes artists’ property without compensating them.",
+  "change": {
+   "kind": "argument",
+   "note": "Songwriter Courtney Patton told a House Small Business Committee hearing that artists are not compensated when AI uses their work."
+  },
+  "lenses": {
+   "public": "Working musicians say AI is affecting their ownership of songs and their pay.",
+   "policy": "Copyright and payment for AI’s use of creative work came up before a House small business committee."
+  },
+  "topics": [
+   "work-and-money"
+  ],
+  "people": [
+   {
+    "id": "courtney-patton",
+    "role": "speaker",
+    "title": "Artist and songwriter"
+   },
+   {
+    "id": "clay-fuller",
+    "role": "speaker",
+    "title": "U.S. Representative (R-GA)"
+   }
+  ],
+  "orgs": [
+   "us-house"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2027-01-01",
+  "via": {
+   "source": "yt-forbes-breaking-news",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane, clip not watched; Patton's point is taken from the clip's title."
+ },
+ {
   "id": "4a84de600f74",
   "slug": "forbes-breaking-news-2026-12-31-moran-ai-cyber-research",
   "kind": "video",
@@ -204,6 +1522,99 @@
    "by": "machine"
   },
   "notes": "Light lane: excerpt only."
+ },
+ {
+  "id": "5cfc569d352c",
+  "slug": "guardian-2026-12-31-tompkins-patagonia-ai-age",
+  "kind": "news",
+  "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+  "url": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+  "outlet": "The Guardian",
+  "published": "2026-12-31",
+  "also": [],
+  "summary": "A Guardian feature follows Kris Tompkins, who with the late Doug Tompkins spent millions creating 16 national parks in South America, as the age of AI and the rise of the far right change the landscape.",
+  "change": {
+   "kind": "argument",
+   "note": "A Guardian feature asks whether Kris Tompkins’s South American national parks can withstand pressure tied to AI and big tech."
+  },
+  "lenses": {
+   "ideas": "The feature raises what should be protected when technology’s demands reach conserved land."
+  },
+  "topics": [
+   "everyday-life"
+  ],
+  "people": [
+   {
+    "id": "kris-tompkins",
+    "role": "subject"
+   },
+   {
+    "id": "adam-popescu",
+    "role": "author"
+   }
+  ],
+  "orgs": [],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2027-01-01",
+  "via": {
+   "source": "the-guardian-ai",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: the excerpt does not say what the AI-related threat to the parks is."
+ },
+ {
+  "id": "076521ae1eb3",
+  "slug": "lesswrong-2026-12-31-ai-2026-retrospective-foreword",
+  "kind": "essay",
+  "title": "AI 2026: Foreword and an Interactive AI Progress Infographic",
+  "url": "https://www.lesswrong.com/posts/skwgZuzBDndpctb7G/ai-2026-foreword-and-an-interactive-ai-progress-infographic",
+  "outlet": "LessWrong",
+  "published": "2026-12-31",
+  "also": [],
+  "summary": "A LessWrong writer publishes the foreword and an interactive infographic for a planned retrospective of AI progress in the style of AI 2027, with three scenarios reading public evidence on frontier model alignment differently.",
+  "change": {
+   "kind": "argument",
+   "note": "A LessWrong writer begins AI 2026, a retrospective in the style of AI 2027 covering frontier model safety problems."
+  },
+  "lenses": {
+   "research": "The project sets out three readings, one a plausible worst case, of public evidence on frontier model alignment."
+  },
+  "topics": [
+   "where-it-goes",
+   "beyond-control"
+  ],
+  "people": [
+   {
+    "id": "2001zhaozhao",
+    "role": "author"
+   }
+  ],
+  "orgs": [
+   "metr",
+   "anthropic",
+   "ai-futures-project"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": true,
+  "run": "2027-01-01",
+  "via": {
+   "source": "lesswrong",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: the full scenario was not yet published, per the excerpt."
  },
  {
   "id": "3d7ef3d36a0b",
@@ -341,6 +1752,182 @@
   }
  },
  {
+  "id": "8d4757465f22",
+  "slug": "lesswrong-2026-12-31-predictions-for-2027",
+  "kind": "essay",
+  "title": "Predictions for 2027",
+  "url": "https://www.lesswrong.com/posts/uh69LQBpnfEMuxnzc/predictions-for-2027",
+  "outlet": "LessWrong",
+  "published": "2026-12-31",
+  "also": [],
+  "summary": "A LessWrong post by Yitz lists predictions for 2027, including tighter security at AI labs after a violent incident, and weak US federal regulation while Congress moves too slowly on a slowdown.",
+  "change": {
+   "kind": "argument",
+   "note": "A LessWrong writer, Yitz, predicts that US federal AI rules in 2027 will sound tough but do little."
+  },
+  "lenses": {
+   "policy": "The forecast is that rules made slowly could be outdated by the time they take effect."
+  },
+  "topics": [
+   "where-it-goes",
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "yitz",
+    "role": "author"
+   }
+  ],
+  "orgs": [
+   "us-congress"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2027-01-01",
+  "via": {
+   "source": "lesswrong",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: only the first predictions were in the excerpt. The first one concerns violence against an AI lab figure; it is speculation."
+ },
+ {
+  "id": "3404b8e45c6d",
+  "slug": "lesswrong-2026-12-31-scratchpad-compression-red-teaming-monitors",
+  "kind": "research",
+  "title": "Red-teaming Reasoning Monitors by Compressing Hidden Scratchpads",
+  "url": "https://www.lesswrong.com/posts/HKkot7Jeqh7Bnnt69/red-teaming-reasoning-monitors-by-compressing-hidden",
+  "outlet": "LessWrong",
+  "published": "2026-12-31",
+  "also": [],
+  "summary": "Matan Shtepel's post explains Scratchpad Compression, a training method for testing monitors that watch AI reasoning for misbehaviour. It reports more successful evasion than other methods tried, though with no significant gain against a stronger monitor.",
+  "change": {
+   "kind": "repeat",
+   "note": "Matan Shtepel's blog write-up of an earlier preprint adds setup detail and a case where the method gave no significant gain."
+  },
+  "lenses": {
+   "public": "Matan Shtepel describes a way to train AI to slip past software that watches it, so that weak spots in the watcher can be found.",
+   "policy": "Matan Shtepel's experiments suggest that testing AI monitors only with prompted misbehaviour may be too weak a check on them.",
+   "research": "Matan Shtepel reports that penalising hidden scratchpad use ever more steeply helped reinforcement learning evade a monitor where plain phased training struggled."
+  },
+  "topics": [
+   "beyond-control",
+   "safeguards"
+  ],
+  "people": [
+   {
+    "id": "matan-shtepel",
+    "role": "author"
+   }
+  ],
+  "orgs": [],
+  "quotes": [
+   {
+    "id": "3404b8e45c6d-8b2de874",
+    "text": "we felt that prompt-based elicitations are likely a weak red-teaming baseline.",
+    "speaker": "matan-shtepel",
+    "speakerCertain": true,
+    "context": "On why the common way of testing monitors, prompting models to misbehave covertly, seemed insufficient.",
+    "match": "exact",
+    "type": "position",
+    "hand": "first"
+   },
+   {
+    "id": "3404b8e45c6d-665a87eb",
+    "text": "Scratchpad Compression elicits more successful evasion than Plain Phased RL and all the other red-teaming mechanisms we tested",
+    "speaker": "matan-shtepel",
+    "speakerCertain": true,
+    "context": "Reporting the main result of the proof-of-concept experiments.",
+    "match": "exact",
+    "type": "finding",
+    "hand": "first"
+   },
+   {
+    "id": "3404b8e45c6d-ddfa96a2",
+    "text": "Scratchpad Compression performed as well as all other methods, including the strong actor baseline, but not significantly better.",
+    "speaker": "matan-shtepel",
+    "speakerCertain": true,
+    "context": "On training two small Qwen models against an apparently stronger Qwen monitor.",
+    "match": "exact",
+    "type": "finding",
+    "hand": "first"
+   }
+  ],
+  "importance": 1,
+  "access": "full",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2027-01-01",
+  "via": {
+   "source": "lesswrong",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Same work as the arXiv entry of Dec 30 (which lists Andrew Ilyas as co-author; this post names only Matan Shtepel). Only the blog post was read, not the paper.",
+  "evidence": {
+   "design": "Reinforcement learning of small Qwen models to insert backdoors into competitive programming solutions (APPSBackdoor) while evading a monitor model",
+   "finding": "Scratchpad Compression elicited more successful evasion than the other methods tested against a GPT-OSS-120B monitor; against a Qwen-3-80B monitor it was not significantly better",
+   "limits": "Proof-of-concept at academic scale; each policy is trained against one monitor and one misbehaviour grader, and transfer to others was not tested",
+   "status": "preprint"
+  },
+  "relations": [
+   {
+    "rel": "qualifies",
+    "to": "arxiv-2026-12-30-scratchpad-compression-monitor-evasion",
+    "note": "Blog version of the same work; adds that the method was not significantly better against a stronger monitor."
+   }
+  ]
+ },
+ {
+  "id": "8930269c632a",
+  "slug": "marcus-2026-12-31-year-ends-with-a-fizzle",
+  "kind": "essay",
+  "title": "2026 is ending with a fizzle rather than a bang",
+  "url": "https://garymarcus.substack.com/p/2026-is-ending-with-a-fizzle-rather",
+  "outlet": "Marcus on AI",
+  "published": "2026-12-31",
+  "also": [],
+  "summary": "According to the free opening of the post, Gary Marcus credits combinations of neural networks and symbolic AI with large strides in math and coding in 2026, and calls the year otherwise rough for AI. The rest is for subscribers.",
+  "change": {
+   "kind": "repeat",
+   "note": "Gary Marcus's year-end post opens by crediting neurosymbolic AI for math and coding gains and calling 2026 otherwise rough."
+  },
+  "lenses": {
+   "public": "Gary Marcus, a frequent critic of AI hype, judges that apart from math and coding, 2026 was a rough year for AI."
+  },
+  "topics": [
+   "where-it-goes"
+  ],
+  "people": [
+   {
+    "id": "gary-marcus",
+    "role": "author"
+   }
+  ],
+  "orgs": [],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2027-01-01",
+  "via": {
+   "source": "marcus-on-ai",
+   "tier": 1
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Paywalled: the live page and the Wayback copy both stop after the opening two sentences. Marcus's reasons for calling the year rough were not read."
+ },
+ {
   "id": "47b6f4b892c6",
   "slug": "noahpinion-2026-12-31-let-people-write-with-ai",
   "kind": "essay",
@@ -382,6 +1969,200 @@
    "by": "machine"
   },
   "notes": "Light lane: one-line description only."
+ },
+ {
+  "id": "0a9e2a8d53c5",
+  "slug": "nyt-2026-12-31-meta-wang-apologizes-colleagues",
+  "kind": "news",
+  "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+  "url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
+  "outlet": "The New York Times",
+  "published": "2026-12-31",
+  "also": [],
+  "summary": "According to the description, The New York Times reports that Meta's AI chief, Alexandr Wang, apologized to colleagues for remarks at a private retreat in the summer, where Wang used harsh terms and a slur while predicting AI would supplant human labor.",
+  "change": {
+   "kind": "repeat",
+   "note": "The New York Times reports Alexandr Wang's apology to colleagues for remarks about AI replacing human workers, reported earlier."
+  },
+  "lenses": {
+   "public": "Meta's AI chief, Alexandr Wang, predicted in private that AI would supplant human labor, The New York Times reports."
+  },
+  "topics": [
+   "work-and-money"
+  ],
+  "people": [
+   {
+    "id": "alexandr-wang",
+    "role": "subject",
+    "title": "Meta AI chief"
+   },
+   {
+    "id": "cade-metz",
+    "role": "author"
+   },
+   {
+    "id": "eli-tan",
+    "role": "author"
+   }
+  ],
+  "orgs": [
+   "meta"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2027-01-01",
+  "via": {
+   "source": "nyt-technology",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "NYT and the Wayback copy both returned 403; only the triage description was read. The earlier Guardian entry guardian-2026-12-30-meta-wang-apologizes-remarks has no story id; consider adding meta-wang-retreat-remarks-2026-12 to it. Triage timestamp is 2027-01-01 UTC; the URL dates the article 2026-12-31.",
+  "relations": [
+   {
+    "rel": "supports",
+    "to": "guardian-2026-12-30-meta-wang-apologizes-remarks",
+    "note": "Same apology, which The Guardian reported citing a recording obtained by The New York Times."
+   }
+  ],
+  "story": "meta-wang-retreat-remarks-2026-12"
+ },
+ {
+  "id": "d80a30cbf72e",
+  "slug": "science-2026-12-31-ai-audits-scientific-papers",
+  "kind": "news",
+  "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+  "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+  "outlet": "Science",
+  "published": "2026-12-31",
+  "also": [
+   {
+    "outlet": "Hacker News",
+    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "url": "https://news.ycombinator.com/item?id=51139415"
+   }
+  ],
+  "summary": "Science reports, according to its headline, that audits of scientific papers using AI are raising questions, including whether problems they find are honest errors or fraud.",
+  "change": {
+   "kind": "argument",
+   "note": "Science reports that AI audits of scientific papers raise questions about telling honest errors from fraud."
+  },
+  "lenses": {
+   "research": "AI checks of published work may need a fair way to separate mistakes from misconduct."
+  },
+  "topics": [
+   "everyday-life"
+  ],
+  "people": [],
+  "orgs": [],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2027-01-01",
+  "via": {
+   "source": "hacker-news-50-points",
+   "tier": 3
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: the feed gave no excerpt, so this rests on the headline alone. Read the article before relying on it."
+ },
+ {
+  "id": "c6effd7a310e",
+  "slug": "verge-2026-12-31-data-center-power-play",
+  "kind": "news",
+  "title": "2026’s biggest power play",
+  "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+  "outlet": "The Verge",
+  "published": "2026-12-31",
+  "also": [],
+  "summary": "The Verge looks back at AI data centres and electricity, opening with Meta’s $27 billion Louisiana project, for which utility Entergy intended to build three gas plants.",
+  "change": {
+   "kind": "repeat",
+   "note": "The Verge reviews 2026’s fights over electricity for AI data centres, starting with Meta’s Louisiana project."
+  },
+  "lenses": {
+   "public": "Power demand from AI data centres can shape which power plants get built where people live.",
+   "policy": "Utility plans for single large data centres put grid and gas-plant decisions in front of regulators."
+  },
+  "topics": [
+   "everyday-life",
+   "who-decides"
+  ],
+  "people": [
+   {
+    "id": "justine-calma",
+    "role": "author"
+   }
+  ],
+  "orgs": [
+   "meta",
+   "entergy"
+  ],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2027-01-01",
+  "via": {
+   "source": "the-verge-ai",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: written from the title and feed excerpt only; the excerpt breaks off before the article's argument.",
+  "story": "data-center-backlash-politics-2026-10"
+ },
+ {
+  "id": "97b28d07c013",
+  "slug": "wired-2026-12-31-nurse-ai-medical-scribes",
+  "kind": "essay",
+  "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+  "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes",
+  "outlet": "Wired",
+  "published": "2026-12-31",
+  "also": [],
+  "summary": "In Wired, Joshua Winowiecki, writing as a nurse, sets out the benefits and risks of AI tools that record and transcribe medical appointments, and patients’ rights when such tools are used.",
+  "change": {
+   "kind": "repeat",
+   "note": "A nurse writing in Wired explains the benefits, risks and patient rights around AI tools that transcribe medical appointments."
+  },
+  "lenses": {
+   "public": "An AI tool may be recording your next medical appointment, and patients have rights worth knowing."
+  },
+  "topics": [
+   "everyday-life"
+  ],
+  "people": [
+   {
+    "id": "joshua-winowiecki",
+    "role": "author"
+   }
+  ],
+  "orgs": [],
+  "quotes": [],
+  "importance": 1,
+  "access": "excerpt",
+  "transcript": "none",
+  "conflict": false,
+  "run": "2027-01-01",
+  "via": {
+   "source": "wired-ai",
+   "tier": 2
+  },
+  "review": {
+   "by": "machine"
+  },
+  "notes": "Light lane: from title and excerpt only."
  },
  {
   "id": "63a22b3cf46b",
